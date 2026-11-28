@@ -1,5 +1,5 @@
 {
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "removed": [
   {
    "name": "Feedly",
@@ -10,12 +10,6 @@
   {
    "name": "SHARE NOW (car2go & DriveNow)",
    "url": "https://testflight.apple.com/join/1SsBDNCj",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Spotify - Music and Podcasts",
-   "url": "https://testflight.apple.com/join/1SyedSId",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -182,14 +176,14 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spotify: Music and Podcasts",
-   "url": "https://testflight.apple.com/join/7lt2tesn",
+   "name": "Easy List Plan",
+   "url": "https://testflight.apple.com/join/7qcqzkuD",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Easy List Plan",
-   "url": "https://testflight.apple.com/join/7qcqzkuD",
+   "name": "Newsbite",
+   "url": "https://testflight.apple.com/join/7sus3M6q",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -410,62 +404,32 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Debit & Credit",
-   "url": "https://testflight.apple.com/join/FvufwHrV",
+   "name": "3 World",
+   "url": "https://testflight.apple.com/join/3cH65r9N",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Neo Monsters",
-   "url": "https://apps.apple.com/us/app/neo-monsters/id983143183",
+   "name": "Coming-Soon",
+   "url": "https://testflight.apple.com/join/4Gy6rsFv",
    "slug": "apple",
-   "reason": "苹果栏：限免结束（价格回升）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Kingdom Rush Frontiers TD",
-   "url": "https://apps.apple.com/us/app/kingdom-rush-frontiers-td/id598581396?uo=4",
+   "name": "BAITBUILD",
+   "url": "https://testflight.apple.com/join/9Tgh8GqN",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "TypeDraw",
-   "url": "https://apps.apple.com/us/app/typedraw/id6822194774?uo=4",
-   "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
-  },
-  {
-   "name": "JacobHamrac/deskguest",
-   "url": "https://github.com/JacobHamrac/deskguest/releases",
-   "slug": "app",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "ThreatFox | User threatcluster",
-   "url": "https://community.abuse.ch",
-   "slug": "domain",
-   "reason": "与域名注册无关的误收录（FIX17 深审清理）"
-  },
-  {
-   "name": "gricatan/devhub-domaines",
-   "url": "https://nodejs.org",
+   "name": "Sherloq",
+   "url": "https://docs.astral.sh/uv/",
    "slug": "domain",
    "reason": "跨栏重复，保留在「ai」栏"
   },
   {
-   "name": "skygreen2001/report",
-   "url": "https://ollama.com",
-   "slug": "domain",
-   "reason": "跨栏重复，保留在「ai」栏"
-  },
-  {
-   "name": "amanmathur27/astro-search",
-   "url": "https://www.python.org/",
-   "slug": "domain",
-   "reason": "跨栏重复，保留在「ai」栏"
-  },
-  {
-   "name": "collabray/domain-generator",
-   "url": "https://www.rust-lang.org",
+   "name": "geo-sleuth",
+   "url": "https://www.python.org/downloads/",
    "slug": "domain",
    "reason": "跨栏重复，保留在「ai」栏"
   },
@@ -479,12 +443,6 @@
    "name": "BestCF · VPS789 TOP20 优选 IP 清单",
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
-   "reason": "跨栏重复，保留在「cfip」栏"
-  },
-  {
-   "name": "Clash Verge Rev 桌面客户端",
-   "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
-   "slug": "proxy",
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
@@ -698,5 +656,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-11-28T15:12:39.203Z"
+ "updatedAt": "2026-11-28T23:29:47.264Z"
 }
