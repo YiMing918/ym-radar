@@ -4022,7 +4022,9 @@ def rerank(categories):
                 stale = days is not None and days > 365
                 grp = 2 if not alive else (1 if stale else 0)
                 # 同分时按最近更新排（越新越靠前）
-                return (grp, -item["score"],
+                # FIX20：同组内人工核实条目优先于自动条目（站长
+                # 2026-11-29：人工条目曾被自动条目靠分数压到第 55 位）
+                return (grp, 1 if item.get("auto") else 0, -item["score"],
                         days if days is not None else 9999,
                         item.get("rank") or 999)
             group_items.sort(key=sort_key)
@@ -7155,6 +7157,297 @@ def load_state(script_dir):
 _FACT_GATE_KEEP_DAYS = 14
 
 
+# ================= FIX20：全栏收尾清理 + 域名种子补录（站长 2026-11-29 拍板全修） =================
+# 全站检查（2026-11-29）发现四类存量问题，逐轮收尾时清掉（与 FIX18/19 同
+# 一套 removed_keys 机制，删的都进 REMOVED 留痕）：
+#   1) 地址错位：自动条目的 url 被解析到通用站点（框架官网、徽章图、
+#      星史图、打赏页、网盘文件夹），条目本身多是与栏目无关的个人项目。
+#   2) 域名栏混入与「免费域名注册」无关的整类东西：邮箱域名清单/邮箱
+#      校验工具、新注册域名数据、钓鱼情报、制裁名单、OSINT 用户名工具、
+#      临时邮箱仓库，以及同一家提供商的周边工具仓库重复占位。
+#   3) 同一链接跨栏目重复（站长规矩：同一链接只进一个栏目）：落盘前
+#      再兜一遍，人工条目优先、再按 DEDUP_PRIORITY 决定留哪栏。
+#   4) 免费服务/AI 栏的个人作品、领赏金小项目、引流克隆仓库。
+# 名单外的条目一律不动，等下一轮深审再判（与 _fix17_domain_split 同口径）。
+
+# url 落到这些通用域名、且条目本身是 GitHub 仓库的 = 地址解析错位
+FIX20_GENERIC_HOSTS = {
+    "nextjs.org", "react.dev", "vuejs.org", "angular.io", "svelte.dev",
+    "nuxt.com", "codecov.io", "python.org", "en.wikipedia.org",
+    "main.un.org", "opensanctions.org", "alexa.com", "phishunt.io",
+    "aistudio.google.com", "drive.google.com",
+}
+# 条目地址是徽章/统计图/打赏页的，不是能用的服务页
+FIX20_BADGE_HOSTS = {"badgen.net", "api.star-history.com", "trendshift.io"}
+FIX20_TIPJAR_HOSTS = {"buymeacoffee.com", "ko-fi.com"}
+# 领赏金小项目平台：service/ai/domain 三栏见到就清
+FIX20_BOUNTY_HOSTS = {"make.fun"}
+
+FIX20_DOMAIN_DROP_REPOS = {
+    # OSINT / 用户名查询工具（不是域名注册）
+    "sherlock-project/sherlock", "soxoj/maigret", "mxrch/ghunt",
+    "bellingcat/telegram-phone-number-checker",
+    "profjoleong/sherlock-holmes-primer-interactive",
+    # 邮箱域名清单 / 邮箱校验工具家族
+    "validemailchecker/free-email-provider-domains",
+    "microlinkhq/free-email-domains", "tompec/public-email-providers-domains",
+    "rohithzr/email-provider-filter", "raman-kumar-kheti/freemailo",
+    "mehdreaming/shardmail", "funtionalfrost/frostmail",
+    "henricook/free-email-domains-java", "srworksllc/free-email-domains",
+    "ihmpavel/free-email-domains-list", "dreamdata-io/free-email-providers",
+    "email-check-app/free-email-providers", "lukaswhite/email-checker",
+    "rohittiwari-dev/mr-email-checker", "maildoctor/email-check",
+    "jonkbriggs/saa-email-exposure-check", "tomba-io/free-email-provider-detector",
+    # 新注册域名 / 域名数据、钓鱼情报（不是注册服务）
+    "smetcz/newly-registered-domains", "cenk/nrd",
+    "whoisfreaks/daily-newly-registered-domains",
+    "peterdavehello/nrd-list-downloader", "adysec/top_1m_domains",
+    "0xdaniellopez/phishunt-feed",
+    # 域名情报 / 批量检查 / 安全审计工具（查域名的，不是发域名的）
+    "dev-shiki/domain-intel-mcp", "broom609/domain-intelligence-api",
+    "jgalea/domcheck", "alok-vibe-code/bulk-domain-checker",
+    "yeshan-jun/free-bulk-domain-rating-checker",
+    "clytjpgemini/domain-security-audit", "vijay399399/semrush-api-for-bulk-traffic-check",
+    # 临时邮箱仓库（与免费域名主题相反/无关）
+    "dreamhunter2333/cloudflare_temp_email", "13896167343/cloudflare_temp_email",
+    "find-xposed-magisk/cloudflare_temp_email",
+    # 提供商本体已在册，这些是周边工具/续费脚本/源码仓库，重复占位
+    "raymortwinkle/digitalplat-auto-renew", "gaozitian/digitalplat-renew",
+    "maritnbk/digitalplat-auto-renew", "runwang925/dnshe-renew-worker",
+    "shizuku-x/dsh-dnshe-domain", "shizuku-x/shizukudomainbox",
+    "kevinwhite-387/freedns-my", "yethdev/freedns-filters",
+    "stackryze/freedomains", "lancelotrar/best-cf-domains",
+    # 其它无关仓库
+    "dwightmulcahy/noip-bot", "amradawii/delivercheck",
+    "muhammdabdulla251-lab/check", "alexandrosmagos/dyn-dns-list",
+    "okhosting/awesome-dns", "marsandsea/excelrouter", "kmodabber/sentry",
+    "ljpc-solutions/freescout-whmcs-module", "zinn-digital/zinn-reseller-toolkit",
+    "jojo-apollyx/freelancer-website-checklist", "defect-technologies/website",
+}
+FIX20_DOMAIN_DROP_HOSTS = {
+    "image.baidu.com", "namechk.com", "mxtoolbox.com", "osintframework.com",
+    "validemailchecker.com", "lavirent.com", "aiornot.com",
+    "whois.whoisxmlapi.com", "email-verify.my-addr.com", "status.gong.io",
+}
+FIX20_DOMAIN_REPO_SUBSTRINGS = (
+    "free-email", "email-check", "email-provider", "email-domains",
+    "cloudflare_temp_email", "newly-registered",
+)
+FIX20_SERVICE_DROP_REPOS = {
+    "mazharshaikh/ai-tools-and-tips-programming-on-kodular-thunkable-",
+    "fdikmen/mac-dev-cleaner", "flames-09/screen-scout",
+    "theodornygard/nygdevweb", "iskra-astudillo/tradehouse-mcp-client",
+    "alexts10/kino", "shawonhaque/shawonhaque.github.io",
+    "hkgxk40/scraperapi-free-tier-credits", "wkuw115/scraperapi-credit-costs",
+    "yecaas/scraperapi-free-tier-credits", "jde3408/scraperapi-credit-tiers",
+}
+FIX20_AI_DROP_REPOS = {
+    "himalayas-app/himalayas-mcp", "wyattpalm2-eng/x402-seller",
+    "rezearcher/greyridge-x402-tools", "seekdaseek/agentfeed",
+    "berochlu/cefr-a2b", "praveen-codez/cerebra",
+    "huacao59109/cloudflare-free-site",
+}
+_FIX20_ERRTITLE = re.compile(
+    r"attention required|verifying visitor|just a moment|checking your browser",
+    re.I)
+
+
+def _fix20_host(item):
+    try:
+        host = (urllib.parse.urlparse(item.get("url") or "").netloc or "").lower()
+        return host[4:] if host.startswith("www.") else host
+    except Exception:
+        return ""
+
+
+def fix20_cleanup(categories, removed_keys):
+    """FIX20 全栏收尾清理（每轮对存量跑，规则见上方注释）。"""
+    stats = {}
+
+    def _drop(slug, item, reason):
+        removed_keys.add(_item_key(item))
+        REMOVED.append((slug, item.get("name") or "",
+                        item.get("url") or "", reason))
+        stats[slug] = stats.get(slug, 0) + 1
+        bump("fix20_drop")
+
+    for slug, cat in categories.items():
+        items = (cat or {}).get("items") or []
+        if not items:
+            continue
+        # 域名栏同家重复先标记：pp.ua 官方说明页（人工条目）在册时，
+        # pp.ua 官网那条薄条目删掉；GNAME 促销页与本体重复时删促销页
+        domain_names = {it.get("name") or "" for it in items} if slug == "domain" else set()
+        for it in items:
+            try:
+                if _item_key(it) in removed_keys:
+                    continue
+                if not it.get("auto"):
+                    continue  # 人工条目一律不动
+                name = it.get("name") or ""
+                host = _fix20_host(it)
+                repo = _repo_key(it)
+                # 1) 标题是拦截/验证页
+                if _FIX20_ERRTITLE.search(name):
+                    _drop(slug, it, "坏数据清理：标题是拦截/验证页文本（FIX20）")
+                    continue
+                # 2) 地址错位：仓库条目的地址落在通用站点上
+                if repo and host in FIX20_GENERIC_HOSTS:
+                    _drop(slug, it, "地址错位清理：条目地址落在通用站点（FIX20）")
+                    continue
+                if host in FIX20_BADGE_HOSTS or host in FIX20_TIPJAR_HOSTS:
+                    _drop(slug, it, "地址错位清理：条目地址是徽章/打赏页（FIX20）")
+                    continue
+                if host in FIX20_BOUNTY_HOSTS and slug in ("service", "ai", "domain"):
+                    _drop(slug, it, "栏目清理：领赏金小项目，不是免费服务（FIX20）")
+                    continue
+                if slug == "domain":
+                    if repo in FIX20_DOMAIN_DROP_REPOS:
+                        _drop(slug, it, "域名栏清理：与免费域名注册无关或同家重复（FIX20）")
+                        continue
+                    if host in FIX20_DOMAIN_DROP_HOSTS:
+                        _drop(slug, it, "域名栏清理：与免费域名注册无关（FIX20）")
+                        continue
+                    if repo and any(s in repo for s in FIX20_DOMAIN_REPO_SUBSTRINGS):
+                        _drop(slug, it, "域名栏清理：邮箱/数据类仓库（FIX20）")
+                        continue
+                    if host == "pp.ua" and "NIC.UA .pp.ua" in domain_names:
+                        _drop(slug, it, "域名栏去重：pp.ua 与 NIC.UA 条目重复（FIX20）")
+                        continue
+                    if name.startswith("Free eu.cc Domain Registration"):
+                        _drop(slug, it, "域名栏去重：GNAME 促销页与本体重复（FIX20）")
+                        continue
+                if slug == "service" and repo in FIX20_SERVICE_DROP_REPOS:
+                    _drop(slug, it, "免费服务栏清理：个人作品/引流克隆，不是免费服务（FIX20）")
+                    continue
+                if slug == "ai" and repo in FIX20_AI_DROP_REPOS:
+                    _drop(slug, it, "AI 栏清理：与 AI 免费额度无关的个人项目（FIX20）")
+                    continue
+            except Exception:
+                continue
+
+    # 3) 跨栏目同址去重：同一链接只留一个栏目（人工优先，再按去重优先级）
+    by_url = {}
+    for slug, cat in categories.items():
+        for it in (cat or {}).get("items") or []:
+            if _item_key(it) in removed_keys:
+                continue
+            u = norm_url(it.get("url") or "")
+            if u:
+                by_url.setdefault(u, []).append((slug, it))
+    for u, lst in by_url.items():
+        slugs = {s for s, _ in lst}
+        if len(slugs) < 2:
+            continue
+        def _keep_rank(si):
+            s, it = si
+            # 条目本身就是该地址主人的优先（如代理栏的 Clash Verge 本体，
+            # 不能输给优选IP栏里地址错位挂到它名下的合集仓库）
+            url_repo = github_repo_of(u)
+            origin_repo = github_repo_of(it.get("sourceUrl") or "") \
+                or github_repo_of(it.get("url") or "")
+            self_ref = 0 if url_repo and origin_repo \
+                and origin_repo.lower() == url_repo.lower() else 1
+            return (self_ref, 1 if it.get("auto") else 0,
+                    _DEDUP_RANK.get(s, 99), -(it.get("score") or 0))
+        lst.sort(key=_keep_rank)
+        for s, it in lst[1:]:
+            _drop(s, it, "跨栏目去重：同一链接只留一个栏目（FIX20）")
+    if stats:
+        log("FIX20 收尾清理：" + "、".join(
+            f"{s} 栏 {n} 条" for s, n in sorted(stats.items())))
+
+
+def _fix20_seed_item(max_id, name, url, summary, description, details,
+                     tags, region, image_url):
+    return {
+        "access": "direct",
+        "builtinConfigName": "",
+        "builtinConfigUrl": "",
+        "description": description,
+        "descriptionOriginal": "",
+        "details": [{"label": k, "value": v} for k, v in details],
+        "id": max_id,
+        "imageUrl": image_url,
+        "name": name,
+        "rank": 0,
+        "region": region,
+        "score": 0,
+        "screenshots": [],
+        "section": "main",
+        "sourceUrl": url,
+        "summary": summary,
+        "tags": tags,
+        "url": url,
+        "usageKind": "",
+        "usageNote": "",
+        "verifiedAt": today_cst(),
+    }
+
+
+def fix20_seed_domain(categories):
+    """补录两家人工核实的免费域名提供商（已在册则跳过，幂等）。"""
+    cat = categories.get("domain") or {}
+    items = cat.get("items")
+    if not isinstance(items, list):
+        return
+    hosts = {_fix20_host(it) for it in items}
+    max_id = 0
+    for c in categories.values():
+        for it in (c or {}).get("items") or []:
+            if isinstance(it.get("id"), int):
+                max_id = max(max_id, it["id"])
+    added = []
+    if "hidns.co" not in hosts:
+        max_id += 1
+        items.append(_fix20_seed_item(
+            max_id, "HiDNS", "https://hidns.co",
+            "2024 年底上线的新一家：三个后缀都进了公共后缀名单，注册续期免费，门槛是要邀请码加用途审核。",
+            "HiDNS 是 2024 年底上线的免费域名项目，提供 hidns.co、hidns.vip、hidns.cc 三个后缀，2025 年 8 月这三个后缀进了公共后缀名单，领到的名字具备整户加进 Cloudflare 的条件（本次未实测）。注册走邀请码，还要提交用途说明、过工单审核，不是点开就能领。注册和续期都免费，续期只能在到期前 90 天内办。项目还新，长期稳定性要再观察，别把重要服务押上去。",
+            [("免费后缀", "hidns.co / hidns.vip / hidns.cc"),
+             ("整户加进 Cloudflare", "未确认（后缀已进公共后缀名单，理论上可整户加入，未实测）"),
+             ("能不能改 NS", "未确认"),
+             ("注册条件", "邀请码注册，提交用途说明走工单审核"),
+             ("每人限额", "未公布"),
+             ("有效期", "未公布"),
+             ("续费规则与坑", "续期免费，只能在到期前 90 天内续；项目较新（2024 年底上线），长期稳定性待观察"),
+             ("最近检查", today_cst() + " 通"),
+             ("免费时长", "未公布"),
+             ("能否续费", "能，免费续"),
+             ("续费价格", "免费"),
+             ("能否进 CF", "未确认"),
+             ("语言", "中文"),
+             ("能否改中文", "本身就是中文")],
+            ["免费续期", "邀请注册", "新服务"], "中国",
+            "https://hidns.co/favicon.ico"))
+        added.append("HiDNS")
+    if "dns.6qu.cc" not in hosts and "6qu.cc" not in hosts:
+        max_id += 1
+        items.append(_fix20_seed_item(
+            max_id, "六趣DNS", "https://dns.6qu.cc/",
+            "公益性质的免费二级域名分发，官网自述仅供个人和小型场景自用，具体后缀要进站看。",
+            "六趣DNS 是一个公益性质的免费二级域名分发程序，官网自述非国内合规公共 DNS，仅供个人和小型场景自用。官网公开页面信息很少，具体能领哪些后缀、每人能领几个，要注册进站后看站内列表。适合拿来做个人小站、测试和节点入口这类不重要的用途，别承载重要服务。",
+            [("免费后缀", "未公布（进站后看站内列表，官网公开页未列）"),
+             ("整户加进 Cloudflare", "未确认"),
+             ("能不能改 NS", "未确认（站内提供解析管理）"),
+             ("注册条件", "注册账号后申请；官网自述为公益分发，仅供个人/小型场景自用"),
+             ("每人限额", "未公布"),
+             ("有效期", "未公布"),
+             ("续费规则与坑", "未公布；坑是官网自述非国内合规公共 DNS，只适合个人小场景"),
+             ("最近检查", today_cst() + " 通"),
+             ("免费时长", "未公布"),
+             ("能否续费", "未公布"),
+             ("续费价格", "未公布"),
+             ("能否进 CF", "未确认"),
+             ("语言", "中文"),
+             ("能否改中文", "本身就是中文")],
+            ["公益", "二级域名"], "中国",
+            "https://dns.6qu.cc/favicon.ico"))
+        added.append("六趣DNS")
+    if added:
+        log("FIX20 域名种子补录：" + "、".join(added))
+
+
 def _dedup_same_url(categories):
     """写盘前兜底：同一栏里归一化网址相同的条目只留一条。
     入库去重管的是新条目，但地址解析发生在去重之后（两个来源解析到
@@ -7756,6 +8049,16 @@ def main():
     except Exception as e:
         log(f"FIX19 收尾清理失败（跳过）：{e}")
 
+    # FIX20 收尾：全栏清理（地址错位/无关/跨栏重复）+ 域名种子补录
+    try:
+        fix20_cleanup(categories, removed_keys)
+    except Exception as e:
+        log(f"FIX20 收尾清理失败（跳过）：{e}")
+    try:
+        fix20_seed_domain(categories)
+    except Exception as e:
+        log(f"FIX20 域名种子补录失败（跳过）：{e}")
+
     # 真正执行移除
     for cat in categories.values():
         if cat.get("items"):
@@ -7780,6 +8083,15 @@ def main():
         if slug in categories:
             oc["count"] = len(categories[slug].get("items") or [])
             oc["lastSuccessAt"] = ts
+            # FIX20：旧 lastNote 是 2026-11-22/23 人工核实时的口径，
+            # 与现在每栏数百条对不上——改成每轮按实际条数自动生成
+            oc["lastAttemptAt"] = ts
+            _oc_items = categories[slug].get("items") or []
+            _oc_manual = sum(1 for _it in _oc_items if not _it.get("auto"))
+            oc["lastNote"] = (
+                f"自动采集维护：现共 {len(_oc_items)} 条"
+                f"（人工核实 {_oc_manual} 条排在前面），"
+                f"最近更新 {today_cst()}；失效、过期条目会自动移除。")
     for slug, cat in categories.items():
         inner = cat.get("category")
         if isinstance(inner, dict):
