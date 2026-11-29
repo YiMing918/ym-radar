@@ -7816,7 +7816,21 @@ def main():
     for _u, _locs in _url_to_locs.items():
         if len(_locs) < 2:
             continue
-        _locs.sort(key=lambda kv: _DEDUP_RANK.get(kv[0], 99))
+        # FIX20.1：保留顺序先认「条目本身就是该地址的主人」（来源仓库与
+        # 地址仓库一致，如代理栏的 Clash Verge 本体），再认人工条目，
+        # 最后才按栏目优先级——否则地址错位挂到别人名下的合集条目会
+        # 凭栏目优先级把本体挤掉（2026-11-29 实测 Clash Verge 被误留
+        # 在优选IP栏、代理栏本体被删）。
+        def _dedup_key(kv):
+            _it = kv[1]
+            _url_repo = github_repo_of(_u)
+            _origin_repo = github_repo_of(_it.get("sourceUrl") or "") \
+                or github_repo_of(_it.get("url") or "")
+            _self_ref = 0 if _url_repo and _origin_repo \
+                and _origin_repo.lower() == _url_repo.lower() else 1
+            return (_self_ref, 1 if _it.get("auto") else 0,
+                    _DEDUP_RANK.get(kv[0], 99))
+        _locs.sort(key=_dedup_key)
         _keep_slug = _locs[0][0]
         for _slug, _it in _locs[1:]:
             if _item_key(_it) in removed_keys:
