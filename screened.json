@@ -416,27 +416,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Qobuz",
-   "url": "https://testflight.apple.com/join/GPJZwnh9",
+   "name": "Smart-ID demo",
+   "url": "https://testflight.apple.com/join/DoWddZjR",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
-  },
-  {
-   "name": "build996/free-ai-api-benchmark",
-   "url": "https://toolfreebie.com",
-   "slug": "ai",
+   "name": "byteopenbit/udio-music",
+   "url": "https://github.com/byteopenbit/udio-music",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Zenglidescribe/nintendo-switch-yuzu-emulator-free",
-   "url": "https://github.com/Zenglidescribe/nintendo-switch-yuzu-emulator-free/releases",
-   "slug": "app",
+   "name": "Shadow-GR-Official/cyta.cy-epg",
+   "url": "https://github.com/Shadow-GR-Official/cyta.cy-epg/blob/main/data/channels.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "shanghui-yu/free-tier-radar",
+   "url": "https://github.com/shanghui-yu/free-tier-radar",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -584,6 +584,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "dv7vdbjs8q-spec/cortex-anime",
+   "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "aepikgamer-art/flightdeck-ofp",
    "url": "https://github.com/aepikgamer-art/flightdeck-ofp/releases",
    "slug": "apple",
@@ -608,14 +614,14 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "HARSHBHINDER/Angra-iOS-Streaming",
-   "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
+   "name": "RipeStore/ripestore.github.io",
+   "url": "https://github.com/RipeStore/ripestore.github.io/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "ShrubHub-iOS/ShrubLibrary",
-   "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
+   "name": "HARSHBHINDER/Angra-iOS-Streaming",
+   "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -638,10 +644,10 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "Site not found · GitHub Pages",
-   "url": "https://help.github.com/pages/",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是报错页文本（FIX19）"
+   "name": "tsoysuhninki/ccterminal-dist",
+   "url": "https://github.com/tsoysuhninki/ccterminal-dist/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "Ebony-Vinyl/dsh-our-free-model",
@@ -656,16 +662,52 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
-   "name": "wyattpalm2-eng/x402-seller",
-   "url": "https://x402-seller-m8nx.onrender.com",
-   "slug": "ai",
-   "reason": "AI 栏清理：与 AI 免费额度无关的个人项目（FIX20）"
+   "name": "smetcz/newly-registered-domains",
+   "url": "https://smet.cz/nrd",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "conveybarn-dot/ai-free-tier-watch",
-   "url": "https://www.python.org/",
-   "slug": "ai",
+   "name": "dev-shiki/domain-intel-mcp",
+   "url": "https://rapidapi.com/shikiv-ZkrHCuwAa/api/domain-intel2",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
+   "name": "KevinWhite-387/freedns-my",
+   "url": "https://github.com/KevinWhite-387/freedns-my",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
+   "name": "RuchikaChaurasia/spectral-checkpoint-selection",
+   "url": "https://drive.google.com/drive/folders/112iJXRXYml8QiohpJtn1PVJxiLnEVVDh?usp=sharing",
+   "slug": "domain",
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "0xDanielLopez/phishunt-feed",
+   "url": "https://phishunt.io",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "okhosting/awesome-dns",
+   "url": "https://www.noip.com/",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
+   "name": "defect-technologies/website",
+   "url": "https://nextjs.org",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "microlinkhq/free-email-domains",
+   "url": "https://cdn.jsdelivr.net/npm/free-email-domains/domains.json",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
    "name": "find-xposed-magisk/cloudflare_temp_email",
@@ -680,86 +722,20 @@
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "WhoisFreaks/daily-newly-registered-domains",
-   "url": "https://whoisfreaks.com/products/newly-registered-domains",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "Attention Required! | Cloudflare",
-   "url": "https://www.cloudflare.com/5xx-error-landing",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
-  },
-  {
-   "name": "pp.ua - free domain for people!",
-   "url": "https://pp.ua/eng/index.html",
-   "slug": "domain",
-   "reason": "域名栏去重：pp.ua 与 NIC.UA 条目重复（FIX20）"
-  },
-  {
-   "name": "Free eu.cc Domain Registration for Everyone | GNAME Official Promo-Buy Domain Na",
-   "url": "https://www.gname.com/",
-   "slug": "domain",
-   "reason": "域名栏去重：GNAME 促销页与本体重复（FIX20）"
-  },
-  {
-   "name": "rixlhq/work-email-validator",
-   "url": "https://codecov.io/gh/rixlhq/work-email-validator",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "microlinkhq/free-email-domains",
-   "url": "https://cdn.jsdelivr.net/npm/free-email-domains/domains.json",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "smetcz/newly-registered-domains",
-   "url": "https://smet.betteruptime.com/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "0xDanielLopez/phishunt-feed",
-   "url": "https://phishunt.io",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "cenk/nrd",
-   "url": "https://dl.cenk.app/nrd/nrd-last-10-days.txt",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "okhosting/awesome-dns",
-   "url": "https://www.noip.com/",
+   "name": "rohithzr/email-provider-filter",
+   "url": "https://rohithzr.github.io/email-provider-filter/",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
    "name": "adysec/top_1m_domains",
-   "url": "https://alexa.com/",
+   "url": "https://alexa.com",
    "slug": "domain",
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
    "name": "dreamhunter2333/cloudflare_temp_email",
-   "url": "https://temp-mail-docs.awsl.uk",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "tianciinc/cloudflare_temp_email",
-   "url": "https://temp-mail-docs.awsl.uk",
-   "slug": "domain",
-   "reason": "域名栏清理：邮箱/数据类仓库（FIX20）"
-  },
-  {
-   "name": "rohithzr/email-provider-filter",
-   "url": "https://rohithzr.github.io/email-provider-filter/",
+   "url": "https://mail.awsl.uk",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
@@ -777,13 +753,13 @@
   },
   {
    "name": "MarsandSea/ExcelRouter",
-   "url": "https://gitee.com/marsandsea/ExcelRouter/releases/download/latest/ExcelRouter-Windows.zip",
+   "url": "https://marsandsea.github.io/ExcelRouter/",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
    "name": "Validemailchecker/free-email-provider-domains",
-   "url": "https://www.validemailchecker.com",
+   "url": "https://www.validemailchecker.com/free-email-provider-domains",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
@@ -807,7 +783,7 @@
   },
   {
    "name": "henricook/free-email-domains-java",
-   "url": "https://knowledge.hubspot.com/articles/kcs_article/forms/what-domains-are-blocked-when-using-the-forms-email-domains-to-block-feature",
+   "url": "https://central.sonatype.com/artifact/com.henricook/free-email-domains-java",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
@@ -848,62 +824,8 @@
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "srworksllc/free-email-domains",
-   "url": "https://srworks.co",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "neihyud/cloudflare_temp_email",
-   "url": "https://temp-mail-docs.awsl.uk",
-   "slug": "domain",
-   "reason": "域名栏清理：邮箱/数据类仓库（FIX20）"
-  },
-  {
-   "name": "yeshan-jun/free-bulk-domain-rating-checker",
-   "url": "https://yeshan-jun.github.io/free-bulk-domain-rating-checker/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "yethdev/freedns-filters",
-   "url": "https://github.com/yethdev/freedns-filters",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "vijay399399/Semrush-api-for-bulk-traffic-check",
-   "url": "https://wpseohosts.com/semrush-bulk-analysis-rank-backlinks-traffic/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "broom609/domain-intelligence-api",
-   "url": "https://github.com/broom609/domain-intelligence-api",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "jonkbriggs/saa-email-exposure-check",
-   "url": "https://github.com/jonkbriggs/saa-email-exposure-check",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "rohittiwari-dev/mr-email-checker",
-   "url": "https://github.com/rohittiwari-dev/mr-email-checker",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
    "name": "skygreen2001/report",
    "url": "https://ollama.com",
-   "slug": "domain",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
-  },
-  {
-   "name": "kingrudboy999/streamverse",
-   "url": "https://archive.org",
    "slug": "domain",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   },
@@ -912,13 +834,7 @@
    "url": "https://cdnjs.com",
    "slug": "service",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
-  },
-  {
-   "name": "licheng527/Free-servers",
-   "url": "https://github.com/clash-verge-rev/clash-verge-rev/releases",
-   "slug": "cfip",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-11-29T05:31:58.346Z"
+ "updatedAt": "2026-11-29T15:09:28.590Z"
 }
