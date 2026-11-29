@@ -8130,11 +8130,8 @@ def main():
     except Exception as e:
         log(f"FIX19 收尾清理失败（跳过）：{e}")
 
-    # FIX20 收尾：全栏清理（地址错位/无关/跨栏重复）+ 域名种子补录
-    try:
-        fix20_cleanup(categories, removed_keys)
-    except Exception as e:
-        log(f"FIX20 收尾清理失败（跳过）：{e}")
+    # FIX20 收尾：先补录种子，再全栏清理（清理里的跨栏去重要能看见
+    # 刚补录的本体条目，才能把错位挂名的那份清掉）
     try:
         fix20_seed_domain(categories)
     except Exception as e:
@@ -8143,6 +8140,10 @@ def main():
         fix20_seed_proxy(categories)
     except Exception as e:
         log(f"FIX20 代理种子补录失败（跳过）：{e}")
+    try:
+        fix20_cleanup(categories, removed_keys)
+    except Exception as e:
+        log(f"FIX20 收尾清理失败（跳过）：{e}")
 
     # 真正执行移除
     for cat in categories.values():
