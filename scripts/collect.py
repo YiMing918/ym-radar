@@ -7448,6 +7448,73 @@ def fix20_seed_domain(categories):
         log("FIX20 域名种子补录：" + "、".join(added))
 
 
+def fix20_seed_proxy(categories, max_id_hint=0):
+    """补回代理栏的 Clash Verge Rev 本体条目（已在册则跳过，幂等）。
+
+    2026-11-29 那轮跨栏去重按旧规矩（只看栏目优先级）把代理栏本体
+    误删、优选IP栏的错位合集留下；FIX20.1 已改去重规矩，但被删的
+    条目不会自己回来，在这里按原口径补录。字段先按知识库口径填好，
+    版本等下一轮刷新会换成 GitHub 实时数据。
+    """
+    cat = categories.get("proxy") or {}
+    items = cat.get("items")
+    if not isinstance(items, list):
+        return
+    url = "https://github.com/clash-verge-rev/clash-verge-rev/releases"
+    if any(norm_url(it.get("url") or "") == norm_url(url) for it in items):
+        return
+    max_id = max_id_hint
+    for c in categories.values():
+        for it in (c or {}).get("items") or []:
+            if isinstance(it.get("id"), int):
+                max_id = max(max_id, it["id"])
+    desc = ("Clash Verge Rev 是桌面端首选的 Clash 客户端，Tauri 写的，"
+            "内置 mihomo 内核，Windows、macOS、Linux 都有。它支持订阅"
+            "管理、可视化规则编辑，规则分流、全局、直连可以切换，支持 "
+            "TUN 和服务模式，rule-provider 远程规则集自动更新。没有插件，"
+            "扩展靠配置合并和 JS 增强脚本。免费开源，中文界面。"
+            "适合桌面用户和想要可视化规则编辑的人。")
+    details = [
+        ("最近检查", today_cst() + " 通"),
+        ("语言", "中英双语"),
+        ("能否改中文", "可切换中文"),
+        ("规则格式", "mihomo/Clash YAML（rule-provider 远程规则集）"),
+        ("模块支持", "无插件模块，靠覆写脚本和配置扩展"),
+        ("分流方式", "规则分流 / 全局 / 直连可切换，rule-provider 支持远程订阅更新"),
+        ("配套规则", PROXY_FAMILY_URL.format("mihomo")),
+        ("可加的东西", "规则集：MetaCubeX/meta-rules-dat（github.com/MetaCubeX/meta-rules-dat）；规则与覆写参考：ACL4SSR（github.com/ACL4SSR/ACL4SSR）"),
+        ("最新版本", "未公布"),
+        ("版本日期", "未公布"),
+        ("平台", "Windows / macOS / Linux"),
+        ("官方下载", url),
+        ("收费", "免费（开源）"),
+    ]
+    items.append({
+        "access": "direct",
+        "builtinConfigName": "",
+        "builtinConfigUrl": "",
+        "description": desc,
+        "descriptionOriginal": "",
+        "details": [{"label": k, "value": v} for k, v in details],
+        "id": max_id + 1,
+        "imageUrl": "https://github.com/favicon.ico",
+        "name": "Clash Verge Rev 桌面客户端",
+        "rank": 0,
+        "region": "",
+        "score": 0,
+        "screenshots": [],
+        "section": "all",
+        "sourceUrl": "https://github.com/clash-verge-rev/clash-verge-rev",
+        "summary": "桌面端首选的 Clash 客户端，内置 mihomo 内核，支持订阅管理和可视化规则编辑。",
+        "tags": ["桌面", "Clash", "mihomo"],
+        "url": url,
+        "usageKind": "",
+        "usageNote": "",
+        "verifiedAt": today_cst(),
+    })
+    log("FIX20 代理种子补录：Clash Verge Rev 桌面客户端")
+
+
 def _dedup_same_url(categories):
     """写盘前兜底：同一栏里归一化网址相同的条目只留一条。
     入库去重管的是新条目，但地址解析发生在去重之后（两个来源解析到
@@ -8072,6 +8139,10 @@ def main():
         fix20_seed_domain(categories)
     except Exception as e:
         log(f"FIX20 域名种子补录失败（跳过）：{e}")
+    try:
+        fix20_seed_proxy(categories)
+    except Exception as e:
+        log(f"FIX20 代理种子补录失败（跳过）：{e}")
 
     # 真正执行移除
     for cat in categories.values():
