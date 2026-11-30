@@ -404,68 +404,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "chrismoussounda/status-pulse",
-   "url": "https://status-pulse-eta.vercel.app",
-   "slug": "service",
+   "name": "ThreeKingdoms The Last Warlord",
+   "url": "https://apps.apple.com/us/app/threekingdoms-the-last-warlord/id1373057849?uo=4",
+   "slug": "apple",
+   "reason": "苹果栏：降价结束（价格回到原价）"
+  },
+  {
+   "name": "ZenithStellar/astro-playlist",
+   "url": "https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/astro.m3u",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "liyuzhou79-star/TuxunGram",
-   "url": "https://github.com/liyuzhou79-star/TuxunGram/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "sh4tter815/NissinGeppoLauncher",
-   "url": "https://github.com/sh4tter815/NissinGeppoLauncher/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "frantzvardman26-max/ownit-app",
-   "url": "https://github.com/frantzvardman26-max/ownit-app/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "f-droid/fdroiddata",
-   "url": "https://github.com/f-droid/fdroiddata/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "moneytoo/awesome-fdroid",
-   "url": "https://github.com/moneytoo/awesome-fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "mio-aotearoa/nixdroidpkgs",
-   "url": "https://github.com/mio-aotearoa/nixdroidpkgs/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "guardianproject/fdroid-repo",
-   "url": "https://github.com/guardianproject/fdroid-repo/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "hubiplan/hubiplan-android",
-   "url": "https://github.com/hubiplan/hubiplan-android/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "nihaltp/fdroid",
-   "url": "https://github.com/nihaltp/fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "AcideFluorhydrique/chromium-fdroid",
-   "url": "https://github.com/AcideFluorhydrique/chromium-fdroid/releases",
+   "name": "wgtunnel/fdroid",
+   "url": "https://github.com/wgtunnel/fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -686,6 +638,12 @@
    "reason": "坏数据清理：标题是报错页文本（FIX19）"
   },
   {
+   "name": "smetcz/newly-registered-domains",
+   "url": "https://smet.cz/nrd",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
    "name": "RuchikaChaurasia/spectral-checkpoint-selection",
    "url": "https://drive.google.com/drive/folders/112iJXRXYml8QiohpJtn1PVJxiLnEVVDh?usp=sharing",
    "slug": "domain",
@@ -734,59 +692,11 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
-   "name": "smetcz/newly-registered-domains",
-   "url": "https://smet.cz/nrd",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "0xDanielLopez/phishunt-feed",
-   "url": "https://phishunt.io",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "find-xposed-magisk/cloudflare_temp_email",
-   "url": "https://api.star-history.com/svg?repos=dreamhunter2333/cloudflare_temp_email&type=Date&theme=dark",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址是徽章/打赏页（FIX20）"
-  },
-  {
-   "name": "okhosting/awesome-dns",
-   "url": "https://www.noip.com/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
    "name": "microlinkhq/free-email-domains",
    "url": "https://cdn.jsdelivr.net/npm/free-email-domains/domains.json",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "adysec/top_1m_domains",
-   "url": "https://alexa.com",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "rohithzr/email-provider-filter",
-   "url": "https://rohithzr.github.io/email-provider-filter/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "im-aadi/karmas-world",
-   "url": "https://nodejs.org/",
-   "slug": "domain",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
-  },
-  {
-   "name": "skygreen2001/report",
-   "url": "https://ollama.com",
-   "slug": "domain",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-11-30T04:06:42.102Z"
+ "updatedAt": "2026-11-30T05:53:25.877Z"
 }

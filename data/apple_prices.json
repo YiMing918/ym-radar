@@ -263,6 +263,14 @@
   "misses": 0,
   "name": "AutoSleep: Watch Sleep Tracker"
  },
+ "1182474649": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-11-30",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Fetch: Earn Rewards Every Day"
+ },
  "1189781891": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -409,9 +417,9 @@
  },
  "1373057849": {
   "first_free_seen": null,
-  "last_price": 0.99,
+  "last_price": 12.99,
   "last_seen": "2026-11-30",
-  "max_price": 3.0,
+  "max_price": 12.99,
   "misses": 0,
   "name": "ThreeKingdoms The Last Warlord"
  },
@@ -454,6 +462,14 @@
   "max_price": 6.99,
   "misses": 0,
   "name": "imo video calls and chat HD"
+ },
+ "1405323394": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-11-30",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Hallow: Prayer & Meditation"
  },
  "1406710800": {
   "first_free_seen": null,
