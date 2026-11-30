@@ -332,12 +332,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "DuetFlow: Tasks for Two",
-   "url": "https://testflight.apple.com/join/DFBEKGJH",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Buffer: Social Media Manager",
    "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
@@ -410,70 +404,70 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "wangxujin/iptv-m3u",
-   "url": "https://raw.githubusercontent.com/wangxujin/iptv-m3u/refs/heads/main/m3u/%E5%8C%97%E4%BA%AC%E7%A7%BB%E5%8A%A8.m3u",
-   "slug": "live",
+   "name": "chrismoussounda/status-pulse",
+   "url": "https://status-pulse-eta.vercel.app",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "ersin-simsek/ErsinPro-Launcher",
-   "url": "https://github.com/ersin-simsek/ErsinPro-Launcher/releases",
+   "name": "liyuzhou79-star/TuxunGram",
+   "url": "https://github.com/liyuzhou79-star/TuxunGram/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "liyuzhou79-star/TuxunBrowse",
-   "url": "https://github.com/liyuzhou79-star/TuxunBrowse/releases",
+   "name": "sh4tter815/NissinGeppoLauncher",
+   "url": "https://github.com/sh4tter815/NissinGeppoLauncher/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "putdotio/putio-android",
-   "url": "https://github.com/putdotio/putio-android/releases",
+   "name": "frantzvardman26-max/ownit-app",
+   "url": "https://github.com/frantzvardman26-max/ownit-app/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "brokoskokoli/ramuri",
-   "url": "https://github.com/brokoskokoli/ramuri/releases",
+   "name": "f-droid/fdroiddata",
+   "url": "https://github.com/f-droid/fdroiddata/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "Mahmoudmnb/portfolio-platform",
-   "url": "https://github.com/Mahmoudmnb/portfolio-platform/releases",
+   "name": "moneytoo/awesome-fdroid",
+   "url": "https://github.com/moneytoo/awesome-fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "shoyrulove-dev/PureHub",
-   "url": "https://github.com/shoyrulove-dev/PureHub/releases",
+   "name": "mio-aotearoa/nixdroidpkgs",
+   "url": "https://github.com/mio-aotearoa/nixdroidpkgs/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "Limited-Underground/Trail",
-   "url": "https://github.com/Limited-Underground/Trail/releases",
+   "name": "guardianproject/fdroid-repo",
+   "url": "https://github.com/guardianproject/fdroid-repo/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "dculussoftwares/vesper",
-   "url": "https://github.com/dculussoftwares/vesper/releases",
+   "name": "hubiplan/hubiplan-android",
+   "url": "https://github.com/hubiplan/hubiplan-android/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "yyyyyyyan/droid-atlas",
-   "url": "https://github.com/yyyyyyyan/droid-atlas/releases",
+   "name": "nihaltp/fdroid",
+   "url": "https://github.com/nihaltp/fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "ThreatFox | User threatcluster",
-   "url": "https://community.abuse.ch",
-   "slug": "domain",
-   "reason": "与域名注册无关的误收录（FIX17 深审清理）"
+   "name": "AcideFluorhydrique/chromium-fdroid",
+   "url": "https://github.com/AcideFluorhydrique/chromium-fdroid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -692,10 +686,22 @@
    "reason": "坏数据清理：标题是报错页文本（FIX19）"
   },
   {
+   "name": "RuchikaChaurasia/spectral-checkpoint-selection",
+   "url": "https://drive.google.com/drive/folders/112iJXRXYml8QiohpJtn1PVJxiLnEVVDh?usp=sharing",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
    "name": "aswindatha/freelink",
    "url": "https://nextjs.org",
    "slug": "domain",
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "dreamhunter2333/cloudflare_temp_email",
+   "url": "https://mail.awsl.uk",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
    "name": "WhoisFreaks/daily-newly-registered-domains",
@@ -728,12 +734,6 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
-   "name": "dreamhunter2333/cloudflare_temp_email",
-   "url": "https://mail.awsl.uk",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
    "name": "smetcz/newly-registered-domains",
    "url": "https://smet.cz/nrd",
    "slug": "domain",
@@ -750,18 +750,6 @@
    "url": "https://api.star-history.com/svg?repos=dreamhunter2333/cloudflare_temp_email&type=Date&theme=dark",
    "slug": "domain",
    "reason": "地址错位清理：条目地址是徽章/打赏页（FIX20）"
-  },
-  {
-   "name": "cenk/nrd",
-   "url": "https://cenk.app/nrd/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
-  },
-  {
-   "name": "amanmathur27/astro-search",
-   "url": "https://www.python.org/",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
    "name": "okhosting/awesome-dns",
@@ -788,12 +776,6 @@
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "LancelotRar/best-cf-domains",
-   "url": "https://badgen.net/github/stars/LancelotRar/best-cf-domains",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址是徽章/打赏页（FIX20）"
-  },
-  {
    "name": "im-aadi/karmas-world",
    "url": "https://nodejs.org/",
    "slug": "domain",
@@ -806,5 +788,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-11-30T02:20:03.955Z"
+ "updatedAt": "2026-11-30T04:06:42.102Z"
 }
