@@ -1,5 +1,5 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "removed": [
   {
    "name": "Feedly",
@@ -362,6 +362,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Plozz Player",
+   "url": "https://testflight.apple.com/join/EKfReNMu",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Documents by Readdle",
    "url": "https://testflight.apple.com/join/EOPEVoDA",
    "slug": "apple",
@@ -398,26 +404,68 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "CaptainLocalAI",
-   "url": "https://testflight.apple.com/join/FVkFHKT6",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "ThreeKingdoms The Last Warlord",
-   "url": "https://apps.apple.com/us/app/threekingdoms-the-last-warlord/id1373057849?uo=4",
+   "name": "Toastie: grilled cheese game",
+   "url": "https://apps.apple.com/us/app/toastie-grilled-cheese-game/id6813841355?uo=4",
    "slug": "apple",
    "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "ZenithStellar/astro-playlist",
-   "url": "https://raw.githubusercontent.com/ZenithStellar/astro-playlist/main/astro.m3u",
-   "slug": "live",
+   "name": "Typ - Searchable Documents",
+   "url": "https://testflight.apple.com/join/8XPynZGH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Escape318/tvbox-sources",
+   "url": "https://raw.githubusercontent.com/Escape318/tvbox-sources/main/tvbox.json",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "wgtunnel/fdroid",
-   "url": "https://github.com/wgtunnel/fdroid/releases",
+   "name": "harys722/is-a-dev-prototype",
+   "url": "http://iad.harys.is-a.dev",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "lll33lll/best-cf-ips",
+   "url": "https://raw.githubusercontent.com/lll33lll/best-cf-ips/main/best-cf-ip-collected.txt",
+   "slug": "cfip",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "LeanBitLab/LeanBitLab",
+   "url": "https://github.com/LeanBitLab/LeanBitLab/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "wisdom-km/k12-qbank",
+   "url": "https://github.com/wisdom-km/k12-qbank/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "reihlinstinct/parking-reporter-app",
+   "url": "https://github.com/reihlinstinct/parking-reporter-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "a-kay-raz/avio_mobile",
+   "url": "https://github.com/a-kay-raz/avio_mobile/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "mrzmyr/pixy-mood-tracker-app",
+   "url": "https://github.com/mrzmyr/pixy-mood-tracker-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "red-xz/roktodata-khunjun",
+   "url": "https://github.com/red-xz/roktodata-khunjun/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -432,6 +480,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -472,12 +526,6 @@
   {
    "name": "VRamses/rebobina-ios",
    "url": "https://github.com/VRamses/rebobina-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -632,71 +680,47 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "Site not found · GitHub Pages",
-   "url": "https://help.github.com/pages/",
+   "name": "Challenge 0.1: a free OSINT CTF with prizes — Lavirent",
+   "url": "https://lavirent.com/",
    "slug": "domain",
-   "reason": "坏数据清理：标题是报错页文本（FIX19）"
+   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
   },
   {
-   "name": "smetcz/newly-registered-domains",
-   "url": "https://smet.cz/nrd",
+   "name": "Play — Challenge 0.1 — Lavirent",
+   "url": "https://lavirent.com/",
    "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
   },
   {
-   "name": "RuchikaChaurasia/spectral-checkpoint-selection",
-   "url": "https://drive.google.com/drive/folders/112iJXRXYml8QiohpJtn1PVJxiLnEVVDh?usp=sharing",
+   "name": "geo-sleuth",
+   "url": "https://www.python.org/downloads/",
    "slug": "domain",
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
-   "name": "aswindatha/freelink",
-   "url": "https://nextjs.org",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "dreamhunter2333/cloudflare_temp_email",
-   "url": "https://mail.awsl.uk",
+   "name": "Telegram Phone Number Checker",
+   "url": "https://pypi.org/project/telegram-phone-number-checker/",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "WhoisFreaks/daily-newly-registered-domains",
-   "url": "https://whoisfreaks.com/products/newly-registered-domains",
+   "name": "Sherlock",
+   "url": "https://sherlockproject.xyz",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "Attention Required! | Cloudflare",
-   "url": "https://www.cloudflare.com/5xx-error-landing",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
-  },
-  {
-   "name": "pp.ua - free domain for people!",
-   "url": "https://pp.ua/eng/index.html",
-   "slug": "domain",
-   "reason": "域名栏去重：pp.ua 与 NIC.UA 条目重复（FIX20）"
-  },
-  {
-   "name": "Free eu.cc Domain Registration for Everyone | GNAME Official Promo-Buy Domain Na",
-   "url": "https://www.gname.com/",
-   "slug": "domain",
-   "reason": "域名栏去重：GNAME 促销页与本体重复（FIX20）"
-  },
-  {
-   "name": "defect-technologies/website",
-   "url": "https://nextjs.org",
-   "slug": "domain",
-   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
-  },
-  {
-   "name": "microlinkhq/free-email-domains",
-   "url": "https://cdn.jsdelivr.net/npm/free-email-domains/domains.json",
+   "name": "Maigret",
+   "url": "https://maigret.app/gh",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
+   "name": "Namechk: Username & Domain Name Checker",
+   "url": "https://namechk.com/",
+   "slug": "domain",
+   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
   }
  ],
- "updatedAt": "2026-11-30T05:53:25.877Z"
+ "updatedAt": "2026-11-30T18:16:59.571Z"
 }
