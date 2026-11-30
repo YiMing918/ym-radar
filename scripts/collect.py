@@ -1768,6 +1768,95 @@ def _fee_status_music(item):
     return "未确认"
 
 
+# FIX21（续）：影视源/书源/直播源/节点订阅/好用APP 五栏补「收费情况」，
+# YM 2026-11-30 拍板一起加。判定口径按各栏东西的性质分开定，全部只认
+# 硬信号（2026-11-30 已用现行 data.json 全量条目校准过上下文）：
+# 影视源/书源与音源同构（本体是配置文件/源文件）；直播源文件免费但
+# 有「必须买运营商服务」的例外；节点订阅混杂最重，文本没硬信号一律
+# 未确认，绝不拿 access 推免费；好用APP 多一档「部分收费」（本体
+# 免费、高级功能或官方同步付费）。
+_FEE_PAN_VIP = re.compile(
+    r"网盘.{0,8}会员.{0,4}才能|靠.{0,5}网盘会员|需.{0,3}网盘会员"
+    r"|自己的?.{0,8}会员|会员(账户|账号|作为)")
+_FEE_MUST_BUY = re.compile(r"必须购买.{0,12}(服务|机顶盒)")
+_FEE_NODE_PAID = re.compile(r"付费机场推荐|推广链接|付费订阅推荐")
+_FEE_NODE_FREE = re.compile(r"免费(节点|机场|订阅|分享|梯子)")
+_FEE_APP_PART = re.compile(
+    r"高级(功能|版).{0,6}付费|付费.{0,4}(高级|专业)版|同步服务.{0,6}付费|内购")
+_FEE_APP_PAID = re.compile(r"付费下载|收费(应用|软件|下载)")
+
+
+def _fee_text(item):
+    return " ".join([item.get("name") or "", item.get("summary") or "",
+                     item.get("description") or ""])
+
+
+def _fee_status_video(item):
+    if _FEE_PAN_VIP.search(_fee_text(item)):
+        return "需自备会员"
+    if (item.get("access") or "") == "direct":
+        return "免费"
+    return "未确认"
+
+
+def _fee_status_book(item):
+    if (item.get("access") or "") == "direct":
+        return "免费"
+    if not item.get("auto") and "github" in (item.get("url") or ""):
+        return "免费"
+    return "未确认"
+
+
+def _fee_status_live(item):
+    if _FEE_MUST_BUY.search(_fee_text(item)):
+        return "收费"
+    if (item.get("access") or "") == "direct":
+        return "免费"
+    return "未确认"
+
+
+def _fee_status_node(item):
+    text = _fee_text(item)
+    # 主推付费机场/含推广链接的，即使兼有免费内容也标「收费」，宁严勿松：
+    # 用户要先知道这页在向他卖东西。
+    if _FEE_NODE_PAID.search(text):
+        return "收费"
+    if _FEE_NODE_FREE.search(text):
+        return "免费"
+    head = (item.get("name") or "") + (item.get("url") or "")
+    if re.search(r"free[-\s_]*(vpn|node|sub|server|proxy)", head, re.I):
+        return "免费"
+    return "未确认"
+
+
+def _fee_status_app(item):
+    text = _fee_text(item)
+    if _FEE_APP_PAID.search(text):
+        return "收费"
+    # 「没广告没内购」是否定句，先摘掉再判内购，防误伤（VLC 实测踩过）
+    clean = re.sub(r"没有?内购|无内购|零内购", "", text)
+    if _FEE_APP_PART.search(clean):
+        return "部分收费"
+    u = (item.get("url") or "")
+    # F-Droid 只收免费开源应用、GitHub 发布页免费下载，都是硬信号，
+    # 不看 access（人工精选条目 access 多为 unknown/proxy）
+    if "github" in u or "f-droid" in u:
+        return "免费"
+    if "开源" in text or "免费" in text:
+        return "免费"
+    return "未确认"
+
+
+_FEE_STATUS_FUNCS = {
+    "music": _fee_status_music,
+    "video": _fee_status_video,
+    "book": _fee_status_book,
+    "live": _fee_status_live,
+    "node": _fee_status_node,
+    "app": _fee_status_app,
+}
+
+
 def _is_soft_fetch_error(exc):
     """超时 / 连接被重置类错误判「软失败」（FIX17 A11）。
 
@@ -1809,7 +1898,9 @@ def process_item(slug, item, state_fails):
         _sw = _music_software(item)
         if _sw:
             set_detail(item, "适用软件", _sw)
-        set_detail(item, "收费情况", _fee_status_music(item))
+    _fee_fn = _FEE_STATUS_FUNCS.get(slug)
+    if _fee_fn:
+        set_detail(item, "收费情况", _fee_fn(item))
     today = today_cst()
     # 记住进来之前的连续失败次数：内容级失效要在旧账上接着记，
     # 不能被本轮的「网络通」先清零，否则永远攒不够移除次数
@@ -3583,8 +3674,9 @@ def build_item(slug, cand, material, new_id):
         item["summary"] = _cn[1].split("。")[0] + "。" if "。" in _cn[1] else _cn[1]
     # details：实测数据
     set_detail(item, "最近检查", f"{today_cst()} 通")
-    if slug == "music":
-        set_detail(item, "收费情况", _fee_status_music(item))
+    _fee_fn = _FEE_STATUS_FUNCS.get(slug)
+    if _fee_fn:
+        set_detail(item, "收费情况", _fee_fn(item))
     if material.get("counted"):
         set_detail(item, material["counted"][0], str(material["counted"][1]))
     gh = material.get("github")
