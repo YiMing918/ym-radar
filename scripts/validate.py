@@ -145,6 +145,14 @@ def main():
                 for lb in AI_CREDIT_LABELS_V:
                     if lb not in have:
                         problems.append(f"{tag}：AI 条目缺额度字段「{lb}」（查不到应填未公布）")
+            if slug == "music":
+                fee = ""
+                for dd in item.get("details") or []:
+                    if isinstance(dd, dict) and dd.get("label") == "收费情况":
+                        fee = str(dd.get("value") or "")
+                if fee not in ("免费", "需自备会员", "未确认", "收费"):
+                    problems.append(
+                        f"{tag}：音源条目缺「收费情况」标注（应为免费/需自备会员/未确认）")
             if slug == "apple" and (item.get("section") or "") == "ipasign":
                 typ = ""
                 for dd in item.get("details") or []:
