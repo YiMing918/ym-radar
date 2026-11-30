@@ -6865,6 +6865,9 @@ def _build_nodehub_item(fname, label, clients, parsed, new_id):
     set_detail(item, "适合客户端", clients)
     set_detail(item, "更新频率", "约 2 小时（来源标注）")
     set_detail(item, "信息来源", "NodeHub（crazygeeky.com）")
+    # FIX21 补漏：节点专属构造器不走 build_item，收费标签要在这里补，
+    # 否则同轮门禁必拦（2026-11-30 run 2 的 7 条 NodeHub 就是这么拦下的）
+    set_detail(item, "收费情况", _fee_status_node(item))
     return item
 
 
@@ -6894,6 +6897,8 @@ def _build_nodesradar_item(n_sources, new_id):
         set_detail(item, "收录上游", f"{n_sources} 个 GitHub 上游（解析其首页）")
     set_detail(item, "更新频率", "每 6 小时一轮（来源标注）")
     set_detail(item, "信息来源", "nodesradar.com")
+    # FIX21 补漏：同 NodeHub，节点专属构造器不走 build_item，标签这里补
+    set_detail(item, "收费情况", _fee_status_node(item))
     return item
 
 
