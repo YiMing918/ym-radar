@@ -33,6 +33,15 @@ OTHER_Q = ["免费时长", "额度", "申请要求", "能干什么"]
 AI_CREDIT_LABELS_V = ["首次注册送", "每天额度", "其他途径", "总额度",
                       "额度有效期", "是否要绑卡", "领取门槛",
                       "免费模型", "签到额度", "每周额度", "每月额度"]
+# FIX21：「收费情况」必带栏目与值域（与 collect.py 的 _FEE_STATUS_FUNCS 同步）
+FEE_VALUES_V = {
+    "music": ("免费", "需自备会员", "未确认", "收费"),
+    "video": ("免费", "需自备会员", "未确认", "收费"),
+    "book": ("免费", "未确认", "收费"),
+    "live": ("免费", "未确认", "收费"),
+    "node": ("免费", "未确认", "收费"),
+    "app": ("免费", "部分收费", "未确认", "收费"),
+}
 
 
 def expected_labels(slug, item):
@@ -145,14 +154,15 @@ def main():
                 for lb in AI_CREDIT_LABELS_V:
                     if lb not in have:
                         problems.append(f"{tag}：AI 条目缺额度字段「{lb}」（查不到应填未公布）")
-            if slug == "music":
+            if slug in FEE_VALUES_V:
                 fee = ""
                 for dd in item.get("details") or []:
                     if isinstance(dd, dict) and dd.get("label") == "收费情况":
                         fee = str(dd.get("value") or "")
-                if fee not in ("免费", "需自备会员", "未确认", "收费"):
+                if fee not in FEE_VALUES_V[slug]:
                     problems.append(
-                        f"{tag}：音源条目缺「收费情况」标注（应为免费/需自备会员/未确认）")
+                        f"{tag}：缺「收费情况」标注（应为"
+                        f"{'/'.join(FEE_VALUES_V[slug])}）")
             if slug == "apple" and (item.get("section") or "") == "ipasign":
                 typ = ""
                 for dd in item.get("details") or []:
