@@ -1742,6 +1742,32 @@ def _music_software(item):
                      if re.search(pat, text, re.I))
 
 
+# FIX21：音源栏目补「收费情况」——YM 2026-11-30 要求标清收不收费、
+# 要不要卡密。只认硬信号，认不出填「未确认」，绝不猜：
+#   1) 简介/摘要明说要拿自己的会员账号当音源（会员账户/会员作为/
+#      自己的…会员）→「需自备会员」（工具本身不收费，没会员用不上）；
+#   2) access=direct →「免费」：音源本体就是公开托管的源文件，
+#      能直连拿到的即免费（本栏的东西是文件本身，不是订阅服务）；
+#   3) 人工条目（非自动收录）且地址是公开 GitHub 源文件 →「免费」；
+#   其余 →「未确认」。
+_FEE_OWN_VIP = re.compile(
+    r"会员(账户|账号|作为)|自己的?.{0,8}会员|自备.{0,4}会员|集成.{0,10}会员账户")
+
+
+def _fee_status_music(item):
+    text = " ".join([item.get("name") or "", item.get("summary") or "",
+                     item.get("description") or ""])
+    if _FEE_OWN_VIP.search(text):
+        return "需自备会员"
+    if (item.get("access") or "") == "direct":
+        return "免费"
+    if not item.get("auto"):
+        u = (item.get("url") or "")
+        if "github" in u or u.endswith(".js"):
+            return "免费"
+    return "未确认"
+
+
 def _is_soft_fetch_error(exc):
     """超时 / 连接被重置类错误判「软失败」（FIX17 A11）。
 
@@ -1783,6 +1809,7 @@ def process_item(slug, item, state_fails):
         _sw = _music_software(item)
         if _sw:
             set_detail(item, "适用软件", _sw)
+        set_detail(item, "收费情况", _fee_status_music(item))
     today = today_cst()
     # 记住进来之前的连续失败次数：内容级失效要在旧账上接着记，
     # 不能被本轮的「网络通」先清零，否则永远攒不够移除次数
@@ -3556,6 +3583,8 @@ def build_item(slug, cand, material, new_id):
         item["summary"] = _cn[1].split("。")[0] + "。" if "。" in _cn[1] else _cn[1]
     # details：实测数据
     set_detail(item, "最近检查", f"{today_cst()} 通")
+    if slug == "music":
+        set_detail(item, "收费情况", _fee_status_music(item))
     if material.get("counted"):
         set_detail(item, material["counted"][0], str(material["counted"][1]))
     gh = material.get("github")
