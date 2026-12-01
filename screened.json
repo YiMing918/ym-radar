@@ -38,6 +38,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Angel Live - tvOS",
+   "url": "https://testflight.apple.com/join/2oZuwSHJ",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "AURIGA: Chariot Racing",
    "url": "https://testflight.apple.com/join/2vZxD2HX",
    "slug": "apple",
@@ -178,6 +184,12 @@
   {
    "name": "Reword Game",
    "url": "https://testflight.apple.com/join/7B6CMRnZ",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Spotify: Music and Podcasts",
+   "url": "https://testflight.apple.com/join/7lt2tesn",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -338,12 +350,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -404,68 +410,122 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Toastie: grilled cheese game",
-   "url": "https://apps.apple.com/us/app/toastie-grilled-cheese-game/id6813841355?uo=4",
+   "name": "Mouse · Keyboard",
+   "url": "https://apps.apple.com/us/app/mouse-keyboard/id1515294700",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：限免结束（价格回升）"
   },
   {
-   "name": "Typ - Searchable Documents",
-   "url": "https://testflight.apple.com/join/8XPynZGH",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Escape318/tvbox-sources",
-   "url": "https://raw.githubusercontent.com/Escape318/tvbox-sources/main/tvbox.json",
-   "slug": "video",
+   "name": "kirasync2748/kiraiptv",
+   "url": "https://github.com/kirasync2748/kiraiptv",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "harys722/is-a-dev-prototype",
-   "url": "http://iad.harys.is-a.dev",
-   "slug": "domain",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "lll33lll/best-cf-ips",
-   "url": "https://raw.githubusercontent.com/lll33lll/best-cf-ips/main/best-cf-ip-collected.txt",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "LeanBitLab/LeanBitLab",
-   "url": "https://github.com/LeanBitLab/LeanBitLab/releases",
+   "name": "Kingpangie/phonebridge",
+   "url": "https://github.com/Kingpangie/phonebridge/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "wisdom-km/k12-qbank",
-   "url": "https://github.com/wisdom-km/k12-qbank/releases",
+   "name": "yonivav/app-map",
+   "url": "https://github.com/yonivav/app-map/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "reihlinstinct/parking-reporter-app",
-   "url": "https://github.com/reihlinstinct/parking-reporter-app/releases",
+   "name": "HFO4AR/herdr-pocket",
+   "url": "https://github.com/HFO4AR/herdr-pocket/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "a-kay-raz/avio_mobile",
-   "url": "https://github.com/a-kay-raz/avio_mobile/releases",
+   "name": "clifarr/carstalker",
+   "url": "https://github.com/clifarr/carstalker/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "mrzmyr/pixy-mood-tracker-app",
-   "url": "https://github.com/mrzmyr/pixy-mood-tracker-app/releases",
+   "name": "VoidedKN0X/CtrlF-Droid",
+   "url": "https://github.com/VoidedKN0X/CtrlF-Droid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "red-xz/roktodata-khunjun",
-   "url": "https://github.com/red-xz/roktodata-khunjun/releases",
+   "name": "occiderunt/f-droid",
+   "url": "https://github.com/occiderunt/f-droid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "WhiteDNS/WhiteDNS-F-Droid",
+   "url": "https://github.com/WhiteDNS/WhiteDNS-F-Droid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Lord1Egypt/fdroid-open-source-catalog",
+   "url": "https://github.com/Lord1Egypt/fdroid-open-source-catalog/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "gabrielepmattia/gpm-apps-fdroid",
+   "url": "https://github.com/gabrielepmattia/gpm-apps-fdroid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "mounsokdara/fdroid",
+   "url": "https://github.com/mounsokdara/fdroid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "machtvapps/machtvapps.github.io",
+   "url": "https://github.com/machtvapps/machtvapps.github.io/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "JN0V/TraceGlass",
+   "url": "https://github.com/JN0V/TraceGlass/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Lauju1909/fdroid-repo",
+   "url": "https://github.com/Lauju1909/fdroid-repo/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "FossScout/FossScout",
+   "url": "https://github.com/FossScout/FossScout/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "surco-app/surco",
+   "url": "https://github.com/surco-app/surco/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "xbmc/xbmc",
+   "url": "https://github.com/xbmc/xbmc/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "fithisux/awesome-windows-foss",
+   "url": "https://github.com/fithisux/awesome-windows-foss/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "URUWorks/TeroSubtitler",
+   "url": "https://github.com/URUWorks/TeroSubtitler/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -482,14 +542,20 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "name": "lan741/horizon-ios",
+   "url": "https://github.com/lan741/horizon-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
    "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -538,12 +604,6 @@
   {
    "name": "momsbisburi/maldivescinema-ios",
    "url": "https://github.com/momsbisburi/maldivescinema-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lan741/horizon-ios",
-   "url": "https://github.com/lan741/horizon-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -680,47 +740,59 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "Challenge 0.1: a free OSINT CTF with prizes — Lavirent",
-   "url": "https://lavirent.com/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
-  },
-  {
-   "name": "Play — Challenge 0.1 — Lavirent",
-   "url": "https://lavirent.com/",
-   "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
-  },
-  {
-   "name": "geo-sleuth",
-   "url": "https://www.python.org/downloads/",
+   "name": "0xDanielLopez/phishunt-feed",
+   "url": "https://phishunt.io",
    "slug": "domain",
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   },
   {
-   "name": "Telegram Phone Number Checker",
-   "url": "https://pypi.org/project/telegram-phone-number-checker/",
+   "name": "WhoisFreaks/daily-newly-registered-domains",
+   "url": "https://whoisfreaks.com/products/newly-registered-domains",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "Sherlock",
-   "url": "https://sherlockproject.xyz",
+   "name": "dwightmulcahy/noip-bot",
+   "url": "https://hub.docker.com/r/dwightmulcahy/noip-bot/tags",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "Maigret",
-   "url": "https://maigret.app/gh",
+   "name": "find-xposed-magisk/cloudflare_temp_email",
+   "url": "https://api.star-history.com/svg?repos=dreamhunter2333/cloudflare_temp_email&type=Date&theme=dark",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址是徽章/打赏页（FIX20）"
+  },
+  {
+   "name": "adysec/top_1m_domains",
+   "url": "https://alexa.com",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "RuchikaChaurasia/spectral-checkpoint-selection",
+   "url": "https://drive.google.com/drive/folders/112iJXRXYml8QiohpJtn1PVJxiLnEVVDh?usp=sharing",
+   "slug": "domain",
+   "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
+  },
+  {
+   "name": "smetcz/newly-registered-domains",
+   "url": "https://smet.cz/nrd",
    "slug": "domain",
    "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
   },
   {
-   "name": "Namechk: Username & Domain Name Checker",
-   "url": "https://namechk.com/",
+   "name": "cenk/nrd",
+   "url": "https://cenk.app/nrd/",
    "slug": "domain",
-   "reason": "域名栏清理：与免费域名注册无关（FIX20）"
+   "reason": "域名栏清理：与免费域名注册无关或同家重复（FIX20）"
+  },
+  {
+   "name": "fufu1209/Typeless",
+   "url": "https://www.apple.com/macos/",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-11-30T18:16:59.571Z"
+ "updatedAt": "2026-12-01T08:45:13.938Z"
 }
