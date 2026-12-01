@@ -95,6 +95,14 @@
   "misses": 0,
   "name": "Codenames: Word Board Game"
  },
+ "1056813463": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Dunkin'"
+ },
  "1058959277": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -102,6 +110,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Uber Eats: Food & Groceries"
+ },
+ "1062022008": {
+  "first_free_seen": null,
+  "last_price": 19.99,
+  "last_seen": "2026-12-01",
+  "max_price": 19.99,
+  "misses": 0,
+  "name": "LumaFusion"
  },
  "1062745479": {
   "first_free_seen": null,
@@ -591,6 +607,14 @@
   "misses": 0,
   "name": "Giftful - Wishlist & Registry"
  },
+ "1451754591": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DoorDash - Dasher"
+ },
  "1451873044": {
   "first_free_seen": null,
   "last_price": 1.99,
@@ -793,7 +817,7 @@
  },
  "1515294700": {
   "first_free_seen": "2026-11-25",
-  "last_price": 0.0,
+  "last_price": 4.99,
   "last_seen": "2026-12-01",
   "max_price": 4.99,
   "misses": 0,
@@ -822,6 +846,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "TV Remote - Universal Control"
+ },
+ "1545013661": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Madewell"
  },
  "1551207253": {
   "first_free_seen": null,
@@ -1055,6 +1087,14 @@
   "misses": 0,
   "name": "Facebook"
  },
+ "288419283": {
+  "first_free_seen": null,
+  "last_price": 9.99,
+  "last_seen": "2026-12-01",
+  "max_price": 9.99,
+  "misses": 0,
+  "name": "RadarScope"
+ },
  "289894882": {
   "first_free_seen": null,
   "last_price": 0.99,
@@ -1198,6 +1238,14 @@
   "max_price": 4.99,
   "misses": 0,
   "name": "Catan Classic"
+ },
+ "335709058": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-01",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Stylebook"
  },
  "336860594": {
   "first_free_seen": null,
@@ -1439,6 +1487,14 @@
   "misses": 0,
   "name": "中国银行"
  },
+ "399857015": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Planet Fitness"
+ },
  "401626263": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -1454,6 +1510,14 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "SkyView®"
+ },
+ "405835358": {
+  "first_free_seen": null,
+  "last_price": 12.99,
+  "last_seen": "2026-12-01",
+  "max_price": 12.99,
+  "misses": 0,
+  "name": "MilGPS"
  },
  "406170251": {
   "first_free_seen": null,
@@ -1825,7 +1889,7 @@
  },
  "515114051": {
   "first_free_seen": null,
-  "last_price": 2.99,
+  "last_price": 9.99,
   "last_seen": "2026-12-01",
   "max_price": 10.0,
   "misses": 0,
@@ -2111,6 +2175,14 @@
   "misses": 0,
   "name": "Terraria"
  },
+ "6443686328": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Link to Windows"
+ },
  "6446901002": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
@@ -2342,6 +2414,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "DeepSeek - AI Assistant"
+ },
+ "6738342400": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-01",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Tampermonkey"
  },
  "6738534883": {
   "first_free_seen": null,
@@ -2647,6 +2727,14 @@
   "misses": 0,
   "name": "Muse from Meta"
  },
+ "6760255621": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-01",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Race Recorder Track Club"
+ },
  "6760536822": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -2734,6 +2822,14 @@
   "max_price": 12.99,
   "misses": 0,
   "name": "ONE PIECE: Grand Gourmet"
+ },
+ "6773453795": {
+  "first_free_seen": null,
+  "last_price": 3.99,
+  "last_seen": "2026-12-01",
+  "max_price": 3.99,
+  "misses": 0,
+  "name": "Black Sonata Board Game"
  },
  "6777792345": {
   "first_free_seen": null,
@@ -3079,6 +3175,14 @@
   "misses": 0,
   "name": "DeepHarness"
  },
+ "6835785807": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "思维盒ּּּּ子ּ"
+ },
  "6837076125": {
   "first_free_seen": null,
   "last_price": 4.99,
@@ -3175,6 +3279,14 @@
   "misses": 0,
   "name": "Peek Calendar – Simple Cal"
  },
+ "791467318": {
+  "first_free_seen": null,
+  "last_price": 79.99,
+  "last_seen": "2026-12-01",
+  "max_price": 79.99,
+  "misses": 0,
+  "name": "Vargo Anesthesia Mega App"
+ },
  "796339836": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3246,6 +3358,14 @@
   "max_price": 3.99,
   "misses": 0,
   "name": "Mini Metro"
+ },
+ "842842640": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Google Docs"
  },
  "860384719": {
   "first_free_seen": null,
