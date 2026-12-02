@@ -110,12 +110,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "ShoutLine!",
-   "url": "https://testflight.apple.com/join/5MqUeG59",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
    "slug": "apple",
@@ -188,12 +182,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spotify: Music and Podcasts",
-   "url": "https://testflight.apple.com/join/7lt2tesn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Easy List Plan",
    "url": "https://testflight.apple.com/join/7qcqzkuD",
    "slug": "apple",
@@ -250,6 +238,12 @@
   {
    "name": "微博",
    "url": "https://testflight.apple.com/join/9GTuC9Ri",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "和风天气 - 可视化天气 beta",
+   "url": "https://testflight.apple.com/join/9KR0Xx7E",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -350,6 +344,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -392,52 +392,106 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "UniFi Protect",
-   "url": "https://testflight.apple.com/join/EkFJsGvX",
+   "name": "Pallas Agent",
+   "url": "https://testflight.apple.com/join/73Pbt1su",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Sojourner: Habits &amp; Training",
-   "url": "https://testflight.apple.com/join/FM5Tw7G5",
+   "name": "Elliot Wallet",
+   "url": "https://testflight.apple.com/join/CmugdxeX",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Jump Desktop (RDP, VNC, Fluid)",
-   "url": "https://apps.apple.com/us/app/jump-desktop-rdp-vnc-fluid/id364876095?uo=4",
+   "name": "Yedu — Simple Local Ebook Reader",
+   "url": "https://testflight.apple.com/join/CnAUBj6f",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Hamburger Hill",
-   "url": "https://apps.apple.com/us/app/hamburger-hill/id6834473200?uo=4",
-   "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
-  },
-  {
-   "name": "wgsjjj/tvbox-spiders",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/wgsjjj/tvbox-spiders/main/tvbox.json",
-   "slug": "video",
+   "name": "clevebitr/legado-with-flutter",
+   "url": "https://github.com/clevebitr/legado-with-flutter",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "jingzhao-l/ChatToComputerMCP",
-   "url": "https://github.com/jingzhao-l/ChatToComputerMCP/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "Dendi213/legado-rule",
+   "url": "https://github.com/Dendi213/legado-rule",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "klbk/aura-switcher-app",
-   "url": "https://github.com/klbk/aura-switcher-app/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "ThreatFox | User threatcluster",
-   "url": "https://community.abuse.ch",
+   "name": "morningstarbenedict/einfach-gelesen",
+   "url": "https://github.com/morningstarbenedict/einfach-gelesen",
    "slug": "domain",
-   "reason": "与域名注册无关的误收录（FIX17 深审清理）"
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "auric/arbareto",
+   "url": "https://github.com/auric/arbareto/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Nhan2904/tibia-nodie-companion",
+   "url": "https://github.com/Nhan2904/tibia-nodie-companion/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Crokily/pi-durable-bot",
+   "url": "https://github.com/Crokily/pi-durable-bot/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "timschneeb/app-crawler",
+   "url": "https://github.com/timschneeb/app-crawler/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "RogerioDoCarmo/morse_app-android",
+   "url": "https://github.com/RogerioDoCarmo/morse_app-android/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "2113apps/verified-android-apps",
+   "url": "https://github.com/2113apps/verified-android-apps/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "aiko929/ShareScreenWeb",
+   "url": "https://github.com/aiko929/ShareScreenWeb/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "krishnakantnagina/pdf-editor-app",
+   "url": "https://github.com/krishnakantnagina/pdf-editor-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "nijatva/nijatva-suite",
+   "url": "https://github.com/nijatva/nijatva-suite/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "DiM-SoTiS/apps-catalog",
+   "url": "https://github.com/DiM-SoTiS/apps-catalog/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "springmusk026/tithimala",
+   "url": "https://github.com/springmusk026/tithimala/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -650,5 +704,5 @@
    "reason": "坏数据清理：标题是报错页文本（FIX19）"
   }
  ],
- "updatedAt": "2026-12-02T10:15:51.778Z"
+ "updatedAt": "2026-12-02T10:58:16.987Z"
 }

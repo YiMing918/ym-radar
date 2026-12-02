@@ -847,6 +847,14 @@
   "misses": 0,
   "name": "Mouse · Keyboard"
  },
+ "1533979882": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-02",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Northgard"
+ },
  "1536762482": {
   "first_free_seen": null,
   "last_price": 4.99,
@@ -910,6 +918,14 @@
   "max_price": 1.99,
   "misses": 0,
   "name": "Taboo"
+ },
+ "1576763082": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-02",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "女帝的日常"
  },
  "1578203914": {
   "first_free_seen": null,
@@ -1756,7 +1772,7 @@
   "last_price": 0.0,
   "last_seen": "2026-12-02",
   "max_price": 0.0,
-  "misses": 1,
+  "misses": 2,
   "name": "腾讯视频-蒋欣李光洁领衔《多喜一家人》"
  },
  "459313476": {
@@ -1862,6 +1878,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Chick-fil-A"
+ },
+ "491024740": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-02",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "驾考宝典-科一科四驾驶证考试驾考通模拟考驾照摩托车考试"
  },
  "493489515": {
   "first_free_seen": null,
@@ -2911,6 +2935,14 @@
   "misses": 0,
   "name": "Order Automatica"
  },
+ "6779464388": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-02",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "ChoCho: Y2K,波点,拼贴"
+ },
  "6781631808": {
   "first_free_seen": null,
   "last_price": 3.99,
@@ -2942,6 +2974,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "2AM CAM"
+ },
+ "6794501026": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-02",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Grok Bot"
  },
  "6800616114": {
   "first_free_seen": null,
