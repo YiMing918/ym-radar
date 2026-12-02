@@ -1,8 +1,8 @@
 # 雷达站 · ym-radar
 
-一个**全自动的免费资源雷达站**：13 个栏目、3800+ 条资源，全部由脚本自动采集、自动验活、自动清理——没人管它，它也能自己一直更新、一直活着。站点是纯静态页（`index.html` + `data.json`），部署在 Cloudflare Pages 上，仓库推什么它显示什么，每月花费 0 元。
+一个**全自动的免费资源雷达站**：13 个栏目、4100+ 条资源，全部由脚本自动采集、自动验活、自动清理——没人管它，它也能自己一直更新、一直活着。站点是纯静态页（`index.html` + `data.json`），部署在 Cloudflare Pages 上，仓库推什么它显示什么，每月花费 0 元。
 
-[![自动采集](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml/badge.svg)](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml) ![栏目](https://img.shields.io/badge/栏目-13%20类-blue) ![条目](https://img.shields.io/badge/条目-3800%2B-brightgreen) ![更新](https://img.shields.io/badge/更新-每%206%20小时-orange) ![费用](https://img.shields.io/badge/费用-0%20元-brightgreen) [![Stars](https://img.shields.io/github/stars/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/stargazers) [![Forks](https://img.shields.io/github/forks/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/forks) [![License](https://img.shields.io/github/license/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/blob/main/LICENSE) ![最近提交](https://img.shields.io/github/last-commit/YiMing918/ym-radar)
+[![自动采集](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml/badge.svg)](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml) ![栏目](https://img.shields.io/badge/栏目-13%20类-blue) ![条目](https://img.shields.io/badge/条目-4100%2B-brightgreen) ![更新](https://img.shields.io/badge/更新-每%206%20小时-orange) ![费用](https://img.shields.io/badge/费用-0%20元-brightgreen) [![Stars](https://img.shields.io/github/stars/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/stargazers) [![Forks](https://img.shields.io/github/forks/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/forks) [![License](https://img.shields.io/github/license/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/blob/main/LICENSE) ![最近提交](https://img.shields.io/github/last-commit/YiMing918/ym-radar)
 
 **[13 个栏目一览](#13-个栏目一览) · [自动更新机制](#它怎么保证一直活着) · [自己搭一个](#自己搭一个fork--部署) · [仓库结构](#仓库结构)**
 
@@ -122,7 +122,7 @@
 想自己跑一份的话，整套东西都在这个仓库里，不需要任何私人令牌和服务器：
 
 1. **Fork 本仓库**到你自己的 GitHub 名下。仓库自带的 `data.json` 就是一份
-   现成数据，你的站一上线就有 3800+ 条内容打底，之后每轮采集在此基础上更新。
+   现成数据，你的站一上线就有 4100+ 条内容打底，之后每轮采集在此基础上更新。
 2. **启用 Actions。** GitHub 对 Fork 来的仓库默认禁用定时工作流：打开你
    Fork 后仓库的「Actions」页，把「自动采集（每 6 小时）」和「每月心跳保活」
    两个工作流启用。采集只用仓库自带的 `GITHUB_TOKEN` 给 GitHub API 提限额，
