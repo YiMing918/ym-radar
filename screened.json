@@ -1,5 +1,5 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "removed": [
   {
    "name": "Feedly",
@@ -100,12 +100,6 @@
   {
    "name": "AmazFaces",
    "url": "https://testflight.apple.com/join/4hBEKHHg",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Anvil – Offline AI Assistant",
-   "url": "https://testflight.apple.com/join/5JGCZpxt",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -320,6 +314,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Facebook",
+   "url": "https://testflight.apple.com/join/C1a3MRG4",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -346,12 +346,6 @@
   {
    "name": "Buffer: Social Media Manager",
    "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -410,104 +404,62 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "腾讯视频-《斗破苍穹剧场版》国漫史诗终章",
-   "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91-%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E5%89%A7%E5%9C%BA%E7%89%88-%E5%9B%BD%E6%BC%AB%E5%8F%B2%E8%AF%97%E7%BB%88%E7%AB%A0/id458318329",
+   "name": "SVPlayer All-Purpose Video Player",
+   "url": "https://testflight.apple.com/join/49dRUA4r",
    "slug": "apple",
-   "reason": "苹果栏：商店下架（连续 3 轮查不到）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "nijatva/nijatva-design",
-   "url": "https://github.com/nijatva/nijatva-design/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "DuetFlow: Tasks for Two",
+   "url": "https://testflight.apple.com/join/DFBEKGJH",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "nijatva/nijatva-core",
-   "url": "https://github.com/nijatva/nijatva-core/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "arthurdcosta311-sketch/linconkerinal",
+   "url": "https://github.com/arthurdcosta311-sketch/linconkerinal/releases",
+   "slug": "apple",
+   "reason": "连续 3 次验活不通"
   },
   {
-   "name": "spectre-oss/shiraz",
-   "url": "https://github.com/spectre-oss/shiraz/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "hubeizgd1979/tvbox-merge",
+   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/hubeizgd1979/tvbox-merge/main/config_all.json",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "totaldrop-app/totaldrop",
-   "url": "https://github.com/totaldrop-app/totaldrop/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "hubeizgd1979/tvbox-config",
+   "url": "https://github.com/hubeizgd1979/tvbox-config",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "iVamsi/SnapNotify",
-   "url": "https://github.com/iVamsi/SnapNotify/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "fans163/TVBoxgx",
+   "url": "https://github.com/fans163/TVBoxgx",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "sjfc123/deepseek-replica-community",
-   "url": "https://github.com/sjfc123/deepseek-replica-community/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "aucrazy-p/tvbox-source",
+   "url": "https://github.com/aucrazy-p/tvbox-source",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Scrut1ny/GrapheneOS-Guide",
-   "url": "https://github.com/Scrut1ny/GrapheneOS-Guide/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "Einck0/LegadoSource",
+   "url": "https://raw.githubusercontent.com/Einck0/LegadoSource/main/mangahub.json",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "litetex/fdroid-pages",
-   "url": "https://github.com/litetex/fdroid-pages/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "yongce-liu/proxy-pool",
+   "url": "https://gh-proxy.com/raw.githubusercontent.com/yongce-liu/proxy-pool/main/v2ray.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "zustuser/yomerune-fdroid",
-   "url": "https://github.com/zustuser/yomerune-fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "OpenTubeX/fdroid",
-   "url": "https://github.com/OpenTubeX/fdroid/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "oxcl/fdroid-repo-tasker",
-   "url": "https://github.com/oxcl/fdroid-repo-tasker/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "herbiewalker/tryst",
-   "url": "https://github.com/herbiewalker/tryst/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "tjerk-git/misty-steps",
-   "url": "https://github.com/tjerk-git/misty-steps/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "level-98/mailcrane",
-   "url": "https://github.com/level-98/mailcrane/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "yaromeh13/Hamrahang",
-   "url": "https://github.com/yaromeh13/Hamrahang/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "Space4414/Kujaku",
-   "url": "https://github.com/Space4414/Kujaku/releases",
+   "name": "quibbler01/SevenMusic",
+   "url": "https://github.com/quibbler01/SevenMusic/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -710,5 +662,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-03T14:38:06.048Z"
+ "updatedAt": "2026-12-03T18:39:01.448Z"
 }
