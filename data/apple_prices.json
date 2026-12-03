@@ -393,7 +393,7 @@
  },
  "1291427111": {
   "first_free_seen": null,
-  "last_price": 0.99,
+  "last_price": 6.99,
   "last_seen": "2026-12-03",
   "max_price": 7.0,
   "misses": 0,
@@ -1828,7 +1828,7 @@
   "last_price": 0.0,
   "last_seen": "2026-12-03",
   "max_price": 0.0,
-  "misses": 2,
+  "misses": 3,
   "name": "腾讯视频-蒋欣李光洁领衔《多喜一家人》"
  },
  "459313476": {
@@ -1943,6 +1943,14 @@
   "misses": 0,
   "name": "Okta Verify"
  },
+ "491024740": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-03",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "驾考宝典-科一科四驾驶证考试驾考通模拟考驾照摩托车考试"
+ },
  "493489515": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -1974,6 +1982,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Alibaba.com B2B Trade App"
+ },
+ "504274740": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-03",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "猫眼-演唱会音乐节脱口秀电影话剧音乐剧展览密室逃脱剧本杀玩乐"
  },
  "507097717": {
   "first_free_seen": null,
@@ -3167,6 +3183,14 @@
   "misses": 0,
   "name": "Tiny Computers"
  },
+ "6817019580": {
+  "first_free_seen": null,
+  "last_price": 9.99,
+  "last_seen": "2026-12-03",
+  "max_price": 9.99,
+  "misses": 0,
+  "name": "Door Kickers 2"
+ },
  "6817070335": {
   "first_free_seen": null,
   "last_price": 4.99,
@@ -3214,6 +3238,14 @@
   "max_price": 4.99,
   "misses": 0,
   "name": "TypeDraw"
+ },
+ "6822574853": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-03",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "FanEar - All-Day Watch Agent"
  },
  "6822730153": {
   "first_free_seen": null,
@@ -3406,6 +3438,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "思维盒ּּּּ子ּ"
+ },
+ "6836381482": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-03",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Rudolph, Snowman and Santa"
  },
  "6837076125": {
   "first_free_seen": null,
