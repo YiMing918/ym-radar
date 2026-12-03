@@ -308,6 +308,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Meowtch: Cat Dating &amp; Friends",
+   "url": "https://testflight.apple.com/join/Bxv6BpKz",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "NPMusic",
    "url": "https://testflight.apple.com/join/BzeDCYX4",
    "slug": "apple",
@@ -392,104 +398,116 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pallas Agent",
-   "url": "https://testflight.apple.com/join/73Pbt1su",
+   "name": "UniFi Protect",
+   "url": "https://testflight.apple.com/join/EkFJsGvX",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Elliot Wallet",
-   "url": "https://testflight.apple.com/join/CmugdxeX",
+   "name": "Sojourner: Habits &amp; Training",
+   "url": "https://testflight.apple.com/join/FM5Tw7G5",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yedu — Simple Local Ebook Reader",
-   "url": "https://testflight.apple.com/join/CnAUBj6f",
+   "name": "腾讯视频-《斗破苍穹剧场版》国漫史诗终章",
+   "url": "https://apps.apple.com/cn/app/%E8%85%BE%E8%AE%AF%E8%A7%86%E9%A2%91-%E6%96%97%E7%A0%B4%E8%8B%8D%E7%A9%B9%E5%89%A7%E5%9C%BA%E7%89%88-%E5%9B%BD%E6%BC%AB%E5%8F%B2%E8%AF%97%E7%BB%88%E7%AB%A0/id458318329",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏：商店下架（连续 3 轮查不到）"
   },
   {
-   "name": "clevebitr/legado-with-flutter",
-   "url": "https://github.com/clevebitr/legado-with-flutter",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Dendi213/legado-rule",
-   "url": "https://github.com/Dendi213/legado-rule",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "morningstarbenedict/einfach-gelesen",
-   "url": "https://github.com/morningstarbenedict/einfach-gelesen",
-   "slug": "domain",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "auric/arbareto",
-   "url": "https://github.com/auric/arbareto/releases",
+   "name": "nijatva/nijatva-design",
+   "url": "https://github.com/nijatva/nijatva-design/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "Nhan2904/tibia-nodie-companion",
-   "url": "https://github.com/Nhan2904/tibia-nodie-companion/releases",
+   "name": "nijatva/nijatva-core",
+   "url": "https://github.com/nijatva/nijatva-core/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "Crokily/pi-durable-bot",
-   "url": "https://github.com/Crokily/pi-durable-bot/releases",
+   "name": "spectre-oss/shiraz",
+   "url": "https://github.com/spectre-oss/shiraz/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "timschneeb/app-crawler",
-   "url": "https://github.com/timschneeb/app-crawler/releases",
+   "name": "totaldrop-app/totaldrop",
+   "url": "https://github.com/totaldrop-app/totaldrop/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "RogerioDoCarmo/morse_app-android",
-   "url": "https://github.com/RogerioDoCarmo/morse_app-android/releases",
+   "name": "iVamsi/SnapNotify",
+   "url": "https://github.com/iVamsi/SnapNotify/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "2113apps/verified-android-apps",
-   "url": "https://github.com/2113apps/verified-android-apps/releases",
+   "name": "sjfc123/deepseek-replica-community",
+   "url": "https://github.com/sjfc123/deepseek-replica-community/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "aiko929/ShareScreenWeb",
-   "url": "https://github.com/aiko929/ShareScreenWeb/releases",
+   "name": "Scrut1ny/GrapheneOS-Guide",
+   "url": "https://github.com/Scrut1ny/GrapheneOS-Guide/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "krishnakantnagina/pdf-editor-app",
-   "url": "https://github.com/krishnakantnagina/pdf-editor-app/releases",
+   "name": "litetex/fdroid-pages",
+   "url": "https://github.com/litetex/fdroid-pages/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "nijatva/nijatva-suite",
-   "url": "https://github.com/nijatva/nijatva-suite/releases",
+   "name": "zustuser/yomerune-fdroid",
+   "url": "https://github.com/zustuser/yomerune-fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "DiM-SoTiS/apps-catalog",
-   "url": "https://github.com/DiM-SoTiS/apps-catalog/releases",
+   "name": "OpenTubeX/fdroid",
+   "url": "https://github.com/OpenTubeX/fdroid/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "springmusk026/tithimala",
-   "url": "https://github.com/springmusk026/tithimala/releases",
+   "name": "oxcl/fdroid-repo-tasker",
+   "url": "https://github.com/oxcl/fdroid-repo-tasker/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "herbiewalker/tryst",
+   "url": "https://github.com/herbiewalker/tryst/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "tjerk-git/misty-steps",
+   "url": "https://github.com/tjerk-git/misty-steps/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "level-98/mailcrane",
+   "url": "https://github.com/level-98/mailcrane/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "yaromeh13/Hamrahang",
+   "url": "https://github.com/yaromeh13/Hamrahang/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Space4414/Kujaku",
+   "url": "https://github.com/Space4414/Kujaku/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -512,6 +530,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "illixion/Apparition",
+   "url": "https://github.com/illixion/Apparition/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "lan741/horizon-ios",
    "url": "https://github.com/lan741/horizon-ios/releases",
    "slug": "apple",
@@ -526,12 +550,6 @@
   {
    "name": "scs0209/app-anatomy",
    "url": "https://github.com/scs0209/app-anatomy/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "illixion/Apparition",
-   "url": "https://github.com/illixion/Apparition/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -690,13 +708,7 @@
    "url": "https://github.com/galzarachovitz-cyber/clearflow-dist/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "NightVibes33/puter-image-studio-ios",
-   "url": "https://github.com/NightVibes33/puter-image-studio-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-03T01:19:53.661Z"
+ "updatedAt": "2026-12-03T14:38:06.048Z"
 }
