@@ -267,6 +267,17 @@
     "parse": "取仓库名+主页+简介作候选",
     "query": "free iptv",
     "type": "github_search"
+   },
+   {
+    "items": [
+     {
+      "desc": "iptv-api 官方 gd 分支自动采集测速成品，每日两次更新",
+      "name": "Guovin/iptv-api 每日测速直播源",
+      "url": "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+     }
+    ],
+    "parse": "iptv-api 官方演示分支的测速成品 m3u，直接当直播源候选",
+    "type": "direct"
    }
   ],
   "music": [
@@ -434,6 +445,11 @@
     "parse": "TVBox 配置，取 sites 数组的 name+api 作单个接口候选",
     "type": "repo_json",
     "url": "https://raw.githubusercontent.com/gaotianliuyun/gao/master/js.json"
+   },
+   {
+    "parse": "追剧资源导航（awesome-zhuiju-free 官网，人工精选＋每日检测有效性），抓页面外链作候选",
+    "type": "page_links",
+    "url": "https://zhuiju.me"
    }
   ],
   "proxy": [
