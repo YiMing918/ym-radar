@@ -386,44 +386,44 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "cyhub1122/tvbox",
-   "url": "https://github.com/cyhub1122/tvbox",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "CineYore/tvbox",
-   "url": "https://github.com/CineYore/tvbox",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "HUANGCHANGXIN2/yingxia-kazumi-rules",
-   "url": "https://raw.githubusercontent.com/HUANGCHANGXIN2/yingxia-kazumi-rules/main/yingxia.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "baixiao0919/folia-mod-lx-workspace",
-   "url": "https://github.com/baixiao0919/folia-mod-lx-workspace",
+   "name": "dyr1980/MusicFree",
+   "url": "https://raw.gitcode.com/maotoumao/MusicFreePlugins/raw/master/plugins.json",
    "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "womomo8/IPTV-Direct",
-   "url": "https://raw.githubusercontent.com/womomo8/IPTV-Direct/main/output/iptv.m3u",
-   "slug": "live",
+   "name": "Neighboth/GPUHub",
+   "url": "https://github.com/Neighboth/GPUHub",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "eric-m1p/tivo4k-guide",
-   "url": "https://github.com/eric-m1p/tivo4k-guide",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
+   "name": "Open-Source-Windows-Software/.github",
+   "url": "https://github.com/Open-Source-Windows-Software/.github/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "NatSchooler/free-podcast-editor",
-   "url": "https://github.com/NatSchooler/free-podcast-editor/releases",
+   "name": "massive-development/openmixer",
+   "url": "https://github.com/massive-development/openmixer/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "TeamNeoUtl/NeoUtl",
+   "url": "https://github.com/TeamNeoUtl/NeoUtl/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "amaisashvili/flosim",
+   "url": "https://github.com/amaisashvili/flosim/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "jeremdevgit/jeremdevgit",
+   "url": "https://github.com/jeremdevgit/jeremdevgit/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -618,7 +618,13 @@
    "url": "https://github.com/galzarachovitz-cyber/clearflow-dist/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-05T11:17:06.883Z"
+ "updatedAt": "2026-12-05T15:19:26.236Z"
 }
