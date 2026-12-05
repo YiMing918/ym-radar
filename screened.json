@@ -404,38 +404,110 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "jd-chiles/freebench-v3",
-   "url": "https://freebench-v3.vercel.app",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "arthurdcosta311-sketch/linconkerinal",
-   "url": "https://github.com/arthurdcosta311-sketch/linconkerinal/releases",
-   "slug": "apple",
-   "reason": "连续 3 次验活不通"
-  },
-  {
-   "name": "seayuncode/seadeyuan",
-   "url": "https://gh-proxy.org/https://raw.githubusercontent.com/seayuncode/seadeyuan/main/json/seadeyuan.json",
+   "name": "shawun2026/fwd-rex-webhtv",
+   "url": "https://raw.githubusercontent.com/caiwenjie17-a11y/fwd-rex-webhtv/main/vod_lite.json",
    "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "zjpm-commits/foobar-Lxbox-for-jsplitter",
-   "url": "https://github.com/zjpm-commits/foobar-Lxbox-for-jsplitter",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "OpenVFR/openvfr-app",
-   "url": "https://github.com/OpenVFR/openvfr-app/releases",
+   "name": "Alexandr-Paleev/CloudStorageApp-Ionic",
+   "url": "https://github.com/Alexandr-Paleev/CloudStorageApp-Ionic/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "AsoBeast/asobeast",
-   "url": "https://github.com/AsoBeast/asobeast/releases",
+   "name": "stcksmsh/overgrown",
+   "url": "https://github.com/stcksmsh/overgrown/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "MhamzaM/MhamzaM.github.io",
+   "url": "https://github.com/MhamzaM/MhamzaM.github.io/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "echovaultstudio/Siansa",
+   "url": "https://github.com/echovaultstudio/Siansa/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "kirill-markin/flashcards-open-source-app",
+   "url": "https://github.com/kirill-markin/flashcards-open-source-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Digaro24-ux/DIVINE-IDM",
+   "url": "https://github.com/Digaro24-ux/DIVINE-IDM/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "MediaVerseStudio/MediaVerse-Studio",
+   "url": "https://github.com/MediaVerseStudio/MediaVerse-Studio/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "AegirAexx/icelandic-keyboard-layout-android",
+   "url": "https://github.com/AegirAexx/icelandic-keyboard-layout-android/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "pronzzz/awesome-android-foss",
+   "url": "https://github.com/pronzzz/awesome-android-foss/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "M1ztick/insertabot-android",
+   "url": "https://github.com/M1ztick/insertabot-android/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "GitKama/AppTide",
+   "url": "https://github.com/GitKama/AppTide/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "D3SOX/awesome-software",
+   "url": "https://github.com/D3SOX/awesome-software/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "kristiangl/OpenArchBIM",
+   "url": "https://github.com/kristiangl/OpenArchBIM/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "gorkemguler/MetaScout",
+   "url": "https://github.com/gorkemguler/MetaScout/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "TatshSiow/Winderust",
+   "url": "https://github.com/TatshSiow/Winderust/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "frankShan001/CutVoke",
+   "url": "https://github.com/frankShan001/CutVoke/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "Vasicica/CoMic",
+   "url": "https://github.com/Vasicica/CoMic/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -630,19 +702,7 @@
    "url": "https://github.com/galzarachovitz-cyber/clearflow-dist/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "NightVibes33/puter-image-studio-ios",
-   "url": "https://github.com/NightVibes33/puter-image-studio-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "zhaozhaozha/iptv-sources",
-   "url": "https://www.videolan.org/vlc/",
-   "slug": "video",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-04T20:57:51.969Z"
+ "updatedAt": "2026-12-05T07:24:42.531Z"
 }
