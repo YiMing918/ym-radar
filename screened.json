@@ -386,46 +386,34 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "GD2021/z-box-watch",
-   "url": "https://github.com/GD2021/z-box-watch",
+   "name": "HUANGCHANGXIN2/xifan-danmaku-proxy",
+   "url": "https://github.com/HUANGCHANGXIN2/xifan-danmaku-proxy",
    "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "m3u-iptv/live",
-   "url": "https://github.com/m3u-iptv/live",
+   "name": "jia070310/lemon-muisc",
+   "url": "https://github.com/jia070310/lemon-muisc",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Max4ev1r/iptv-subscription",
+   "url": "https://raw.githubusercontent.com/Max4ev1r/iptv-subscription/main/tv-fast.m3u",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "nulldev85/Aether",
-   "url": "https://github.com/nulldev85/Aether",
+   "name": "nekuneko/tdtplayer",
+   "url": "https://github.com/nekuneko/tdtplayer",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Edsel-Rahimi/YUEL",
-   "url": "https://edsel-rahimi.github.io/YUEL/",
-   "slug": "service",
+   "name": "xiuse/ACME-HTML-Web-Browser-Client",
+   "url": "https://acme.xi.to",
+   "slug": "domain",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Edsel-Rahimi/Ariston",
-   "url": "https://raw.githubusercontent.com/Edsel-Rahimi/Ariston/data/gold.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "HotDrify/drifyconfigs",
-   "url": "https://raw.githubusercontent.com/HotDrify/drifyconfigs/refs/heads/master/subscribes/subs.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "faizhussain7/Lumen",
-   "url": "https://github.com/faizhussain7/Lumen/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -618,13 +606,7 @@
    "url": "https://github.com/galzarachovitz-cyber/clearflow-dist/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-05T23:59:34.564Z"
+ "updatedAt": "2026-12-06T05:32:50.436Z"
 }

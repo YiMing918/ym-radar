@@ -1863,6 +1863,14 @@
   "misses": 0,
   "name": "快手"
  },
+ "443321291": {
+  "first_free_seen": null,
+  "last_price": 1.99,
+  "last_seen": "2026-12-06",
+  "max_price": 1.99,
+  "misses": 0,
+  "name": "CCW – Concealed Carry 50 State"
+ },
  "444553167": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -2943,6 +2951,14 @@
   "misses": 0,
   "name": "Doka Cam"
  },
+ "6751375364": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-06",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "AgeEra - Face & Photo AI"
+ },
  "6751921248": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3702,6 +3718,14 @@
   "max_price": 4.99,
   "misses": 0,
   "name": "VB Mafia Gauges"
+ },
+ "6838253292": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-06",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Drink the Ocean!"
  },
  "6838599710": {
   "first_free_seen": null,
