@@ -380,39 +380,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Documents by Readdle",
-   "url": "https://testflight.apple.com/join/EOPEVoDA",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HUANGCHANGXIN2/xifan-danmaku-proxy",
-   "url": "https://github.com/HUANGCHANGXIN2/xifan-danmaku-proxy",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "jia070310/lemon-muisc",
-   "url": "https://github.com/jia070310/lemon-muisc",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Max4ev1r/iptv-subscription",
-   "url": "https://raw.githubusercontent.com/Max4ev1r/iptv-subscription/main/tv-fast.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "nekuneko/tdtplayer",
-   "url": "https://github.com/nekuneko/tdtplayer",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "xiuse/ACME-HTML-Web-Browser-Client",
-   "url": "https://acme.xi.to",
-   "slug": "domain",
+   "name": "PipedreamHQ/pipedream",
+   "url": "https://pipedream.com",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -608,5 +578,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-06T05:32:50.436Z"
+ "updatedAt": "2026-12-06T15:16:25.178Z"
 }
