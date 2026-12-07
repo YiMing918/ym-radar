@@ -2719,6 +2719,14 @@
   "misses": 0,
   "name": "Papa's Paleteria To Go!"
  },
+ "6479529917": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-07",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "BitePal: Food Calorie Tracker"
+ },
  "6480136315": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3710,6 +3718,14 @@
   "max_price": 2.99,
   "misses": 0,
   "name": "Clackity – Split Flap Clock"
+ },
+ "6833706795": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-07",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "On Point: Upland Bird Hunting"
  },
  "6834148108": {
   "first_free_seen": null,
