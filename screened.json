@@ -1,5 +1,5 @@
 {
- "date": "2026-12-06",
+ "date": "2026-12-07",
  "removed": [
   {
    "name": "Feedly",
@@ -100,6 +100,12 @@
   {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "HLSDownloader",
+   "url": "https://testflight.apple.com/join/5yWqNvbx",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -350,12 +356,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Accretion: The Vein",
-   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -374,15 +374,21 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
+   "name": "AppList: Bookmark Favorites",
+   "url": "https://testflight.apple.com/join/DbhMQhzu",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "PipedreamHQ/pipedream",
-   "url": "https://pipedream.com",
-   "slug": "service",
+   "name": "SixYin 六音源",
+   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/sixyin/latest.js",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "ikun 源",
+   "url": "https://raw.githubusercontent.com/pdone/lx-music-source/main/ikun/latest.js",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -578,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-06T15:16:25.178Z"
+ "updatedAt": "2026-12-07T00:08:23.994Z"
 }
