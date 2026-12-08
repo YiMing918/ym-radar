@@ -116,12 +116,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "HLSDownloader",
-   "url": "https://testflight.apple.com/join/5yWqNvbx",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "YACReader",
    "url": "https://testflight.apple.com/join/5zhB7sRP",
    "slug": "apple",
@@ -380,21 +374,51 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Dulus",
-   "url": "https://testflight.apple.com/join/5mH5sY16",
+   "name": "Bulletide: Pantry overrun",
+   "url": "https://testflight.apple.com/join/EFmzFhWQ",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
+   "name": "CoMaps",
+   "url": "https://testflight.apple.com/join/EGSsGRn7",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Shraddha-Saknure/Scalable-Static-Website-with-S3-Cloudflare-GitHub-Actions",
-   "url": "http://shraddha-photography-site.s3-website-us-east-1.amazonaws.com",
+   "name": "JimWishnone/TVBoxB",
+   "url": "https://github.com/JimWishnone/TVBoxB",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "acientemple/ElegantMusic",
+   "url": "https://github.com/acientemple/ElegantMusic",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "baidudock/ElegantMusic",
+   "url": "https://github.com/baidudock/ElegantMusic",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "MurrayCMY/sendfolio",
+   "url": "https://docs.yourcompany.com/healthz",
    "slug": "service",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "etrati-ge/Etrati",
+   "url": "https://github.com/etrati-ge/Etrati",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "lanopivijo93782-ops/hiddify-vless-xhttp-parser",
+   "url": "https://raw.githubusercontent.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser/main/sub/subscription.txt",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -410,14 +434,14 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -582,7 +606,13 @@
    "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cdnjs/logs",
+   "url": "https://cdnjs.com",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-07T18:22:23.153Z"
+ "updatedAt": "2026-12-08T09:37:52.030Z"
 }
