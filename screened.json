@@ -1,5 +1,5 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "removed": [
   {
    "name": "Feedly",
@@ -374,52 +374,46 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "CoMaps",
-   "url": "https://testflight.apple.com/join/EGSsGRn7",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "JimWishnone/TVBoxB",
-   "url": "https://github.com/JimWishnone/TVBoxB",
-   "slug": "video",
+   "name": "ThaoYou30020/llm-router-free",
+   "url": "https://github.com/ThaoYou30020/llm-router-free",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "acientemple/ElegantMusic",
-   "url": "https://github.com/acientemple/ElegantMusic",
-   "slug": "music",
+   "name": "aSimmons5907/key-pool-rotator",
+   "url": "https://github.com/aSimmons5907/key-pool-rotator",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "baidudock/ElegantMusic",
-   "url": "https://github.com/baidudock/ElegantMusic",
-   "slug": "music",
+   "name": "ebbapanagiotou44/llm-key-rotator",
+   "url": "https://github.com/ebbapanagiotou44/llm-key-rotator",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "MurrayCMY/sendfolio",
-   "url": "https://docs.yourcompany.com/healthz",
-   "slug": "service",
+   "name": "francoisokada/llm-key-pool",
+   "url": "https://github.com/francoisokada/llm-key-pool",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "etrati-ge/Etrati",
-   "url": "https://github.com/etrati-ge/Etrati",
-   "slug": "domain",
+   "name": "Karimk899/free-llm-router",
+   "url": "https://github.com/Karimk899/free-llm-router",
+   "slug": "ai",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "lanopivijo93782-ops/hiddify-vless-xhttp-parser",
-   "url": "https://raw.githubusercontent.com/lanopivijo93782-ops/hiddify-vless-xhttp-parser/main/sub/subscription.txt",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
+   "name": "measure-sh/measure",
+   "url": "https://github.com/measure-sh/measure/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "intellinesia/snippet-app",
+   "url": "https://github.com/intellinesia/snippet-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -608,11 +602,17 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "robhunter/agentdeals",
+   "url": "https://agentdeals.dev",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
+  },
+  {
    "name": "cdnjs/logs",
    "url": "https://cdnjs.com",
    "slug": "service",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-08T09:37:52.030Z"
+ "updatedAt": "2026-12-08T23:13:11.214Z"
 }
