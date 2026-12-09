@@ -44,12 +44,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Teleprompter Camera: Cuemark",
-   "url": "https://testflight.apple.com/join/2qKzg8uq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "AURIGA: Chariot Racing",
    "url": "https://testflight.apple.com/join/2vZxD2HX",
    "slug": "apple",
@@ -206,6 +200,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Steam iOS beta",
+   "url": "https://testflight.apple.com/join/8BOPXsGz",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Loopalette",
    "url": "https://testflight.apple.com/join/8Du8Jr5r",
    "slug": "apple",
@@ -232,12 +232,6 @@
   {
    "name": "World Clock Time Widget",
    "url": "https://testflight.apple.com/join/8wa9T053",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Chronicle",
-   "url": "https://testflight.apple.com/join/93p77fVF",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -368,52 +362,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "ThaoYou30020/llm-router-free",
-   "url": "https://github.com/ThaoYou30020/llm-router-free",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "aSimmons5907/key-pool-rotator",
-   "url": "https://github.com/aSimmons5907/key-pool-rotator",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "ebbapanagiotou44/llm-key-rotator",
-   "url": "https://github.com/ebbapanagiotou44/llm-key-rotator",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "francoisokada/llm-key-pool",
-   "url": "https://github.com/francoisokada/llm-key-pool",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Karimk899/free-llm-router",
-   "url": "https://github.com/Karimk899/free-llm-router",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "measure-sh/measure",
-   "url": "https://github.com/measure-sh/measure/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "intellinesia/snippet-app",
-   "url": "https://github.com/intellinesia/snippet-app/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -600,19 +558,7 @@
    "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "robhunter/agentdeals",
-   "url": "https://agentdeals.dev",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-08T23:13:11.214Z"
+ "updatedAt": "2026-12-09T09:15:53.891Z"
 }
