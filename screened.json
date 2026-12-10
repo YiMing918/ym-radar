@@ -1,5 +1,5 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "removed": [
   {
    "name": "Feedly",
@@ -368,10 +368,64 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "name": "Laqta: Quran Moments",
+   "url": "https://testflight.apple.com/join/5BpuvCKM",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Mori Game",
+   "url": "https://testflight.apple.com/join/2erTEMPT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "PERZ - Jinsei to Kyō no Nokori Jikan",
+   "url": "https://testflight.apple.com/join/5GuFhzcc",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "tsukaigokochi - Money Spending Feelings Journal",
+   "url": "https://testflight.apple.com/join/A1WMB5EC",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Cluno",
+   "url": "https://testflight.apple.com/join/4dyyhSwE",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Vibe42",
+   "url": "https://testflight.apple.com/join/6Qu1gUWQ",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Lattice Rounds",
+   "url": "https://testflight.apple.com/join/3kyGvsJU",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Swing Rage",
+   "url": "https://testflight.apple.com/join/4zrHYSj9",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "WHITE EAGLE: World Quest",
+   "url": "https://testflight.apple.com/join/69GH1Ea4",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Snappy Wallet",
+   "url": "https://testflight.apple.com/join/1CyjcBUT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -560,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-09T09:15:53.891Z"
+ "updatedAt": "2026-12-10T02:21:53.566Z"
 }
