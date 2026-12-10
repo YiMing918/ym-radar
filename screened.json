@@ -1,5 +1,5 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "removed": [
   {
    "name": "Feedly",
@@ -332,6 +332,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "高德地图-高德打车,导航公交地铁出行",
+   "url": "https://testflight.apple.com/join/C9b7GypS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -368,64 +374,88 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Laqta: Quran Moments",
-   "url": "https://testflight.apple.com/join/5BpuvCKM",
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mori Game",
-   "url": "https://testflight.apple.com/join/2erTEMPT",
+   "name": "Bulletide: Pantry overrun",
+   "url": "https://testflight.apple.com/join/EFmzFhWQ",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "PERZ - Jinsei to Kyō no Nokori Jikan",
-   "url": "https://testflight.apple.com/join/5GuFhzcc",
+   "name": "CoMaps",
+   "url": "https://testflight.apple.com/join/EGSsGRn7",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "tsukaigokochi - Money Spending Feelings Journal",
-   "url": "https://testflight.apple.com/join/A1WMB5EC",
+   "name": "Plozz Player",
+   "url": "https://testflight.apple.com/join/EKfReNMu",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Cluno",
-   "url": "https://testflight.apple.com/join/4dyyhSwE",
+   "name": "Documents by Readdle",
+   "url": "https://testflight.apple.com/join/EOPEVoDA",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Vibe42",
-   "url": "https://testflight.apple.com/join/6Qu1gUWQ",
+   "name": "StarPlayrX",
+   "url": "https://testflight.apple.com/join/Ecz0xXvf",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lattice Rounds",
-   "url": "https://testflight.apple.com/join/3kyGvsJU",
+   "name": "The Thorn Crown: Tower Defense",
+   "url": "https://testflight.apple.com/join/EddzMBp6",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Swing Rage",
-   "url": "https://testflight.apple.com/join/4zrHYSj9",
+   "name": "UniFi Protect",
+   "url": "https://testflight.apple.com/join/EkFJsGvX",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "WHITE EAGLE: World Quest",
-   "url": "https://testflight.apple.com/join/69GH1Ea4",
+   "name": "Baggo All-in-One Shopping List",
+   "url": "https://testflight.apple.com/join/FK6MhuBV",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Snappy Wallet",
-   "url": "https://testflight.apple.com/join/1CyjcBUT",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "name": "theluckystrike/kickllm.com",
+   "url": "https://kickllm.com",
+   "slug": "ai",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "qiangzengli/FTvBoxMobile",
+   "url": "https://github.com/qiangzengli/FTvBoxMobile",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "dzh0ni/iPTV-FREE-LIST",
+   "url": "https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "sh4tter815/NissinGeppoLauncher",
+   "url": "https://github.com/sh4tter815/NissinGeppoLauncher/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "papajon123/meshpilot-android",
+   "url": "https://github.com/papajon123/meshpilot-android/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -614,5 +644,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-10T02:21:53.566Z"
+ "updatedAt": "2026-12-10T22:05:28.981Z"
 }
