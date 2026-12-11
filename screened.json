@@ -32,6 +32,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Spektra IPTV Player",
+   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Monzo Bank - Mobile Banking",
    "url": "https://testflight.apple.com/join/2NZLBFyb",
    "slug": "apple",
@@ -242,6 +248,18 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "腾讯视频HD",
+   "url": "https://testflight.apple.com/join/9JaSzwSN",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "和风天气 - 可视化天气 beta",
+   "url": "https://testflight.apple.com/join/9KR0Xx7E",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -332,12 +350,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "高德地图-高德打车,导航公交地铁出行",
-   "url": "https://testflight.apple.com/join/C9b7GypS",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Microsoft Authenticator",
    "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
@@ -352,12 +364,6 @@
   {
    "name": "AutoMounter",
    "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "UboPod",
-   "url": "https://testflight.apple.com/join/DDPbpKf3",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -380,80 +386,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "NodeHub 订阅 · 新加坡地区",
+   "url": "https://crazygeeky.com/sub/sg.yaml",
+   "slug": "node",
+   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
   },
   {
-   "name": "CoMaps",
-   "url": "https://testflight.apple.com/join/EGSsGRn7",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Documents by Readdle",
-   "url": "https://testflight.apple.com/join/EOPEVoDA",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "StarPlayrX",
-   "url": "https://testflight.apple.com/join/Ecz0xXvf",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "The Thorn Crown: Tower Defense",
-   "url": "https://testflight.apple.com/join/EddzMBp6",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "UniFi Protect",
-   "url": "https://testflight.apple.com/join/EkFJsGvX",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Baggo All-in-One Shopping List",
-   "url": "https://testflight.apple.com/join/FK6MhuBV",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "theluckystrike/kickllm.com",
-   "url": "https://kickllm.com",
-   "slug": "ai",
+   "name": "codersyn/yuedu-ios",
+   "url": "https://github.com/codersyn/yuedu-ios",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "qiangzengli/FTvBoxMobile",
-   "url": "https://github.com/qiangzengli/FTvBoxMobile",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "dzh0ni/iPTV-FREE-LIST",
-   "url": "https://raw.githubusercontent.com/dzh0ni/iPTV-FREE-LIST/master/iPTV-Free-List_TV.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sh4tter815/NissinGeppoLauncher",
-   "url": "https://github.com/sh4tter815/NissinGeppoLauncher/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "papajon123/meshpilot-android",
-   "url": "https://github.com/papajon123/meshpilot-android/releases",
+   "name": "Lakmal2078/KeyCraft-Sinhala-Keyboard",
+   "url": "https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -644,5 +590,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-10T22:05:28.981Z"
+ "updatedAt": "2026-12-11T13:24:18.696Z"
 }
