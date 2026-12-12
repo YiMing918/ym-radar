@@ -277,6 +277,18 @@
     });
     return h + '</ul></div>';
   }
+  /* 墓地：曾有免费档、已被管线移除的条目（原因如实写，不冒充已确认结束） */
+  function graveyardHtml() {
+    var g = (DATA && DATA.graveyard) || [];
+    if (!g.length) return '';
+    var h = '<div class="screened"><h4>墓地 · 已结束/失效的免费档 · 共 ' + g.length + ' 条</h4><ul>';
+    g.slice(-30).reverse().forEach(function (r) {
+      h += '<li><b>' + esc(r.name || '未命名') + '</b>（' + esc(catName(r.slug)) +
+        ' · 原档位 ' + esc(r.tier || '') + ' · ' + esc(r.removedAt || '') +
+        '）— <span class="rs">' + esc(r.reason || '已移除') + '</span></li>';
+    });
+    return h + '</ul></div>';
+  }
   function footerHtml() {
     var cats = (DATA.overview && DATA.overview.categories) || [];
     var total = cats.reduce(function (s, c) { return s + (c.count || 0); }, 0);
@@ -395,7 +407,7 @@
         '<div class="meta"><span class="cnt">' + (c.count || 0) + ' 条</span>' +
         '<span class="upd">更新<br>' + esc(fmtTime(c.lastSuccessAt || c.lastAttemptAt)) + '</span></div></div>';
     });
-    h += '</div>' + screenedHtml() + footerHtml();
+    h += '</div>' + screenedHtml() + graveyardHtml() + footerHtml();
     app.innerHTML = h;
     bindGsearch();
     app.querySelectorAll('[data-cat]').forEach(function (el) {
@@ -436,6 +448,10 @@
     if (item.section) badges += '<span class="tag sec">' + esc(sectionLabel(slug, item.section)) + '</span>';
     /* FIX17 C4：AI 工具类条目（开源工具/项目，无免费额度）打标区分 */
     if (slug === 'ai' && item.aiKind === 'tool') badges += '<span class="tag sec">开源工具</span>';
+    /* 免费档位三档：永久免费/可再生额度/一次性试用/未知（待核）；
+       不适用（收费）不打标，收费情况本身已说明 */
+    var tier = detailVal(item, '免费档位');
+    if (tier && tier !== '不适用（收费）') badges += '<span class="tag sec">' + esc(tier) + '</span>';
     var h = '<div class="item-card" data-item="' + item.id + '" data-slug="' + esc(slug) + '">' + thumbHtml(item) +
       '<div class="item-main"><div class="nm">' + esc(item.name) + (isDead(item) ? deadBadge() : '') + '</div>' +
       '<div class="sm">' + esc(item.summary) + '</div>' +
@@ -622,7 +638,7 @@
       }
     }
     if (item.details && item.details.length) {
-      var PRIO = ['类别', '首次注册送', '每天额度', '总额度', '额度有效期', '是否要绑卡', '领取门槛', '其他途径', '免费额度', '使用条件', '适用地区', '信息来源', '规则格式', '模块支持', '分流方式', '配套规则', '可加的东西', '上手步骤', '平台', '官方下载', '收费', '免费时长', '能否续费', '续费价格', '能否进 CF', '机器配置', '容量与发信量', '额度', '申请要求', '能干什么', '类型', '语言', '能否改中文', '下载地区', '现价', '原价', '最新版本', '版本日期', '发布时间', '最近更新', '最近检查'];
+      var PRIO = ['免费档位', '收费情况', '类别', '首次注册送', '每天额度', '总额度', '额度有效期', '是否要绑卡', '领取门槛', '其他途径', '免费额度', '使用条件', '适用地区', '信息来源', '规则格式', '模块支持', '分流方式', '配套规则', '可加的东西', '上手步骤', '平台', '官方下载', '收费', '免费时长', '能否续费', '续费价格', '能否进 CF', '机器配置', '容量与发信量', '额度', '申请要求', '能干什么', '类型', '语言', '能否改中文', '下载地区', '现价', '原价', '最新版本', '版本日期', '发布时间', '最近更新', '最近检查'];
       var sortedDetails = item.details.slice().sort(function (a, b) {
         var ia = PRIO.indexOf(a.label), ib = PRIO.indexOf(b.label);
         return (ia < 0 ? 99 : ia) - (ib < 0 ? 99 : ib);
