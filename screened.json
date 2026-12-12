@@ -1,5 +1,5 @@
 {
- "date": "2026-12-11",
+ "date": "2026-12-12",
  "removed": [
   {
    "name": "Feedly",
@@ -284,6 +284,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "PodLocal",
+   "url": "https://testflight.apple.com/join/AHvpt3Fr",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Opera Touch web browser",
    "url": "https://testflight.apple.com/join/ASrCFVHB",
    "slug": "apple",
@@ -380,28 +386,28 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "name": "Mori Game",
+   "url": "https://testflight.apple.com/join/2erTEMPT",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
+   "name": "tsukaigokochi - Money Spending Feelings Journal",
+   "url": "https://testflight.apple.com/join/A1WMB5EC",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "codersyn/yuedu-ios",
-   "url": "https://github.com/codersyn/yuedu-ios",
-   "slug": "book",
+   "name": "roohstah-cyber/iptv-de-maxxx",
+   "url": "https://github.com/roohstah-cyber/iptv-de-maxxx",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Lakmal2078/KeyCraft-Sinhala-Keyboard",
-   "url": "https://github.com/Lakmal2078/KeyCraft-Sinhala-Keyboard/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "name": "keirioriawy1989/freelane",
+   "url": "https://aimitlab.tech/go",
+   "slug": "service",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -590,5 +596,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-11T13:24:18.696Z"
+ "updatedAt": "2026-12-12T05:41:21.281Z"
 }
