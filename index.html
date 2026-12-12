@@ -277,6 +277,20 @@
     });
     return h + '</ul></div>';
   }
+  /* 首页免费档位计数：三档 + 未知如实分开，不把未知藏进免费里 */
+  function tierStatsHtml() {
+    var c = { '永久免费': 0, '可再生额度': 0, '一次性试用': 0, '未知（待核）': 0 };
+    Object.keys(DATA.categories || {}).forEach(function (slug) {
+      ((DATA.categories[slug] || {}).items || []).forEach(function (it) {
+        var t = detailVal(it, '免费档位');
+        if (t in c) c[t]++;
+      });
+    });
+    if (!c['永久免费'] && !c['可再生额度'] && !c['一次性试用']) return '';
+    return '<div class="screened"><h4>免费档位</h4><ul><li>永久免费 ' + c['永久免费'] +
+      ' 条 · 可再生额度 ' + c['可再生额度'] + ' 条 · 一次性试用 ' + c['一次性试用'] +
+      ' 条 · 未知（待核）' + c['未知（待核）'] + ' 条（判不出的不硬编，搜「永久免费」等可筛）</li></ul></div>';
+  }
   /* 墓地：曾有免费档、已被管线移除的条目（原因如实写，不冒充已确认结束） */
   function graveyardHtml() {
     var g = (DATA && DATA.graveyard) || [];
@@ -400,7 +414,7 @@
       '<div class="stats"><div class="stat"><div class="n">' + total + '</div><div class="l">总条数</div></div>' +
       '<div class="stat"><div class="n">' + cats.length + '</div><div class="l">栏目数</div></div>' +
       '<div class="stat"><div class="n small">' + esc(latest ? fmtTime(latest) : '—') + '</div><div class="l">最近更新</div></div></div>' +
-      gsearchHtml('') + '<div class="grid">';
+      gsearchHtml('') + tierStatsHtml() + '<div class="grid">';
     cats.forEach(function (c) {
       h += '<div class="cat-card" data-cat="' + esc(c.slug) + '"><h3>' + esc(c.name) + '</h3>' +
         '<div class="blurb">' + esc(c.blurb) + '</div>' +
@@ -422,7 +436,7 @@
     var hits = [];
     Object.keys(DATA.categories || {}).forEach(function (slug) {
       ((DATA.categories[slug] || {}).items || []).forEach(function (it) {
-        var hay = ((it.name || '') + '\n' + (it.summary || '') + '\n' + (it.description || '') + '\n' + ((it.tags || []).join(' '))).toLowerCase();
+        var hay = ((it.name || '') + '\n' + (it.summary || '') + '\n' + (it.description || '') + '\n' + ((it.tags || []).join(' ')) + '\n' + detailVal(it, '免费档位') + ' ' + detailVal(it, '收费情况')).toLowerCase();
         if (hay.indexOf(ql) >= 0) hits.push({ slug: slug, item: it });
       });
     });
