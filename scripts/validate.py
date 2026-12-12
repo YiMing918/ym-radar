@@ -11,6 +11,9 @@
   - cracked 分组（破解类）条目 warning 非空且含风险类词（风险/病毒/后门等）
   - AI 栏目条目带齐 11 项额度字段（查不到填未公布，与 collect.py 的
     AI_CREDIT_LABELS 同步：7 项原字段 + 免费模型/签到额度/每周额度/每月额度）
+  - 每条带「免费档位」三档标注（永久免费/可再生额度/一次性试用/
+    未知（待核）/不适用（收费），口径与 collect.py 共用 labels.py）
+  - graveyard（墓地）形状合法
   - overview 里的 counts 与实际条数一致
 不过 → 打印原因并以非零码退出（GitHub Actions 里这一步失败就不会提交）。
 
@@ -33,15 +36,11 @@ OTHER_Q = ["免费时长", "额度", "申请要求", "能干什么"]
 AI_CREDIT_LABELS_V = ["首次注册送", "每天额度", "其他途径", "总额度",
                       "额度有效期", "是否要绑卡", "领取门槛",
                       "免费模型", "签到额度", "每周额度", "每月额度"]
-# FIX21：「收费情况」必带栏目与值域（与 collect.py 的 _FEE_STATUS_FUNCS 同步）
-FEE_VALUES_V = {
-    "music": ("免费", "需自备会员", "未确认", "收费"),
-    "video": ("免费", "需自备会员", "未确认", "收费"),
-    "book": ("免费", "未确认", "收费"),
-    "live": ("免费", "未确认", "收费"),
-    "node": ("免费", "未确认", "收费"),
-    "app": ("免费", "部分收费", "未确认", "收费"),
-}
+# 标签口径与 collect.py 共用 scripts/labels.py 一套（收费情况值域 +
+# 免费档位三档），不许在这里另写一份、更不许改门禁迁就旧种子。
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from labels import FEE_VALUES as FEE_VALUES_V
+from labels import FREE_TIER_LABEL, FREE_TIER_VALUES, GRAVEYARD_TIERS
 
 
 def expected_labels(slug, item):
@@ -163,6 +162,14 @@ def main():
                     problems.append(
                         f"{tag}：缺「收费情况」标注（应为"
                         f"{'/'.join(FEE_VALUES_V[slug])}）")
+            tier = ""
+            for dd in item.get("details") or []:
+                if isinstance(dd, dict) and dd.get("label") == FREE_TIER_LABEL:
+                    tier = str(dd.get("value") or "")
+            if tier not in FREE_TIER_VALUES:
+                problems.append(
+                    f"{tag}：缺「{FREE_TIER_LABEL}」标注（应为"
+                    f"{'/'.join(FREE_TIER_VALUES)}）")
             if slug == "apple" and (item.get("section") or "") == "ipasign":
                 typ = ""
                 for dd in item.get("details") or []:
@@ -172,6 +179,18 @@ def main():
                     problems.append(f"{tag}：ipasign 条目缺「类型：正版包/破解包」标注")
                 elif typ == "破解包" and not (item.get("warning") or "").strip():
                     problems.append(f"{tag}：ipasign 破解包缺风险警告")
+
+    grave = data.get("graveyard")
+    if grave is not None:
+        if not isinstance(grave, list):
+            problems.append("graveyard 不是列表")
+        else:
+            for gi, g in enumerate(grave):
+                if not isinstance(g, dict) or not (g.get("name") or "").strip() \
+                        or g.get("tier") not in GRAVEYARD_TIERS \
+                        or not (g.get("removedAt") or "").strip():
+                    problems.append(f"graveyard[{gi}] 形状不对（须含 name/三档 tier/removedAt）")
+                    break
 
     overview = data.get("overview") or {}
     ov_counts = {}

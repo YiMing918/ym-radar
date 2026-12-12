@@ -93,6 +93,11 @@ import urllib.parse
 import urllib.request
 from html.parser import HTMLParser
 
+# 免费档位三档 + 墓地：标签口径与 validate.py 共用 scripts/labels.py 一套
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from labels import (FREE_TIER_LABEL, GRAVEYARD_MAX, GRAVEYARD_TIERS,
+                    classify_free_tier)
+
 UA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/126.0.0.0 Safari/537.36")
 TIMEOUT = 12                # 单次连接/读超时（秒）
@@ -7769,6 +7774,12 @@ def main():
     with open(path, encoding="utf-8") as f:
         data = json.load(f)
     categories = data.get("categories") or {}
+    # 墓地快照：本轮开始时每条的免费档位（移除后凭它记墓地）
+    _prev_tier = {}
+    for _slug, _cat in categories.items():
+        for _it in _cat.get("items") or []:
+            if _it.get("url"):
+                _prev_tier[norm_url(_it["url"])] = classify_free_tier(_slug, _it)
     state_fails, state_path, state_pending, full_refresh_done = load_state(
         script_dir)
     # FIX14：待补清单读进内存。
@@ -8285,6 +8296,31 @@ def main():
     # 搜到多少不重复的新条目就加多少。）
     if ADDED:
         log(f"本轮新增 {len(ADDED)} 条新条目（不设上限，全数加进）。")
+
+    # ---- 免费档位三档 + 墓地（2026-12-12）----
+    # 全栏目每条机械判定打「免费档位」（口径见 scripts/labels.py，
+    # 与 validate.py 共用）；本轮被移除且移除前是三档之一的进墓地，
+    # 原因如实写移除原因，不冒充已确认免费档结束。
+    _tier_counts = {}
+    for _slug, _cat in categories.items():
+        for _it in _cat.get("items") or []:
+            _t = classify_free_tier(_slug, _it)
+            set_detail(_it, FREE_TIER_LABEL, _t)
+            _tier_counts[_t] = _tier_counts.get(_t, 0) + 1
+    _grave = [g for g in (data.get("graveyard") or []) if isinstance(g, dict)]
+    _grave_urls = {norm_url(g.get("url") or "") for g in _grave}
+    _grave_new = 0
+    for _slug, _name, _url, _reason in REMOVED:
+        _t = _prev_tier.get(norm_url(_url or ""))
+        if _t in GRAVEYARD_TIERS and norm_url(_url or "") not in _grave_urls:
+            _grave.append({"name": _name, "slug": _slug, "url": _url,
+                           "tier": _t, "removedAt": today_cst(),
+                           "reason": _reason})
+            _grave_urls.add(norm_url(_url or ""))
+            _grave_new += 1
+    data["graveyard"] = _grave[-GRAVEYARD_MAX:]
+    log(f"免费档位：{_tier_counts}；墓地本轮新增 {_grave_new} 条，"
+        f"共 {len(data['graveyard'])} 条")
 
     # ---- 重排 + 总览更新 ----
     rerank(categories)
