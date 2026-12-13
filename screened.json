@@ -1,5 +1,5 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "removed": [
   {
    "name": "Feedly",
@@ -28,6 +28,12 @@
   {
    "name": "ESP32 Agent",
    "url": "https://testflight.apple.com/join/1xQHgJcA",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Spektra IPTV Player",
+   "url": "https://testflight.apple.com/join/27Ers3Td",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -82,6 +88,12 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信输入法",
+   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -236,6 +248,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "和风天气 - 可视化天气 beta",
+   "url": "https://testflight.apple.com/join/9KR0Xx7E",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -362,14 +380,14 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
+   "name": "Accretion: The Vein",
+   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Cheatsheet",
-   "url": "https://testflight.apple.com/join/E7AnyPlA",
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -410,39 +428,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "UniFi Protect",
-   "url": "https://testflight.apple.com/join/EkFJsGvX",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Baggo All-in-One Shopping List",
-   "url": "https://testflight.apple.com/join/FK6MhuBV",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Sojourner: Habits &amp; Training",
-   "url": "https://testflight.apple.com/join/FM5Tw7G5",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "devbox-zero-ops/tokencost-zero",
-   "url": "https://devbox-zero-ops.github.io/tokencost-zero/",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "looomix/TVbox-Configs",
-   "url": "https://cdn.jsdelivr.net/gh/looomix/TVbox-Configs@main/api/tvbox.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "KanzakiD/MusicFree-Android-Custom",
-   "url": "https://raw.gitcode.com/maotoumao/MusicFreePlugins/raw/master/plugins.json",
-   "slug": "music",
+   "name": "murabytesoftware/muratools-guides",
+   "url": "https://muratools.pages.dev/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -626,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-13T03:59:31.493Z"
+ "updatedAt": "2026-12-13T21:00:43.325Z"
 }

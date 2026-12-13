@@ -274,10 +274,18 @@
  "1127729015": {
   "first_free_seen": null,
   "last_price": 9.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 10.0,
   "misses": 0,
   "name": "Tempest: Pirate RPG Premium"
+ },
+ "1130498044": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Apple Support"
  },
  "1134805859": {
   "first_free_seen": null,
@@ -370,7 +378,7 @@
  "1223471316": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Shop: Track, Pay, Discover"
@@ -410,7 +418,7 @@
  "1270382069": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 5.99,
   "misses": 0,
   "name": "Brightly - Fix Dark Photos"
@@ -426,7 +434,7 @@
  "1274907797": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 3.99,
   "misses": 0,
   "name": "Heroine Anthem Zero"
@@ -434,7 +442,7 @@
  "1291427111": {
   "first_free_seen": null,
   "last_price": 6.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 7.0,
   "misses": 0,
   "name": "Evoland 2"
@@ -442,7 +450,7 @@
  "1291429551": {
   "first_free_seen": null,
   "last_price": 3.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 4.0,
   "misses": 0,
   "name": "60 Parsecs!"
@@ -650,7 +658,7 @@
  "1441737952": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 9.99,
   "misses": 0,
   "name": "Super Investor: SEC Filings"
@@ -730,7 +738,7 @@
  "1453808408": {
   "first_free_seen": null,
   "last_price": 2.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 3.0,
   "misses": 0,
   "name": "Juicy Realm"
@@ -794,7 +802,7 @@
  "1474716211": {
   "first_free_seen": null,
   "last_price": 3.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 4.0,
   "misses": 0,
   "name": "60 Seconds! Reatomized"
@@ -842,7 +850,7 @@
  "1488269261": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Whatnot: Shop, Sell, Connect"
@@ -874,7 +882,7 @@
  "1492041278": {
   "first_free_seen": null,
   "last_price": 9.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 10.0,
   "misses": 0,
   "name": "FINAL FANTASY"
@@ -906,7 +914,7 @@
  "1500855883": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "CapCut: Video & Photo Editor"
@@ -970,7 +978,7 @@
  "1537060891": {
   "first_free_seen": null,
   "last_price": 21.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 22.0,
   "misses": 0,
   "name": "Titan Quest: Legendary Edition"
@@ -1106,7 +1114,7 @@
  "1605170923": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "GoWish - Your Digital Wishlist"
@@ -1138,7 +1146,7 @@
  "1631584032": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "PLAYFUL REWARDS: Earn Rewards"
@@ -1154,7 +1162,7 @@
  "1632713844": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Kalshi: Trade Sports & Events"
@@ -1186,7 +1194,7 @@
  "1641486558": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Temu: Shop Like a Billionaire"
@@ -1378,7 +1386,7 @@
  "310633997": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "WhatsApp"
@@ -1450,7 +1458,7 @@
  "333903271": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "X"
@@ -1490,7 +1498,7 @@
  "338137227": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Walmart: Shopping & Savings"
@@ -1802,7 +1810,7 @@
  "414245413": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "京东-又好又便宜"
@@ -1850,7 +1858,7 @@
  "422689480": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Gmail - Email by Google"
@@ -2258,7 +2266,7 @@
  "515114051": {
   "first_free_seen": null,
   "last_price": 9.99,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 10.0,
   "misses": 0,
   "name": "Baldur's Gate"
@@ -2306,7 +2314,7 @@
  "527358348": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 2.99,
   "misses": 0,
   "name": "Fieldrunners 2"
@@ -2346,7 +2354,7 @@
  "535886823": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Google Chrome"
@@ -2378,7 +2386,7 @@
  "547166701": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "百度网盘"
@@ -2394,7 +2402,7 @@
  "550152297": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 14.99,
   "misses": 0,
   "name": "EARTH 3D | Ultra real planet"
@@ -2490,7 +2498,7 @@
  "583700738": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "中国移动（手机营业厅）"
@@ -2594,7 +2602,7 @@
  "632064380": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Vinted: Pre-loved marketplace"
@@ -2623,10 +2631,18 @@
   "misses": 0,
   "name": "Link to Windows"
  },
+ "6445905219": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DramaBox - Stream Drama Shorts"
+ },
  "6446901002": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Threads"
@@ -2650,7 +2666,7 @@
  "6447582581": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Netflix Game Controller"
@@ -2698,7 +2714,7 @@
  "6449502619": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 3.99,
   "misses": 0,
   "name": "Fallen Sky RPG"
@@ -2738,7 +2754,7 @@
  "6468941332": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "电子税务局"
@@ -2746,7 +2762,7 @@
  "6472232952": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Koupon: Promo Codes & Deals"
@@ -2871,6 +2887,14 @@
   "misses": 0,
   "name": "OBD Fusion"
  },
+ "6514312894": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "FlickReels - AI Story & Drama"
+ },
  "6547834967": {
   "first_free_seen": null,
   "last_price": 19.99,
@@ -2994,7 +3018,7 @@
  "6741796873": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "TikTok Pro - Events"
@@ -3002,7 +3026,7 @@
  "6742024490": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Reco Social"
@@ -3119,6 +3143,14 @@
   "misses": 0,
   "name": "Vampire Crawlers"
  },
+ "6749936320": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "ReelyGo - Stream Short Dramas"
+ },
  "6751240418": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3210,7 +3242,7 @@
  "6754134922": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "PineDrama - Short Dramas"
@@ -3279,6 +3311,14 @@
   "misses": 0,
   "name": "EMOCHI World: AI Story Chat"
  },
+ "6758667154": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "VibeShort: AI Short Dramas"
+ },
  "6759664029": {
   "first_free_seen": null,
   "last_price": 6.99,
@@ -3298,7 +3338,7 @@
  "6760173601": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "Muse from Meta"
@@ -3346,7 +3386,7 @@
  "6761374913": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "WorkBuddy - AI Work Agent"
@@ -4079,6 +4119,22 @@
   "misses": 0,
   "name": "Regula: Sleep & HRV for Watch"
  },
+ "6843782593": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-14",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Bubu Dudu World"
+ },
+ "6844027192": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "星跃练"
+ },
  "686449807": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -4170,7 +4226,7 @@
  "776314791": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 9.99,
   "misses": 0,
   "name": "Peek Calendar – Simple Cal"
@@ -4218,7 +4274,7 @@
  "834715612": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 4.99,
   "misses": 0,
   "name": "Forgotten Memories"
@@ -4226,7 +4282,7 @@
  "835599320": {
   "first_free_seen": "2026-11-25",
   "last_price": 0.0,
-  "last_seen": "2026-12-13",
+  "last_seen": "2026-12-14",
   "max_price": 0.0,
   "misses": 0,
   "name": "TikTok - Videos, Shop & LIVE"
