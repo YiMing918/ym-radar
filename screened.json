@@ -404,62 +404,38 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Plozz Player",
-   "url": "https://testflight.apple.com/join/EKfReNMu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "name": "ElRoutel/Tidol-Legacy",
+   "url": "https://github.com/ElRoutel/Tidol-Legacy",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "Documents by Readdle",
-   "url": "https://testflight.apple.com/join/EOPEVoDA",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "EARTH 3D | Ultra real planet",
-   "url": "https://apps.apple.com/us/app/earth-3d-ultra-real-planet/id550152297",
-   "slug": "apple",
-   "reason": "苹果栏：限免结束（价格回升）"
-  },
-  {
-   "name": "QyQj/EjyBookSource",
-   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/00shuge.json",
+   "name": "源仓库 yckceo 书源合集（1000+）",
+   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/35.json",
    "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "brokoskokoli/ramuri",
-   "url": "https://github.com/brokoskokoli/ramuri/releases",
+   "name": "源仓库 yckceo 书源合集（442 条）",
+   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/9.json",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "K4N3CO/Lab-RATS",
+   "url": "https://github.com/K4N3CO/Lab-RATS/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "plentysoftware/plenty-fdroid",
-   "url": "https://github.com/plentysoftware/plenty-fdroid/releases",
+   "name": "Nischay-Pro/tandem",
+   "url": "https://github.com/Nischay-Pro/tandem/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
-   "name": "AndroidLabs-org/Androidlabs.org",
-   "url": "https://github.com/AndroidLabs-org/Androidlabs.org/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "spectre-oss/shiraz",
-   "url": "https://github.com/spectre-oss/shiraz/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "skywa1ker404/Absencium-Dev",
-   "url": "https://github.com/skywa1ker404/Absencium-Dev/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "ngocminhvn/locket-app",
-   "url": "https://github.com/ngocminhvn/locket-app/releases",
+   "name": "CarbonKivy/CarbonKivy",
+   "url": "https://github.com/CarbonKivy/CarbonKivy/releases",
    "slug": "app",
    "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
@@ -642,31 +618,7 @@
    "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "Human Verification | Open Library",
-   "url": "https://openlibrary.org/borrow#test-body-mobile",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
-  },
-  {
-   "name": "Human Verification | Open Library",
-   "url": "https://openlibrary.org#test-body-mobile",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
-  },
-  {
-   "name": "SEC.gov | Request Rate Threshold Exceeded",
-   "url": "https://www.sec.gov/edgar",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
-  },
-  {
-   "name": "SEC.gov | Request Rate Threshold Exceeded",
-   "url": "https://www.sec.gov/edgar/search/",
-   "slug": "domain",
-   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
   }
  ],
- "updatedAt": "2026-12-14T05:07:39.473Z"
+ "updatedAt": "2026-12-14T12:12:24.595Z"
 }
