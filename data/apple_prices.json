@@ -615,6 +615,14 @@
   "misses": 0,
   "name": "网上国网"
  },
+ "1439187947": {
+  "first_free_seen": null,
+  "last_price": 1.99,
+  "last_seen": "2026-12-14",
+  "max_price": 1.99,
+  "misses": 0,
+  "name": "Rebel Inc."
+ },
  "1439262206": {
   "first_free_seen": null,
   "last_price": 9.99,
@@ -2401,7 +2409,7 @@
  },
  "550152297": {
   "first_free_seen": "2026-11-25",
-  "last_price": 0.0,
+  "last_price": 14.99,
   "last_seen": "2026-12-14",
   "max_price": 14.99,
   "misses": 0,
@@ -2865,8 +2873,8 @@
  },
  "6502453075": {
   "first_free_seen": null,
-  "last_price": 9.99,
-  "last_seen": "2026-11-25",
+  "last_price": 5.99,
+  "last_seen": "2026-12-14",
   "max_price": 9.99,
   "misses": 0,
   "name": "Balatro"
@@ -3543,6 +3551,14 @@
   "misses": 0,
   "name": "Poppy Playtime Chapter 5"
  },
+ "6788947658": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-14",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Latent: Focus Timelapse"
+ },
  "6790417429": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -4134,6 +4150,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "星跃练"
+ },
+ "6845463976": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-14",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Put Out The Sun!"
  },
  "686449807": {
   "first_free_seen": null,

@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -92,12 +92,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "微信输入法",
-   "url": "https://testflight.apple.com/join/406CXlN8",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "EchoDrop",
    "url": "https://testflight.apple.com/join/42j8T4ns",
    "slug": "apple",
@@ -118,6 +112,12 @@
   {
    "name": "ReadStreak",
    "url": "https://testflight.apple.com/join/5heMqF9p",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "AuditionAlly",
+   "url": "https://testflight.apple.com/join/5wKMdDAQ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -238,6 +238,12 @@
   {
    "name": "World Clock Time Widget",
    "url": "https://testflight.apple.com/join/8wa9T053",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Chronicle",
+   "url": "https://testflight.apple.com/join/93p77fVF",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -380,12 +386,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Accretion: The Vein",
-   "url": "https://testflight.apple.com/join/Dtc4ZCFu",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Mochi Pack: Packing List",
    "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
@@ -416,22 +416,52 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "StarPlayrX",
-   "url": "https://testflight.apple.com/join/Ecz0xXvf",
+   "name": "EARTH 3D | Ultra real planet",
+   "url": "https://apps.apple.com/us/app/earth-3d-ultra-real-planet/id550152297",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：限免结束（价格回升）"
   },
   {
-   "name": "The Thorn Crown: Tower Defense",
-   "url": "https://testflight.apple.com/join/EddzMBp6",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "murabytesoftware/muratools-guides",
-   "url": "https://muratools.pages.dev/",
-   "slug": "service",
+   "name": "QyQj/EjyBookSource",
+   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/00shuge.json",
+   "slug": "book",
    "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "brokoskokoli/ramuri",
+   "url": "https://github.com/brokoskokoli/ramuri/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "plentysoftware/plenty-fdroid",
+   "url": "https://github.com/plentysoftware/plenty-fdroid/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "AndroidLabs-org/Androidlabs.org",
+   "url": "https://github.com/AndroidLabs-org/Androidlabs.org/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "spectre-oss/shiraz",
+   "url": "https://github.com/spectre-oss/shiraz/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "skywa1ker404/Absencium-Dev",
+   "url": "https://github.com/skywa1ker404/Absencium-Dev/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "ngocminhvn/locket-app",
+   "url": "https://github.com/ngocminhvn/locket-app/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -612,7 +642,31 @@
    "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "Human Verification | Open Library",
+   "url": "https://openlibrary.org/borrow#test-body-mobile",
+   "slug": "domain",
+   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
+  },
+  {
+   "name": "Human Verification | Open Library",
+   "url": "https://openlibrary.org#test-body-mobile",
+   "slug": "domain",
+   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
+  },
+  {
+   "name": "SEC.gov | Request Rate Threshold Exceeded",
+   "url": "https://www.sec.gov/edgar",
+   "slug": "domain",
+   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
+  },
+  {
+   "name": "SEC.gov | Request Rate Threshold Exceeded",
+   "url": "https://www.sec.gov/edgar/search/",
+   "slug": "domain",
+   "reason": "坏数据清理：标题是拦截/验证页文本（FIX20）"
   }
  ],
- "updatedAt": "2026-12-13T21:00:43.325Z"
+ "updatedAt": "2026-12-14T05:07:39.473Z"
 }
