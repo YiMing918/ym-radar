@@ -7180,6 +7180,19 @@ def vpn_channel(categories, next_id):
             stats["skipped"] += 1
             continue
         if tgt is not None:
+            # verifiedAt 与「最近检查」是每轮验活刷新的活数据，知识表里
+            # 的 verified_at 是调研当天的旧日期。upsert 只许往新了走，
+            # 不许拿旧日期覆盖本轮验活结果——34 条免费 VPN 的
+            # verifiedAt 长期停在调研日 2026-11-25 就是这么来的
+            # （process_item 本轮刚刷成当天，紧接着被这里盖回旧值，
+            # 「最近检查」详情行也一并被 details 整体替换冲掉）。
+            if (tgt.get("verifiedAt") or "") > (fresh.get("verifiedAt") or ""):
+                fresh["verifiedAt"] = tgt["verifiedAt"]
+            _chk = next((d for d in (tgt.get("details") or [])
+                         if d.get("label") == "最近检查"), None)
+            if _chk and not any(d.get("label") == "最近检查"
+                                for d in fresh["details"]):
+                fresh["details"].append(dict(_chk))
             for k in ("details", "summary", "description", "warning",
                       "tags", "section", "sourceUrl", "verifiedAt"):
                 tgt[k] = fresh[k]
@@ -7379,8 +7392,18 @@ FIX20_AI_DROP_REPOS = {
     "huacao59109/cloudflare-free-site",
 }
 _FIX20_ERRTITLE = re.compile(
-    r"attention required|verifying visitor|just a moment|checking your browser",
+    r"attention required|verifying visitor|just a moment|checking your browser|"
+    r"human verification|verify you are human|are you a robot|"
+    r"request rate threshold exceeded|too many requests|"
+    r"access denied|403 forbidden|安全验证|人机验证|滑动验证|访问被拒绝",
     re.I)
+# 简介里是拦截页原文同样算坏数据（2026-12-14 实测：域名栏混进
+# 「Human Verification | Open Library」×2、「SEC.gov | Request Rate
+# Threshold Exceeded」×2，标题和简介都是拦截/限速页抓下来的文本）。
+_FIX20_ERRSUMMARY = re.compile(
+    r"please verify you are human|human verification|"
+    r"request rate threshold exceeded|checking your browser|"
+    r"just a moment\.\.\.|attention required", re.I)
 
 
 def _fix20_host(item):
@@ -7418,8 +7441,9 @@ def fix20_cleanup(categories, removed_keys):
                 name = it.get("name") or ""
                 host = _fix20_host(it)
                 repo = _repo_key(it)
-                # 1) 标题是拦截/验证页
-                if _FIX20_ERRTITLE.search(name):
+                # 1) 标题/简介是拦截/验证/限速页文本
+                if _FIX20_ERRTITLE.search(name) or \
+                        _FIX20_ERRSUMMARY.search(it.get("summary") or ""):
                     _drop(slug, it, "坏数据清理：标题是拦截/验证页文本（FIX20）")
                     continue
                 # 2) 地址错位：仓库条目的地址落在通用站点上
