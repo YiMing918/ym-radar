@@ -1,5 +1,5 @@
 {
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "removed": [
   {
    "name": "Feedly",
@@ -398,46 +398,28 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "CoMaps",
-   "url": "https://testflight.apple.com/join/EGSsGRn7",
+   "name": "Snappy Wallet",
+   "url": "https://testflight.apple.com/join/1CyjcBUT",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "ElRoutel/Tidol-Legacy",
-   "url": "https://github.com/ElRoutel/Tidol-Legacy",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
+   "name": "SimpleRed",
+   "url": "https://testflight.apple.com/join/BUxaT6Xw",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "源仓库 yckceo 书源合集（1000+）",
-   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/35.json",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
+   "name": "NodeHub 订阅 · 新加坡地区",
+   "url": "https://crazygeeky.com/sub/sg.yaml",
+   "slug": "node",
+   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
   },
   {
-   "name": "源仓库 yckceo 书源合集（442 条）",
-   "url": "https://www.yckceo.com/yuedu/shuyuans/json/id/9.json",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "K4N3CO/Lab-RATS",
-   "url": "https://github.com/K4N3CO/Lab-RATS/releases",
+   "name": "mixxermannipro/OpenHealth",
+   "url": "https://github.com/mixxermannipro/OpenHealth/releases",
    "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "Nischay-Pro/tandem",
-   "url": "https://github.com/Nischay-Pro/tandem/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "CarbonKivy/CarbonKivy",
-   "url": "https://github.com/CarbonKivy/CarbonKivy/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -612,13 +594,7 @@
    "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "sadsadsadsadadsa936-tech/candy-call-ios",
-   "url": "https://github.com/sadsadsadsadadsa936-tech/candy-call-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-14T12:12:24.595Z"
+ "updatedAt": "2026-12-15T09:37:04.788Z"
 }
