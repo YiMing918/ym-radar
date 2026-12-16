@@ -1,5 +1,5 @@
 {
- "date": "2026-12-15",
+ "date": "2026-12-16",
  "removed": [
   {
    "name": "Feedly",
@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Weibo intl. beta",
-   "url": "https://testflight.apple.com/join/2LslNUOW",
+   "name": "Spektra IPTV Player",
+   "url": "https://testflight.apple.com/join/27Ers3Td",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -158,6 +158,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Conflux - Video Player",
+   "url": "https://testflight.apple.com/join/6TM1SKUH",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Zombies Endless",
    "url": "https://testflight.apple.com/join/6Ya9E8jU",
    "slug": "apple",
@@ -190,6 +196,12 @@
   {
    "name": "Reword Game",
    "url": "https://testflight.apple.com/join/7B6CMRnZ",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Pebble Sphere",
+   "url": "https://testflight.apple.com/join/7fg4Bj4z",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -254,12 +266,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "和风天气 - 可视化天气 beta",
-   "url": "https://testflight.apple.com/join/9KR0Xx7E",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Slips - Quick Notes",
    "url": "https://testflight.apple.com/join/9QGyahYr",
    "slug": "apple",
@@ -308,8 +314,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Mornin: Heavy Sleeper Alarm",
+   "url": "https://testflight.apple.com/join/AmYFvFmE",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Vardum Private Messaging",
    "url": "https://testflight.apple.com/join/Aqay7XH2",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Sumi: Graph-based Outline Note",
+   "url": "https://testflight.apple.com/join/B1sKJk24",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -374,51 +392,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Snappy Wallet",
-   "url": "https://testflight.apple.com/join/1CyjcBUT",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "SimpleRed",
-   "url": "https://testflight.apple.com/join/BUxaT6Xw",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "NodeHub 订阅 · 新加坡地区",
-   "url": "https://crazygeeky.com/sub/sg.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
-  },
-  {
-   "name": "mixxermannipro/OpenHealth",
-   "url": "https://github.com/mixxermannipro/OpenHealth/releases",
-   "slug": "app",
+   "name": "kozmali/sk-cz-epg",
+   "url": "https://raw.githubusercontent.com/kozmali/sk-cz-iptv/refs/heads/main/sk_cz_iptv.m3u",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -596,5 +572,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-15T09:37:04.788Z"
+ "updatedAt": "2026-12-16T04:44:15.865Z"
 }
