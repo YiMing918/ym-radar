@@ -1,5 +1,5 @@
 {
- "date": "2026-12-16",
+ "date": "2026-12-17",
  "removed": [
   {
    "name": "Feedly",
@@ -392,34 +392,28 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bandvance",
-   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Coinote: Money Journal",
+   "url": "https://testflight.apple.com/join/7EJwwRXj",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "taoHC1997/LegadoSourceTool",
-   "url": "https://github.com/taoHC1997/LegadoSourceTool",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
+   "name": "Scene: Films &amp; TV",
+   "url": "https://testflight.apple.com/join/7h1fy2Jf",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "crskbr/live-tv",
-   "url": "https://github.com/crskbr/live-tv",
+   "name": "bubu629/eth-tv-iptv-m3u8-global-live",
+   "url": "https://github.com/bubu629/eth-tv-iptv-m3u8-global-live",
    "slug": "live",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "muqeem72-R/typelab",
-   "url": "https://github.com/muqeem72-R/typelab",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "oscarlosu-lab/oscarlosu-lab",
-   "url": "https://github.com/oscarlosu-lab/oscarlosu-lab/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -554,12 +548,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "gablilli/chocomilkyX",
-   "url": "https://github.com/gablilli/chocomilkyX/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "dv7vdbjs8q-spec/cortex-anime",
    "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
    "slug": "apple",
@@ -596,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-16T05:48:30.735Z"
+ "updatedAt": "2026-12-16T16:56:01.284Z"
 }
