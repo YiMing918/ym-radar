@@ -19,6 +19,7 @@ concurrency:
 jobs:
   collect:
     runs-on: ubuntu-latest
+    timeout-minutes: 90
     steps:
       - name: 拉取仓库
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -98,13 +99,26 @@ jobs:
             echo "❌ 自检未通过（数据提交不回滚，多半是部署延迟，下一轮自愈）。" >> "$GITHUB_STEP_SUMMARY"
           fi
 
-      # 失败自报：任何一步失败就开一个 issue，别让失败悄悄过去
+      - name: 成功自动关失败 issue（自愈闭环）
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nums=$(gh issue list --state open --limit 100 --json number,title --jq '.[] | select(.title | contains("自动采集失败")) | .number')
+          for n in $nums; do
+            gh issue close "$n" --comment "✅ 自动采集本轮已跑成功，自愈完成，自动关闭本单。成功运行记录：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || echo "::warning::关闭失败 issue #$n 未成功，下轮成功时再试"
+            echo "已自动关闭失败 issue #$n"
+          done
+          [ -z "$nums" ] && echo "无 open 失败 issue，无需关闭。"
+
+      # 失败自报：任何一步失败就开一个 issue，别让失败悄悄过去；
+      # 已有 open 同类单只留言不重复开，成功轮自动关（自愈闭环）
       - name: 失败自报（开 issue）
         if: failure()
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
-          gh issue create \
-            --title "自动采集失败 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" \
-            --body "自动采集工作流失败了，跑的地址：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}，请去看日志。"
+          num=$(gh issue list --state open --limit 100 --json number,title --jq '[.[] | select(.title | startswith("自动采集失败"))] | .[0].number // empty')
+          body="自动采集工作流失败了，跑的地址：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}，请去看日志。下一轮定时运行会自己重试，成功后本单会自动关闭。"
+          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "自动采集失败 $(TZ=Asia/Shanghai date +'%Y-%m-%d %H:%M')" --body "$body"; fi
             
