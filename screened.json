@@ -32,8 +32,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Spektra IPTV Player",
-   "url": "https://testflight.apple.com/join/27Ers3Td",
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -46,6 +46,12 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Angel Live - tvOS",
+   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -152,7 +158,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Loane – Coach de vie &amp; Journal",
+   "name": "Loane – Coach de vie & Journal",
    "url": "https://testflight.apple.com/join/6Mmry4w4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -272,6 +278,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Vik: Podcast Player",
+   "url": "https://testflight.apple.com/join/9uRBnNNj",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Ulysses: Writing App",
    "url": "https://testflight.apple.com/join/A0Dru9VV",
    "slug": "apple",
@@ -350,7 +362,7 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Meowtch: Cat Dating &amp; Friends",
+   "name": "Meowtch: Cat Dating & Friends",
    "url": "https://testflight.apple.com/join/Bxv6BpKz",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
@@ -358,12 +370,6 @@
   {
    "name": "NPMusic",
    "url": "https://testflight.apple.com/join/BzeDCYX4",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Facebook",
-   "url": "https://testflight.apple.com/join/C1a3MRG4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -386,16 +392,34 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "kozmali/sk-cz-epg",
-   "url": "https://raw.githubusercontent.com/kozmali/sk-cz-iptv/refs/heads/main/sk_cz_iptv.m3u",
+   "name": "taoHC1997/LegadoSourceTool",
+   "url": "https://github.com/taoHC1997/LegadoSourceTool",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "crskbr/live-tv",
+   "url": "https://github.com/crskbr/live-tv",
    "slug": "live",
    "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "muqeem72-R/typelab",
+   "url": "https://github.com/muqeem72-R/typelab",
+   "slug": "cfip",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "oscarlosu-lab/oscarlosu-lab",
+   "url": "https://github.com/oscarlosu-lab/oscarlosu-lab/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -572,5 +596,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-16T04:44:15.865Z"
+ "updatedAt": "2026-12-16T05:48:30.735Z"
 }
