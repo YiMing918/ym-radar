@@ -8,6 +8,7 @@ on:
 
 permissions:
   contents: write
+  issues: write
 
 concurrency:
   group: radar-keepalive
@@ -16,6 +17,7 @@ concurrency:
 jobs:
   heartbeat:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: 拉取仓库
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -31,4 +33,31 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add heartbeat.txt
           git commit -m "心跳保活 $(TZ=Asia/Shanghai date +%F)"
-          git push
+          pushed=0
+          for i in 1 2 3; do
+            if git pull --rebase origin main && git push; then pushed=1; break; fi
+            git rebase --abort 2>/dev/null || true
+            if [ "$i" -lt 3 ]; then echo "push 失败，10 秒后重试（第 $i 次）"; sleep 10; fi
+          done
+          if [ "$pushed" != "1" ]; then echo "::error::push 重试 3 次仍失败"; exit 1; fi
+
+      - name: 成功自动关失败 issue（自愈闭环）
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          nums=$(gh issue list --state open --limit 100 --json number,title --jq '.[] | select(.title | contains("心跳保活失败")) | .number')
+          for n in $nums; do
+            gh issue close "$n" --comment "✅ 心跳保活本轮已跑成功，自愈完成，自动关闭本单。成功运行记录：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" || echo "::warning::关闭失败 issue #$n 未成功，下轮成功时再试"
+            echo "已自动关闭失败 issue #$n"
+          done
+          [ -z "$nums" ] && echo "无 open 失败 issue，无需关闭。"
+
+      - name: 失败留痕（开 issue，已有同类单只留言不重复开）
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          num=$(gh issue list --state open --limit 100 --json number,title --jq '[.[] | select(.title | contains("心跳保活失败"))] | .[0].number // empty')
+          body="本轮每月心跳保活失败，定时任务有被 GitHub 停用的风险，请看日志。运行记录：${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }} 。修好后下一轮成功本单会自动关闭。"
+          if [ -n "$num" ]; then gh issue comment "$num" --body "$body"; else gh issue create --title "⚠️ 心跳保活失败（待处理）" --body "$body"; fi
