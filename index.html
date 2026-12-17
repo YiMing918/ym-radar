@@ -217,6 +217,39 @@
   function isUrl(v) {
     return typeof v === 'string' && /^https?:\/\/\S+$/.test(v.trim());
   }
+  /* FIX22 同类复查：数据里的地址一律只许公网 http/https 才能进
+     href/src。javascript:/data: 这类协议不渲染成可点链接，指向
+     localhost/私网/元数据地址的图片也不让访客浏览器去探内网。
+     复制按钮仍给原文，用户自己决定贴去哪。 */
+  function safeUrl(v) {
+    if (typeof v !== 'string') return '';
+    var u = v.trim();
+    var m = u.match(/^https?:\/\/([^\/?#\s"'<>]+)/i);
+    if (!m) return '';
+    var host = m[1].split('@').pop().toLowerCase();
+    if (host.charAt(0) === '[') {
+      host = host.replace(/^\[|\].*$/g, '');
+      if (host === '::1' || host.indexOf('fe8') === 0 || host.indexOf('fe9') === 0 ||
+          host.indexOf('fea') === 0 || host.indexOf('feb') === 0 ||
+          host.indexOf('fc') === 0 || host.indexOf('fd') === 0 ||
+          host.indexOf('::ffff:127.') === 0 || host.indexOf('::ffff:10.') === 0 ||
+          host.indexOf('::ffff:192.168.') === 0 || host.indexOf('::ffff:169.254.') === 0) return '';
+      return u;
+    }
+    host = host.split(':')[0].replace(/\.$/, '');
+    if (!host || host === 'localhost' || /\.(localhost|local|internal)$/.test(host)) return '';
+    if (host.indexOf('.') < 0) return '';
+    var ip = host.match(/^(\d+)\.(\d+)\.(\d+)\.(\d+)$/);
+    if (ip) {
+      var a = +ip[1], b = +ip[2];
+      if (a === 0 || a === 10 || a === 127 || a >= 224 ||
+          (a === 172 && b >= 16 && b <= 31) || (a === 192 && b === 168) ||
+          (a === 169 && b === 254) || (a === 100 && b >= 64 && b <= 127) ||
+          (a === 198 && (b === 18 || b === 19)) || (a === 192 && b === 0) ||
+          (a === 198 && b === 51) || (a === 203 && b === 0)) return '';
+    }
+    return u;
+  }
   /* FIX16：图标位永远有内容——有图用图，图挂了/没图用标题首字彩色块 */
   function phColor(name) {
     var h = 0, s = String(name || '?');
@@ -232,8 +265,9 @@
     if (t) t.innerHTML = img.getAttribute('data-ph') || '';
   };
   function thumbHtml(item) {
-    if (item.imageUrl) {
-      return '<div class="thumb"><img src="' + esc(item.imageUrl) + '" alt="" loading="lazy" data-ph="' + esc(phSpan(item)) + '" onerror="thumbErr(this)"></div>';
+    var img = safeUrl(item.imageUrl);
+    if (img) {
+      return '<div class="thumb"><img src="' + esc(img) + '" alt="" loading="lazy" data-ph="' + esc(phSpan(item)) + '" onerror="thumbErr(this)"></div>';
     }
     return '<div class="thumb">' + phSpan(item) + '</div>';
   }
@@ -242,7 +276,11 @@
   }
   function urlRow(label, value) {
     if (!value) return '';
-    return '<h4 class="sec">' + esc(label) + '</h4><div class="urlrow"><span class="u"><a href="' + esc(value) + '" target="_blank" rel="noopener">' + esc(value) + '</a></span>' + copyBtn(value) + '</div>';
+    var u = safeUrl(value);
+    var shown = u
+      ? '<a href="' + esc(u) + '" target="_blank" rel="noopener">' + esc(value) + '</a>'
+      : esc(value);
+    return '<h4 class="sec">' + esc(label) + '</h4><div class="urlrow"><span class="u">' + shown + '</span>' + copyBtn(value) + '</div>';
   }
   function kindBadge(item) {
     if (item.usageKind === 'config') return '<span class="kind config">整份配置</span>';
@@ -346,7 +384,8 @@
     CLIENT_ROWS.forEach(function (row) {
       var url = (cl[row[0]] || '').trim() || item.url;
       if (!url) return;
-      h += '<tr><td class="k">' + row[1] + '</td><td class="v"><div class="urlrow"><span class="u"><a href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(url) + '</a></span>' + copyBtn(url) + '</div></td></tr>';
+      var su = safeUrl(url);
+      h += '<tr><td class="k">' + row[1] + '</td><td class="v"><div class="urlrow"><span class="u">' + (su ? '<a href="' + esc(su) + '" target="_blank" rel="noopener">' + esc(url) + '</a>' : esc(url)) + '</span>' + copyBtn(url) + '</div></td></tr>';
     });
     return h + '</table>';
   }
@@ -479,7 +518,8 @@
     h += '</div><div class="item-side">' +
       (showScore(item) ? '<div class="score">' + item.score + '</div>' : '') +
       '<div class="rank">第 ' + item.rank + ' 名</div>' +
-      (item.url ? '<a class="open-btn" data-open href="' + esc(item.url) + '" target="_blank" rel="noopener">打开</a><br><button class="copy-btn sm" data-copy="' + esc(item.url) + '">复制地址</button>' : '') + '</div></div>';
+      (safeUrl(item.url) ? '<a class="open-btn" data-open href="' + esc(safeUrl(item.url)) + '" target="_blank" rel="noopener">打开</a><br>' : '') +
+      (item.url ? '<button class="copy-btn sm" data-copy="' + esc(item.url) + '">复制地址</button>' : '') + '</div></div>';
     return h;
   }
   function bindCards() {
@@ -632,7 +672,7 @@
     if (slug === 'node') h += clientLinksHtml(item);
     if (item.builtinConfigUrl) {
       h += '<h4 class="sec">现成整份配置' + (item.builtinConfigName ? '：' + esc(item.builtinConfigName) : '') + '</h4>' +
-        '<div class="urlrow"><span class="u"><a href="' + esc(item.builtinConfigUrl) + '" target="_blank" rel="noopener">' + esc(item.builtinConfigUrl) + '</a></span>' + copyBtn(item.builtinConfigUrl) + '</div>';
+        '<div class="urlrow"><span class="u">' + (safeUrl(item.builtinConfigUrl) ? '<a href="' + esc(safeUrl(item.builtinConfigUrl)) + '" target="_blank" rel="noopener">' + esc(item.builtinConfigUrl) + '</a>' : esc(item.builtinConfigUrl)) + '</span>' + copyBtn(item.builtinConfigUrl) + '</div>';
     }
     if (item.descriptionOriginal) {
       h += '<h4 class="sec">原文介绍</h4><div class="desc">' + esc(item.descriptionOriginal) + '</div>' +
@@ -645,7 +685,8 @@
       h += '<h4 class="sec">应用截图</h4>';
       if (item.screenshots && item.screenshots.length) {
         h += '<div class="shots">' + item.screenshots.map(function (s) {
-          return '<img src="' + esc(s) + '" alt="应用截图" loading="lazy" data-zoom="' + esc(s) + '">';
+          var su = safeUrl(s);
+          return su ? '<img src="' + esc(su) + '" alt="应用截图" loading="lazy" data-zoom="' + esc(su) + '">' : '';
         }).join('') + '</div>';
       } else {
         h += '<div class="no-shot">暂无截图</div>';
@@ -662,8 +703,8 @@
         sortedDetails.forEach(function (d) {
           var v = d.value == null ? '' : String(d.value);
           /* 长链接/长值完整换行显示，每行都带复制按钮，不截断 */
-          var cell = isUrl(v)
-            ? '<div class="urlrow"><span class="u"><a href="' + esc(v.trim()) + '" target="_blank" rel="noopener">' + esc(v) + '</a></span>' + copyBtn(v.trim()) + '</div>'
+          var cell = isUrl(v) && safeUrl(v)
+            ? '<div class="urlrow"><span class="u"><a href="' + esc(safeUrl(v)) + '" target="_blank" rel="noopener">' + esc(v) + '</a></span>' + copyBtn(v.trim()) + '</div>'
             : '<div class="urlrow"><span class="u plain">' + esc(v) + '</span>' + copyBtn(v) + '</div>';
           h += '<tr><td class="k">' + esc(d.label) + '</td><td class="v">' + cell + '</td></tr>';
         });
@@ -672,7 +713,7 @@
     }
     if (item.warning) h += '<div class="warn">⚠ ' + esc(item.warning) + '</div>';
     if (item.sourceUrl) {
-      h += '<h4 class="sec">出处</h4><div class="urlrow"><span class="u"><a href="' + esc(item.sourceUrl) + '" target="_blank" rel="noopener">' + esc(item.sourceUrl) + '</a></span>' + copyBtn(item.sourceUrl) + '</div>';
+      h += '<h4 class="sec">出处</h4><div class="urlrow"><span class="u">' + (safeUrl(item.sourceUrl) ? '<a href="' + esc(safeUrl(item.sourceUrl)) + '" target="_blank" rel="noopener">' + esc(item.sourceUrl) + '</a>' : esc(item.sourceUrl)) + '</span>' + copyBtn(item.sourceUrl) + '</div>';
     }
     h += '<div class="meta-line">最近探测存活：' + esc(item.verifiedAt || '—') + '（只代表链接能打开，不代表内容/额度已复核）</div></div>';
     h += footerHtml();
