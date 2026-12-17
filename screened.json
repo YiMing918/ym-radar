@@ -1,5 +1,5 @@
 {
- "date": "2026-12-17",
+ "date": "2026-12-18",
  "removed": [
   {
    "name": "Feedly",
@@ -88,6 +88,12 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信输入法",
+   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -374,62 +380,14 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Facebook",
-   "url": "https://testflight.apple.com/join/C1a3MRG4",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Pal Again",
    "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Herald TV Companion",
-   "url": "https://testflight.apple.com/join/DkeWfEmM",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Mochi Pack: Packing List",
-   "url": "https://testflight.apple.com/join/E5CPuP4X",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Bulletide: Pantry overrun",
-   "url": "https://testflight.apple.com/join/EFmzFhWQ",
+   "name": "高德地图-高德打车,导航公交地铁出行",
+   "url": "https://testflight.apple.com/join/C9b7GypS",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -444,7 +402,193 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "bpawnzZ/yatse-ios",
+   "url": "https://github.com/bpawnzZ/yatse-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "illixion/Apparition",
+   "url": "https://github.com/illixion/Apparition/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "ismaeltechwastaken/KickUnblock",
+   "url": "https://github.com/ismaeltechwastaken/KickUnblock/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "lan741/horizon-ios",
+   "url": "https://github.com/lan741/horizon-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "lgg/awesome-ios-sideloading",
+   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "reefbarman/iPlay5",
+   "url": "https://github.com/reefbarman/iPlay5/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "drew-codes-things/MediaSwipe",
+   "url": "https://github.com/drew-codes-things/MediaSwipe/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "atharvmpatil/Native_books_app_ios-ipados_windows",
+   "url": "https://github.com/atharvmpatil/Native_books_app_ios-ipados_windows/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "cwchon310/ios-ipa-library",
+   "url": "https://github.com/cwchon310/ios-ipa-library/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "momsbisburi/maldivescinema-ios",
+   "url": "https://github.com/momsbisburi/maldivescinema-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "smartmaster35rus-dev/Apple-Apps",
+   "url": "https://github.com/smartmaster35rus-dev/Apple-Apps/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "nicolasjweber/mensa-ka-ios",
+   "url": "https://github.com/nicolasjweber/mensa-ka-ios/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "muchkurisrivardhan/MusicSearch",
+   "url": "https://github.com/muchkurisrivardhan/MusicSearch/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "Sami-Wali/ryP0",
+   "url": "https://github.com/Sami-Wali/ryP0/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "maclub-net/IPAToolKit",
+   "url": "https://github.com/maclub-net/IPAToolKit/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "Iuricorreia/jarvis-mobile-ios-releases",
+   "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "ossypder/NoiseRepViewer-iOS",
+   "url": "https://github.com/ossypder/NoiseRepViewer-iOS/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "aepikgamer-art/planeder",
+   "url": "https://github.com/aepikgamer-art/planeder/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "gablilli/chocomilkyX",
+   "url": "https://github.com/gablilli/chocomilkyX/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "dv7vdbjs8q-spec/cortex-anime",
+   "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "aepikgamer-art/flightdeck-ofp",
+   "url": "https://github.com/aepikgamer-art/flightdeck-ofp/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "kemi579/PurpleKitApp",
+   "url": "https://github.com/kemi579/PurpleKitApp/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "psydemekum/house-capture-ipad",
+   "url": "https://github.com/psydemekum/house-capture-ipad/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "rnetis/resonance",
+   "url": "https://github.com/rnetis/resonance/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "RipeStore/ripestore.github.io",
+   "url": "https://github.com/RipeStore/ripestore.github.io/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "HARSHBHINDER/Angra-iOS-Streaming",
+   "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "ShrubHub-iOS/ShrubLibrary",
+   "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "iPALibrarynet/iPA-Library",
+   "url": "https://github.com/iPALibrarynet/iPA-Library/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "moul/pkgman",
+   "url": "https://github.com/moul/pkgman/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-17T12:22:52.615Z"
+ "updatedAt": "2026-12-17T22:01:05.679Z"
 }
