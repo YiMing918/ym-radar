@@ -32,12 +32,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Weibo intl. beta",
-   "url": "https://testflight.apple.com/join/2LslNUOW",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Monzo Bank - Mobile Banking",
    "url": "https://testflight.apple.com/join/2NZLBFyb",
    "slug": "apple",
@@ -46,12 +40,6 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Angel Live - tvOS",
-   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -374,6 +362,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Facebook",
+   "url": "https://testflight.apple.com/join/C1a3MRG4",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Pal Again",
    "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
@@ -398,21 +392,27 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Coinote: Money Journal",
-   "url": "https://testflight.apple.com/join/7EJwwRXj",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Scene: Films &amp; TV",
-   "url": "https://testflight.apple.com/join/7h1fy2Jf",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "bubu629/eth-tv-iptv-m3u8-global-live",
-   "url": "https://github.com/bubu629/eth-tv-iptv-m3u8-global-live",
-   "slug": "live",
+   "name": "Herald TV Companion",
+   "url": "https://testflight.apple.com/join/DkeWfEmM",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Justin-QY/QYmusic",
+   "url": "https://github.com/Justin-QY/QYmusic",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -584,5 +584,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-16T16:56:01.284Z"
+ "updatedAt": "2026-12-17T00:00:17.219Z"
 }
