@@ -686,13 +686,18 @@
   }
 
   /* ---------- 路由 ---------- */
+  /* FIX22：非法百分号编码（如 #/search/%）不能让 decodeURIComponent
+     抛 URIError 把路由打断；解不开就按原文搜索。 */
+  function safeDecode(s) {
+    try { return decodeURIComponent(s); } catch (e) { return s; }
+  }
   function route() {
     if (!DATA) return;
     var hash = location.hash || '#/';
     var m;
     if ((m = hash.match(/^#\/item\/([a-z]+)\/(\d+)/))) { renderDetail(m[1], m[2]); }
     else if ((m = hash.match(/^#\/cat\/([a-z]+)/))) { curSub = ''; curSec = ''; curSort = 'rank'; renderCategory(m[1], ''); window.scrollTo(0, 0); }
-    else if ((m = hash.match(/^#\/search\/(.+)/))) { renderSearch(decodeURIComponent(m[1])); window.scrollTo(0, 0); }
+    else if ((m = hash.match(/^#\/search\/(.+)/))) { renderSearch(safeDecode(m[1])); window.scrollTo(0, 0); }
     else { renderHome(); window.scrollTo(0, 0); }
   }
   window.addEventListener('hashchange', route);
