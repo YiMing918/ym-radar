@@ -29,7 +29,11 @@
   6) 双安全阀（只拦「删」，从不整轮作废）：
      - 全站超过 30% 条目验活不通 → 本轮跳过删除，刷新与新增照常写盘；
      - 本次移除超过全站总数的 25% → 只删够 25% 的名额，剩下的下轮再删。
+       跨栏去重等后段删除共享同一名额，落盘前按存量快照统一对账
+       （FIX22，见 _enforce_removal_cap）。
      （新增不拦：不重复的新条目全数加进。）
+  7) 抓取只许公网 http/https（FIX22 防 SSRF）：外部链接指向
+     localhost/私网/云元数据地址、或重定向跳过去，一律拒绝。
 
 GitHub API：有环境变量 GITHUB_TOKEN 就带上提限额；没有就自动降速
 （搜索请求间隔拉长、每页条数减少），不用任何私人令牌。
@@ -82,9 +86,13 @@ FIX14b（2026-11-24）：内容安全黑名单——错栏/有害条目永不收
 import base64
 import concurrent.futures
 import datetime
+import http.client
+import ipaddress
 import json
 import os
 import re
+import socket
+import ssl
 import sys
 import threading
 import time
@@ -219,21 +227,194 @@ def _read_limited(resp, max_bytes, start, deadline):
     return b"".join(chunks)[:max_bytes]
 
 
+# FIX22（2026-12-17 审计修复）：SSRF 防护。fetch() 是全脚本唯一的联网
+# 出口（feed / README / 条目里抽出的任意链接都经这里抓），旧写法直接
+# urlopen 跟随重定向：外部链接可以指向 localhost / 私网 / 云元数据地址
+# （169.254.169.254），甚至 file:// 读 runner 本地文件。现在：
+#   - 只许 http/https，带账号密码的网址（user:pass@host）一律拒绝；
+#   - 主机名先解析，解析出的每一个 IP 都必须是公网地址（私网/回环/
+#     链路本地/组播/保留/未指定/CGNAT/文档段全拦），localhost、*.local、
+#     *.internal 等内网名和无点单标签主机名直接拒绝；
+#     2130706433、0x7f000001、0177.0.0.1、127.1 这类非标准数字 IP
+#     写法也拒绝（socket 会把它们当 127.0.0.1）；
+#   - 连接钉死在刚校验过的 IP 上（Host 头和 TLS SNI/证书校验仍用原
+#     主机名），校验与连接之间不再二次解析，DNS 重绑定换不掉目标；
+#   - 重定向逐跳重新走同一套校验（最多 10 跳），跨主机重定向时
+#     Authorization / Cookie 头不跟过去。
+_BLOCKED_HOST_SUFFIXES = (".localhost", ".local", ".internal", ".home.arpa",
+                          ".invalid", ".test", ".example", ".onion")
+_NUMERIC_HOST_PART = re.compile(r"^(0[xX][0-9a-fA-F]+|[0-9]+)$")
+
+
+def _ip_is_public(ip):
+    """IP 是不是可连接的公网地址。IPv4-mapped / 6to4 / Teredo / NAT64
+    这类把 IPv4 嵌在 IPv6 里的写法，嵌入的 IPv4 也必须公网。"""
+    if isinstance(ip, ipaddress.IPv6Address):
+        embedded = []
+        if ip.ipv4_mapped is not None:
+            embedded.append(ip.ipv4_mapped)
+        if ip.sixtofour is not None:
+            embedded.append(ip.sixtofour)
+        if ip.teredo is not None:
+            embedded.append(ip.teredo[1])
+        if ip in ipaddress.ip_network("64:ff9b::/96") or \
+                ip in ipaddress.ip_network("64:ff9b:1::/48"):
+            embedded.append(ipaddress.IPv4Address(int(ip) & 0xFFFFFFFF))
+        if any(not _ip_is_public(e) for e in embedded):
+            return False
+    return bool(ip.is_global and not ip.is_multicast
+                and not ip.is_loopback and not ip.is_link_local
+                and not ip.is_private and not ip.is_reserved
+                and not ip.is_unspecified)
+
+
+def _resolve_public_host(host, port):
+    """校验主机并解析，返回 (idna_host, [(family, sockaddr), ...])。
+    任一解析结果不是公网 IP 就抛 ValueError（混合解析多半是重绑定）。"""
+    host = (host or "").strip().rstrip(".").lower()
+    if not host or "%" in host or any(c in host for c in " \t\r\n/\\@#?"):
+        raise ValueError(f"拒绝抓取：主机名不合法 {host!r}")
+    if host == "localhost" or host.endswith(_BLOCKED_HOST_SUFFIXES):
+        raise ValueError(f"拒绝抓取：内网主机名 {host}")
+    # IP 字面量：只认标准写法，标准写法也要公网
+    try:
+        ip = ipaddress.ip_address(host)
+    except ValueError:
+        ip = None
+    if ip is not None:
+        if not _ip_is_public(ip):
+            raise ValueError(f"拒绝抓取：非公网 IP {host}")
+        family = socket.AF_INET6 if ip.version == 6 else socket.AF_INET
+        sockaddr = (host, port, 0, 0) if ip.version == 6 else (host, port)
+        return host, [(family, sockaddr)]
+    # 非标准数字 IP（整数/十六进制/八进制/缩写）一律拒绝，不让
+    # socket 的 inet_aton 语义把它们悄悄变成回环/私网地址。
+    if all(_NUMERIC_HOST_PART.match(part) for part in host.split(".")):
+        raise ValueError(f"拒绝抓取：非标准数字 IP 写法 {host}")
+    if "." not in host:
+        raise ValueError(f"拒绝抓取：无点单标签主机名 {host}")
+    try:
+        idna_host = host.encode("idna").decode("ascii")
+    except (UnicodeError, ValueError):
+        raise ValueError(f"拒绝抓取：主机名无法 IDNA 编码 {host!r}")
+    infos = socket.getaddrinfo(idna_host, port, type=socket.SOCK_STREAM)
+    addrs, seen = [], set()
+    for family, _type, _proto, _canon, sockaddr in infos:
+        ip = ipaddress.ip_address(sockaddr[0])
+        if not _ip_is_public(ip):
+            raise ValueError(
+                f"拒绝抓取：{host} 解析到非公网 IP {sockaddr[0]}")
+        key = (family, sockaddr)
+        if key not in seen:
+            seen.add(key)
+            addrs.append((family, sockaddr))
+    if not addrs:
+        raise ValueError(f"拒绝抓取：{host} 没有解析结果")
+    return idna_host, addrs
+
+
+def _fetch_once(url, headers, start, deadline, max_bytes):
+    """抓一跳（不跟重定向）。返回 (status, content_type, body, location)。"""
+    parts = urllib.parse.urlsplit((url or "").strip())
+    scheme = parts.scheme.lower()
+    if scheme not in ("http", "https"):
+        raise ValueError(f"拒绝抓取：只许 http/https，收到 {scheme or '无协议'}")
+    if parts.username or parts.password:
+        raise ValueError("拒绝抓取：网址带账号密码")
+    try:
+        port = parts.port
+    except ValueError:
+        raise ValueError("拒绝抓取：端口不合法")
+    default_port = 443 if scheme == "https" else 80
+    port = port or default_port
+    host, addrs = _resolve_public_host(parts.hostname, port)
+    is_ip_literal = False
+    try:
+        ipaddress.ip_address(host)
+        is_ip_literal = True
+    except ValueError:
+        pass
+    host_header = f"[{host}]" if ":" in host else host
+    if port != default_port:
+        host_header = f"{host_header}:{port}"
+    path = urllib.parse.quote(parts.path or "/",
+                              safe="/%:@!$&'()*+,;=~._-")
+    target = path + (("?" + urllib.parse.quote(
+        parts.query, safe="/%:@!$&'()*+,;=~._-?")) if parts.query else "")
+    req_headers = {"Host": host_header, "Accept-Encoding": "identity",
+                   "Connection": "close"}
+    for k, v in _headers(headers).items():
+        if k.lower() not in ("host", "accept-encoding", "connection",
+                             "content-length"):
+            req_headers[k] = v
+    last_err = None
+    for family, sockaddr in addrs:
+        sock = socket.socket(family, socket.SOCK_STREAM)
+        sock.settimeout(TIMEOUT)
+        try:
+            sock.connect(sockaddr)
+            if scheme == "https":
+                sock = ssl.create_default_context().wrap_socket(
+                    sock, server_hostname=host)
+            conn = http.client.HTTPConnection(host, port, timeout=TIMEOUT)
+            conn.sock = sock
+            try:
+                conn.request("GET", target, headers=req_headers)
+                resp = conn.getresponse()
+                status = resp.status
+                ct = (resp.getheader("Content-Type") or "").split(";")[0] \
+                    .strip().lower() or "text/plain"
+                location = resp.getheader("Location") or ""
+                if status in (301, 302, 303, 307, 308) and location:
+                    return status, ct, b"", location
+                if status >= 400:
+                    try:
+                        body = resp.read(65536)
+                    except Exception:
+                        body = b""
+                    return status, ct, body, ""
+                body = _read_limited(resp, max_bytes, start, deadline)
+                return status, ct, body, ""
+            finally:
+                conn.close()
+        except (TimeoutError, ConnectionError, ssl.SSLError,
+                http.client.HTTPException, OSError) as e:
+            last_err = e
+            try:
+                sock.close()
+            except Exception:
+                pass
+            continue
+    raise last_err if last_err is not None else ValueError("连接失败")
+
+
 def fetch(url, max_bytes=MAX_BYTES, deadline=DEADLINE, headers=None):
     """GET 一个网址，返回 (status, content_type, body_bytes)。
-    HTTP 错误码也算拿到了响应；网络层失败抛异常。带总时限防挂死。"""
-    req = urllib.request.Request(url, headers=_headers(headers))
+    HTTP 错误码也算拿到了响应；网络层失败抛异常。带总时限防挂死。
+    FIX22：只抓公网 http/https，重定向逐跳校验（见上方 SSRF 说明）。"""
     start = time.monotonic()
-    try:
-        with urllib.request.urlopen(req, timeout=TIMEOUT) as resp:
-            body = _read_limited(resp, max_bytes, start, deadline)
-            return resp.status, resp.headers.get_content_type() or "", body
-    except urllib.error.HTTPError as e:
+    cur_url = (url or "").strip()
+    cur_headers = dict(headers or {})
+    for hop in range(11):
+        status, ct, body, location = _fetch_once(
+            cur_url, cur_headers, start, deadline, max_bytes)
+        if not location:
+            return status, ct, body
+        if hop == 10:
+            # 重定向超过 10 跳：按旧 urlopen 行为把 3xx 本身返回
+            return status, ct, body
+        next_url = urllib.parse.urljoin(cur_url, location)
+        # 跨主机重定向不带凭据头过去
         try:
-            body = e.read(65536)
+            same_host = (urllib.parse.urlsplit(cur_url).hostname or "").lower() \
+                == (urllib.parse.urlsplit(next_url).hostname or "").lower()
         except Exception:
-            body = b""
-        return e.code, (e.headers.get_content_type() or "") if e.headers else "", body
+            same_host = False
+        if not same_host:
+            cur_headers = {k: v for k, v in cur_headers.items()
+                           if k.lower() not in ("authorization", "cookie")}
+        cur_url = next_url
+    return status, ct, body
 
 
 def gh_fetch(url, max_bytes=512 * 1024):
@@ -7707,6 +7888,103 @@ def _dedup_same_url(categories):
     return dropped
 
 
+
+def _removal_cap(total_before, valve1_tripped):
+    """FIX22：本轮最多能删多少条存量。安全阀一触发（验活大面积不通）
+    一条不删；否则最多删全站存量的 25%（向下取整，与旧安全阀二同口径）。"""
+    if valve1_tripped or not total_before:
+        return 0
+    return int(total_before * 0.25)
+
+
+def _enforce_removal_cap(categories, original, total_before, valve1_tripped,
+                         removed_keys=None):
+    """FIX22：落盘前最后一道总闸——不管删除是从哪条路径发生的
+    （安全阀之后的跨栏去重、收尾清理二扫、同栏去重，以及 fix18 /
+    苹果迁移那种在安全阀之前就直接把条目从列表里拿掉的清理），
+    本轮实际删掉的存量条目总数都不许超过 25% 上限（安全阀一触发
+    时一条不许删）。超出的按 REMOVED 记录顺序保留先删的、其余把
+    条目原样放回原栏目，下轮再删；REMOVED 里对应已恢复条目的记录
+    同步撤掉，screened.json / changes.txt / 墓地只记真删掉的。
+    original 是本轮开始时的 (slug, item) 快照。返回 (真删条数, 恢复条数)。"""
+    cap = _removal_cap(total_before, valve1_tripped)
+    present = {id(it) for cat in categories.values()
+               for it in (cat.get("items") or [])}
+    missing = [(slug, it) for slug, it in original if id(it) not in present]
+    restored = []
+    if len(missing) > cap:
+        # 保留顺序：先按 REMOVED 记录顺序（先判删的先删），
+        # 没进 REMOVED 的（如同栏去重合并）按快照顺序补齐名额。
+        missing_by_key = {}
+        for slug, it in missing:
+            key = (slug, it.get("name") or "", norm_url(it.get("url") or ""))
+            missing_by_key.setdefault(key, []).append((slug, it))
+            loose = (it.get("name") or "", norm_url(it.get("url") or ""))
+            missing_by_key.setdefault(loose, []).append((slug, it))
+        keep_ids = set()
+        for slug, name, url, _reason in REMOVED:
+            if len(keep_ids) >= cap:
+                break
+            for key in ((slug, name or "", norm_url(url or "")),
+                        (name or "", norm_url(url or ""))):
+                bucket = missing_by_key.get(key) or []
+                hit = next((x for x in bucket if id(x[1]) not in keep_ids),
+                           None)
+                if hit is not None:
+                    keep_ids.add(id(hit[1]))
+                    break
+        for slug, it in missing:
+            if len(keep_ids) >= cap:
+                break
+            keep_ids.add(id(it))
+        for slug, it in missing:
+            if id(it) in keep_ids:
+                continue
+            cat = categories.setdefault(slug, {})
+            cat.setdefault("items", []).append(it)
+            if removed_keys is not None:
+                removed_keys.discard(_item_key(it))
+            restored.append((slug, it))
+        missing = [(slug, it) for slug, it in missing
+                   if id(it) in keep_ids]
+    # REMOVED 对账：只留真删掉的记录。对应存量已恢复/仍在站上的撤掉；
+    # 对应本轮新加又删掉的条目（不在快照里、也不在站上）保留。
+    missing_keys = {}
+    for slug, it in missing:
+        key = (slug, it.get("name") or "", norm_url(it.get("url") or ""))
+        missing_keys[key] = missing_keys.get(key, 0) + 1
+        loose = (it.get("name") or "", norm_url(it.get("url") or ""))
+        missing_keys[loose] = missing_keys.get(loose, 0) + 1
+    present_keys = set()
+    for slug, cat in categories.items():
+        for it in cat.get("items") or []:
+            present_keys.add((slug, it.get("name") or "",
+                              norm_url(it.get("url") or "")))
+            present_keys.add((it.get("name") or "",
+                              norm_url(it.get("url") or "")))
+    reconciled = []
+    for entry in REMOVED:
+        slug, name, url, _reason = entry
+        exact = (slug, name or "", norm_url(url or ""))
+        loose = (name or "", norm_url(url or ""))
+        if missing_keys.get(exact, 0) > 0:
+            missing_keys[exact] -= 1
+            if missing_keys.get(loose, 0) > 0:
+                missing_keys[loose] -= 1
+            reconciled.append(entry)
+        elif exact in present_keys:
+            continue  # 条目还在站上（被恢复或安全阀拦下），不算移除
+        elif missing_keys.get(loose, 0) > 0:
+            missing_keys[loose] -= 1
+            reconciled.append(entry)
+        elif loose in present_keys:
+            continue
+        else:
+            reconciled.append(entry)  # 本轮新加又删掉的，真删了，保留
+    REMOVED[:] = reconciled
+    return len(missing), len(restored)
+
+
 def save_state(path, fails, keep_urls, pending=None, full_refresh_done=False):
     """写 state.json：fails 只留还在站上的、次数 >0 的；pending（待补清单）
     只留还在站上的条目（已解析掉 / 已删掉的自然掉出），最多 1000 条；
@@ -7831,6 +8109,9 @@ def main():
         for item in cat.get("items") or []:
             jobs.append((slug, item))
     total_before = len(jobs)
+    # FIX22：存量快照，落盘前用它核对本轮实际删了多少（见
+    # _enforce_removal_cap），任何路径的删除都逃不过 25% 总闸。
+    original_items = list(jobs)
     log(f"共 {total_before} 条，开始验活刷新（并发 10）……")
 
     with concurrent.futures.ThreadPoolExecutor(max_workers=10) as ex:
@@ -8028,7 +8309,10 @@ def main():
         log(f"移除量安全阀触发：本轮要移除 {len(REMOVED)} 条，超过全站 "
             f"{total_before} 条的 25%，只删 {removal_cap} 条，剩下的下轮再删。")
         keep_urls = {norm_url(u) for _s, _n, u, _r in REMOVED[:removal_cap] if u}
-        REMOVED[:] = REMOVED[:removal_cap]
+        # FIX22：REMOVED 不在这里截断——有些删除在安全阀之前就已直接
+        # 发生（fix18/苹果迁移），截断会把真删记录弄丢；最终删了谁、
+        # 恢复谁由落盘前 _enforce_removal_cap 统一对账。这里只收窄
+        # removed_keys，免得执行移除时把名额外的也删了。
         removed_keys = {_item_key(it) for cat in categories.values()
                         for it in (cat.get("items") or [])
                         if norm_url(it.get("url") or "") in keep_urls}
@@ -8041,6 +8325,13 @@ def main():
             if _u:
                 _url_to_locs.setdefault(_u, []).append((_slug, _it))
     _dedup_removed = 0
+    _dedup_deferred = 0
+    # FIX22：跨栏去重在安全阀之后执行，旧写法直接删、追加 REMOVED，
+    # 不受 25% 上限约束（安全阀一触发时也照删）。现在共享同一名额：
+    # 名额用完（或安全阀一触发）就先留着重复，下轮再去重——
+    # 「同一链接只进一个栏目」的口径不变，只是分轮删完。
+    _dedup_budget = max(0, _removal_cap(total_before, valve1_tripped)
+                        - len(REMOVED))
     for _u, _locs in _url_to_locs.items():
         if len(_locs) < 2:
             continue
@@ -8063,6 +8354,9 @@ def main():
         for _slug, _it in _locs[1:]:
             if _item_key(_it) in removed_keys:
                 continue
+            if _dedup_removed >= _dedup_budget:
+                _dedup_deferred += 1
+                continue
             _cat = categories[_slug]
             _cat["items"] = [x for x in (_cat.get("items") or []) if x is not _it]
             REMOVED.append((_slug, _it.get("name") or "", _it.get("url") or "",
@@ -8070,6 +8364,9 @@ def main():
             _dedup_removed += 1
     if _dedup_removed:
         log(f"跨栏去重：移除 {_dedup_removed} 条重复（保留在优先级更高的栏）。")
+    if _dedup_deferred:
+        log(f"跨栏去重：{_dedup_deferred} 条重复因本轮移除名额已满"
+            "（25% 上限/安全阀一）先保留，下轮再删。")
     # 顺手修重名：页面标题是通用报错的条目，名字改成链接文件名。
     _renamed = 0
     for _cat in categories.values():
@@ -8316,8 +8613,21 @@ def main():
     if _dup_n:
         log(f"写盘前去重：同栏同址合并 {_dup_n} 条")
 
-    # （安全阀二已在收集阶段按 25% 封顶，这里不再中止；新增永不拦，
-    # 搜到多少不重复的新条目就加多少。）
+    # FIX22：移除总闸。收尾清理二扫（fix18/fix20）、同栏去重都在
+    # 安全阀之后删条，安全阀之前也有直接删条的清理——统一在这里
+    # 按存量快照对账：实际删除超过 25%（或安全阀一触发还删了）的
+    # 部分把条目放回去，下轮再删；REMOVED 同步对账成真删清单，
+    # 后面的墓地/screened.json/changes.txt 都以它为准。
+    _really_removed, _restored_n = _enforce_removal_cap(
+        categories, original_items, total_before, valve1_tripped,
+        removed_keys)
+    if _restored_n:
+        log(f"移除总闸：本轮实际删除超过上限，恢复 {_restored_n} 条"
+            f"（真删 {_really_removed} 条，存量 {total_before} 条的 "
+            f"{'0%（安全阀一）' if valve1_tripped else '25%'} 以内），"
+            "恢复的下轮再删。")
+
+    # （新增永不拦，搜到多少不重复的新条目就加多少。）
     if ADDED:
         log(f"本轮新增 {len(ADDED)} 条新条目（不设上限，全数加进）。")
 
