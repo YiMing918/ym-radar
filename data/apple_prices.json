@@ -929,7 +929,7 @@
  },
  "1492041278": {
   "first_free_seen": null,
-  "last_price": 9.99,
+  "last_price": 6.99,
   "last_seen": "2026-12-17",
   "max_price": 10.0,
   "misses": 0,
@@ -2609,8 +2609,8 @@
  },
  "598581396": {
   "first_free_seen": null,
-  "last_price": 1.99,
-  "last_seen": "2026-11-28",
+  "last_price": 0.99,
+  "last_seen": "2026-12-17",
   "max_price": 1.99,
   "misses": 0,
   "name": "Kingdom Rush Frontiers TD"
@@ -3247,6 +3247,14 @@
   "misses": 0,
   "name": "ReelyGo - Stream Short Dramas"
  },
+ "675049147": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-17",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "SmallFish Chess for Stockfish"
+ },
  "6751240418": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3470,6 +3478,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "对不起，我是警察"
+ },
+ "6760792738": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-17",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Exo VPN - Fast & Secure"
  },
  "6760799374": {
   "first_free_seen": null,
@@ -4310,6 +4326,22 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "Beer Tap: Fill Up"
+ },
+ "6841177668": {
+  "first_free_seen": null,
+  "last_price": 6.99,
+  "last_seen": "2026-12-17",
+  "max_price": 6.99,
+  "misses": 0,
+  "name": "Minecraft Dungeons"
+ },
+ "6841396712": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-17",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "ipodME: Retro Music Player"
  },
  "6841737465": {
   "first_free_seen": null,

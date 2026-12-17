@@ -26,6 +26,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "PhaseX – Interval Timer",
+   "url": "https://testflight.apple.com/join/1n9kXZhE",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "ESP32 Agent",
    "url": "https://testflight.apple.com/join/1xQHgJcA",
    "slug": "apple",
@@ -266,6 +272,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Row Counter: Skeino Knitting",
+   "url": "https://testflight.apple.com/join/9eE1sG7X",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Vik: Podcast Player",
    "url": "https://testflight.apple.com/join/9uRBnNNj",
    "slug": "apple",
@@ -404,70 +416,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Han Xin Point Troops",
-   "url": "https://testflight.apple.com/join/3cMe7sUc",
+   "name": "Herald TV Companion",
+   "url": "https://testflight.apple.com/join/DkeWfEmM",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Akaire — Video Markup &amp; Review",
-   "url": "https://testflight.apple.com/join/EFV3Ctvq",
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Hatracker",
-   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "name": "Bulletide: Pantry overrun",
+   "url": "https://testflight.apple.com/join/EFmzFhWQ",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "MOGU Plush Planet",
-   "url": "https://testflight.apple.com/join/C5cz7dSa",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "MarkWang2021/musicfree-tested-plugins",
-   "url": "https://cloud.taila09cc6.ts.net/musicfree/plugins.json",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "QyQj/EjyBookSource",
-   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/shuhaige.json",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "EdgarLeonArchuleta19/OpenTV",
-   "url": "https://github.com/EdgarLeonArchuleta19/OpenTV",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "MrMarshalRF/amqic_base_cybersec_for_development",
-   "url": "https://amqic.ai",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "aniketkolse/FreeStack",
-   "url": "https://freestack.ai.studio",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sinavm/SVM",
-   "url": "https://github.com/sinavm/SVM",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -480,163 +444,7 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
-  },
-  {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "illixion/Apparition",
-   "url": "https://github.com/illixion/Apparition/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "ismaeltechwastaken/KickUnblock",
-   "url": "https://github.com/ismaeltechwastaken/KickUnblock/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lan741/horizon-ios",
-   "url": "https://github.com/lan741/horizon-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lgg/awesome-ios-sideloading",
-   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "reefbarman/iPlay5",
-   "url": "https://github.com/reefbarman/iPlay5/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "drew-codes-things/MediaSwipe",
-   "url": "https://github.com/drew-codes-things/MediaSwipe/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "atharvmpatil/Native_books_app_ios-ipados_windows",
-   "url": "https://github.com/atharvmpatil/Native_books_app_ios-ipados_windows/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cwchon310/ios-ipa-library",
-   "url": "https://github.com/cwchon310/ios-ipa-library/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "momsbisburi/maldivescinema-ios",
-   "url": "https://github.com/momsbisburi/maldivescinema-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "smartmaster35rus-dev/Apple-Apps",
-   "url": "https://github.com/smartmaster35rus-dev/Apple-Apps/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "nicolasjweber/mensa-ka-ios",
-   "url": "https://github.com/nicolasjweber/mensa-ka-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "muchkurisrivardhan/MusicSearch",
-   "url": "https://github.com/muchkurisrivardhan/MusicSearch/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "Sami-Wali/ryP0",
-   "url": "https://github.com/Sami-Wali/ryP0/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "maclub-net/IPAToolKit",
-   "url": "https://github.com/maclub-net/IPAToolKit/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "bpawnzZ/yatse-ios",
-   "url": "https://github.com/bpawnzZ/yatse-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "Iuricorreia/jarvis-mobile-ios-releases",
-   "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "ossypder/NoiseRepViewer-iOS",
-   "url": "https://github.com/ossypder/NoiseRepViewer-iOS/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "aepikgamer-art/planeder",
-   "url": "https://github.com/aepikgamer-art/planeder/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "dv7vdbjs8q-spec/cortex-anime",
-   "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "aepikgamer-art/flightdeck-ofp",
-   "url": "https://github.com/aepikgamer-art/flightdeck-ofp/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "kemi579/PurpleKitApp",
-   "url": "https://github.com/kemi579/PurpleKitApp/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "psydemekum/house-capture-ipad",
-   "url": "https://github.com/psydemekum/house-capture-ipad/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "RipeStore/ripestore.github.io",
-   "url": "https://github.com/RipeStore/ripestore.github.io/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "HARSHBHINDER/Angra-iOS-Streaming",
-   "url": "https://github.com/HARSHBHINDER/Angra-iOS-Streaming/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-17T04:27:12.832Z"
+ "updatedAt": "2026-12-17T12:22:52.615Z"
 }
