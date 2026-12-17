@@ -404,15 +404,69 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Herald TV Companion",
-   "url": "https://testflight.apple.com/join/DkeWfEmM",
+   "name": "Han Xin Point Troops",
+   "url": "https://testflight.apple.com/join/3cMe7sUc",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Justin-QY/QYmusic",
-   "url": "https://github.com/Justin-QY/QYmusic",
+   "name": "Akaire — Video Markup &amp; Review",
+   "url": "https://testflight.apple.com/join/EFV3Ctvq",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Hatracker",
+   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "MOGU Plush Planet",
+   "url": "https://testflight.apple.com/join/C5cz7dSa",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "MarkWang2021/musicfree-tested-plugins",
+   "url": "https://cloud.taila09cc6.ts.net/musicfree/plugins.json",
    "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "QyQj/EjyBookSource",
+   "url": "https://raw.githubusercontent.com/QyQj/EjyBookSource/main/shuhaige.json",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "EdgarLeonArchuleta19/OpenTV",
+   "url": "https://github.com/EdgarLeonArchuleta19/OpenTV",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "MrMarshalRF/amqic_base_cybersec_for_development",
+   "url": "https://amqic.ai",
+   "slug": "service",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "aniketkolse/FreeStack",
+   "url": "https://freestack.ai.studio",
+   "slug": "service",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "sinavm/SVM",
+   "url": "https://github.com/sinavm/SVM",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -584,5 +638,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-17T00:00:17.219Z"
+ "updatedAt": "2026-12-17T04:27:12.832Z"
 }
