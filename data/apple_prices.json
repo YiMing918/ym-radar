@@ -135,6 +135,14 @@
   "misses": 0,
   "name": "Uber Eats: Food & Groceries"
  },
+ "1060683933": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-18",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Too Good To Go: End Food Waste"
+ },
  "1062022008": {
   "first_free_seen": null,
   "last_price": 19.99,
@@ -777,7 +785,7 @@
  },
  "1453808408": {
   "first_free_seen": null,
-  "last_price": 2.99,
+  "last_price": 1.99,
   "last_seen": "2026-12-18",
   "max_price": 3.0,
   "misses": 0,
@@ -1190,6 +1198,14 @@
   "max_price": 9.89,
   "misses": 0,
   "name": "Ace Attorney Trilogy"
+ },
+ "1622869542": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-18",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Kingdom Rush 5: Alliance TD"
  },
  "1625289361": {
   "first_free_seen": null,
@@ -2302,6 +2318,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Google Drive"
+ },
+ "509199715": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-18",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "AMC Theatres: Movies & More"
  },
  "512142109": {
   "first_free_seen": null,
@@ -4391,6 +4415,14 @@
   "misses": 0,
   "name": "星跃练"
  },
+ "6844809071": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-18",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Taijuben"
+ },
  "6845463976": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -4670,6 +4702,14 @@
   "max_price": 6.99,
   "misses": 0,
   "name": "Things 3"
+ },
+ "908905093": {
+  "first_free_seen": null,
+  "last_price": 9.99,
+  "last_seen": "2026-12-18",
+  "max_price": 9.99,
+  "misses": 0,
+  "name": "Lumy"
  },
  "912536422": {
   "first_free_seen": null,
