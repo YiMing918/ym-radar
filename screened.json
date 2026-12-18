@@ -1,5 +1,5 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "removed": [
   {
    "name": "Feedly",
@@ -206,12 +206,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pebble Sphere",
-   "url": "https://testflight.apple.com/join/7fg4Bj4z",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Easy List Plan",
    "url": "https://testflight.apple.com/join/7qcqzkuD",
    "slug": "apple",
@@ -308,6 +302,12 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Time for Coffee!",
+   "url": "https://testflight.apple.com/join/ACkjB1Xh",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "PodLocal",
    "url": "https://testflight.apple.com/join/AHvpt3Fr",
    "slug": "apple",
@@ -392,50 +392,32 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Anagram Dungeon",
-   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lanternfall: Puzzle Adventure",
-   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bandvance",
-   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Hatracker",
-   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "MOGU Plush Planet",
-   "url": "https://testflight.apple.com/join/C5cz7dSa",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "angga0x3/ofm-free-render",
-   "url": "https://github.com/angga0x3/ofm-free-render",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "geryenkohawsen/dev-skill-icons",
-   "url": "https://dev-skill-icons.geryenkohawsen.workers.dev/",
+   "name": "bshelby88/raen-bounties",
+   "url": "https://settlement-collector.fly.dev/proof",
    "slug": "service",
    "reason": "连续 6 次验活不通"
   },
@@ -602,11 +584,17 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "mohamedboukari/bunmail",
+   "url": "https://bun.sh",
+   "slug": "service",
+   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
+  },
+  {
    "name": "cdnjs/logs",
    "url": "https://cdnjs.com",
    "slug": "service",
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-18T12:09:50.533Z"
+ "updatedAt": "2026-12-18T17:33:26.039Z"
 }
