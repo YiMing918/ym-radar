@@ -1103,6 +1103,14 @@
   "misses": 0,
   "name": "Taboo"
  },
+ "1570996001": {
+  "first_free_seen": null,
+  "last_price": 6.99,
+  "last_seen": "2026-12-19",
+  "max_price": 6.99,
+  "misses": 0,
+  "name": "EmergeNYC Sirens & Horns Pro"
+ },
  "1571652872": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -1526,6 +1534,14 @@
   "max_price": 7.99,
   "misses": 0,
   "name": "Pedi STAT"
+ },
+ "331177714": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-19",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Starbucks"
  },
  "333206289": {
   "first_free_seen": null,
@@ -2862,6 +2878,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "电子税务局"
+ },
+ "6472033369": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-19",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "顶流"
  },
  "6472232952": {
   "first_free_seen": "2026-11-25",
