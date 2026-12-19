@@ -386,32 +386,74 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lighthouse",
-   "url": "https://testflight.apple.com/join/mdJqr9gy",
+   "name": "高德地图-高德打车,导航公交地铁出行",
+   "url": "https://testflight.apple.com/join/C9b7GypS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Hatracker",
+   "url": "https://testflight.apple.com/join/2TX3ZzDm",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Thaw",
-   "url": "https://testflight.apple.com/join/bT4YfhMc",
+   "name": "Pokett",
+   "url": "https://testflight.apple.com/join/5w6HwRgb",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "xxl6097/TVBoxTV",
-   "url": "https://s3a.abber.cn:88/public/subscribe.json",
-   "slug": "video",
+   "name": "zhou2533/AnhePlayer-mac",
+   "url": "https://github.com/zhou2533/AnhePlayer-mac",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "sakazxc1400-creator/free-vpn-sub",
-   "url": "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/data/output/sub.txt",
-   "slug": "node",
+   "name": "XYXF159357/AnhePlayer-Mobile-test",
+   "url": "https://github.com/XYXF159357/AnhePlayer-Mobile-test",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "jichangx/2026-jichangcha-tuijian",
-   "url": "https://github.com/jichangx/2026-jichangcha-tuijian",
+   "name": "udontknowho/WatchReader",
+   "url": "https://github.com/udontknowho/WatchReader",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "udontknowho/watchdl-sources",
+   "url": "https://github.com/udontknowho/watchdl-sources",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "sadique6571/IPTV",
+   "url": "https://github.com/sadique6571/IPTV",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "rajaworks26/iptv-combined",
+   "url": "https://raw.githubusercontent.com/rajaworks26/iptv-combined/main/combined.m3u",
+   "slug": "live",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "byronbroughten/utils",
+   "url": "https://github.com/byronbroughten/utils",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "BOB0098/nodes",
+   "url": "https://github.com/BOB0098/nodes",
    "slug": "node",
    "reason": "连续 6 次验活不通"
   },
@@ -542,6 +584,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "gablilli/chocomilkyX",
+   "url": "https://github.com/gablilli/chocomilkyX/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "dv7vdbjs8q-spec/cortex-anime",
    "url": "https://github.com/dv7vdbjs8q-spec/cortex-anime/releases",
    "slug": "apple",
@@ -566,6 +614,12 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
+   "name": "rnetis/resonance",
+   "url": "https://github.com/rnetis/resonance/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
    "name": "RipeStore/ripestore.github.io",
    "url": "https://github.com/RipeStore/ripestore.github.io/releases",
    "slug": "apple",
@@ -578,11 +632,23 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
+   "name": "ShrubHub-iOS/ShrubLibrary",
+   "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "iPALibrarynet/iPA-Library",
+   "url": "https://github.com/iPALibrarynet/iPA-Library/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "moul/pkgman",
+   "url": "https://github.com/moul/pkgman/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-18T21:50:46.267Z"
+ "updatedAt": "2026-12-19T03:45:33.211Z"
 }
