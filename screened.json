@@ -1,5 +1,5 @@
 {
- "date": "2026-12-19",
+ "date": "2026-12-20",
  "removed": [
   {
    "name": "Feedly",
@@ -344,12 +344,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Sumi: Graph-based Outline Note",
-   "url": "https://testflight.apple.com/join/B1sKJk24",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "豆瓣阅读",
    "url": "https://testflight.apple.com/join/Bh2Bo9ab",
    "slug": "apple",
@@ -410,33 +404,45 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bandvance",
-   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Anagram Dungeon",
-   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lanternfall: Puzzle Adventure",
-   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "name": "Herald TV Companion",
+   "url": "https://testflight.apple.com/join/DkeWfEmM",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "jxshengjianping/tvbox-config",
-   "url": "https://github.com/jxshengjianping/tvbox-config",
+   "name": "hulupi/shiyin",
+   "url": "https://github.com/hulupi/shiyin",
    "slug": "video",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "hebijunge/musicfree-plugins",
-   "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json",
+   "name": "chrisaihub/my-lx-music",
+   "url": "https://github.com/chrisaihub/my-lx-music",
    "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "qunquanrui-coder/LegadoReader-iOS",
+   "url": "https://github.com/qunquanrui-coder/LegadoReader-iOS",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "muntasimulhaque/quran",
+   "url": "https://github.com/muntasimulhaque/quran/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -632,5 +638,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-19T11:37:44.262Z"
+ "updatedAt": "2026-12-19T16:42:09.675Z"
 }
