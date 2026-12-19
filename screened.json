@@ -398,63 +398,45 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Hatracker",
-   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Bandvance",
+   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
+   "name": "Anagram Dungeon",
+   "url": "https://testflight.apple.com/join/1uJuxZnH",
    "slug": "apple",
    "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "zhou2533/AnhePlayer-mac",
-   "url": "https://github.com/zhou2533/AnhePlayer-mac",
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "jxshengjianping/tvbox-config",
+   "url": "https://github.com/jxshengjianping/tvbox-config",
+   "slug": "video",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "hebijunge/musicfree-plugins",
+   "url": "https://gh.padao.fun/https://raw.githubusercontent.com/hebijunge/musicfree-plugins/master/sub/padao/main.json",
    "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "XYXF159357/AnhePlayer-Mobile-test",
-   "url": "https://github.com/XYXF159357/AnhePlayer-Mobile-test",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "udontknowho/WatchReader",
-   "url": "https://github.com/udontknowho/WatchReader",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "udontknowho/watchdl-sources",
-   "url": "https://github.com/udontknowho/watchdl-sources",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "sadique6571/IPTV",
-   "url": "https://github.com/sadique6571/IPTV",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "rajaworks26/iptv-combined",
-   "url": "https://raw.githubusercontent.com/rajaworks26/iptv-combined/main/combined.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "byronbroughten/utils",
-   "url": "https://github.com/byronbroughten/utils",
-   "slug": "domain",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "BOB0098/nodes",
-   "url": "https://github.com/BOB0098/nodes",
-   "slug": "node",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -650,5 +632,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-19T03:45:33.211Z"
+ "updatedAt": "2026-12-19T11:37:44.262Z"
 }
