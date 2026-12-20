@@ -374,64 +374,10 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "gyyst/songloft-plugin-lxmusic",
-   "url": "https://github.com/gyyst/songloft-plugin-lxmusic",
-   "slug": "music",
+   "name": "hesanyue50-lang/tvbox-config",
+   "url": "https://github.com/hesanyue50-lang/tvbox-config",
+   "slug": "video",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "hongboxin-code/lx-music-tv-kawarp",
-   "url": "https://github.com/hongboxin-code/lx-music-tv-kawarp",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "onlyactions/proxy-scanner",
-   "url": "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "tryoutlayr/outlayr",
-   "url": "https://github.com/tryoutlayr/outlayr/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "wiss02/android-agent-skills",
-   "url": "https://github.com/wiss02/android-agent-skills/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -614,5 +560,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T16:57:09.992Z"
+ "updatedAt": "2026-12-20T21:17:14.901Z"
 }
