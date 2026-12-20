@@ -1,5 +1,5 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "removed": [
   {
    "name": "Feedly",
@@ -380,52 +380,58 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "高德地图-高德打车,导航公交地铁出行",
-   "url": "https://testflight.apple.com/join/C9b7GypS",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bandvance",
-   "url": "https://testflight.apple.com/join/1Z8XZ9Sz",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Anagram Dungeon",
-   "url": "https://testflight.apple.com/join/1uJuxZnH",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Hatracker",
-   "url": "https://testflight.apple.com/join/2TX3ZzDm",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Lanternfall: Puzzle Adventure",
-   "url": "https://testflight.apple.com/join/3hjvXDSk",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Pokett",
-   "url": "https://testflight.apple.com/join/5w6HwRgb",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "MOGU Plush Planet",
-   "url": "https://testflight.apple.com/join/C5cz7dSa",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "wangjunnihao/legado-sources",
-   "url": "https://cdn.jsdelivr.net/gh/wangjunnihao/legado-sources@main/sources-all.json",
-   "slug": "book",
+   "name": "gyyst/songloft-plugin-lxmusic",
+   "url": "https://github.com/gyyst/songloft-plugin-lxmusic",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "hongboxin-code/lx-music-tv-kawarp",
+   "url": "https://github.com/hongboxin-code/lx-music-tv-kawarp",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "onlyactions/proxy-scanner",
+   "url": "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "tryoutlayr/outlayr",
+   "url": "https://github.com/tryoutlayr/outlayr/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "wiss02/android-agent-skills",
+   "url": "https://github.com/wiss02/android-agent-skills/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -590,12 +596,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "RipeStore/ripestore.github.io",
-   "url": "https://github.com/RipeStore/ripestore.github.io/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "ShrubHub-iOS/ShrubLibrary",
    "url": "https://github.com/ShrubHub-iOS/ShrubLibrary/releases",
    "slug": "apple",
@@ -614,5 +614,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-20T11:45:50.830Z"
+ "updatedAt": "2026-12-20T16:57:09.992Z"
 }
