@@ -4519,6 +4519,14 @@
   "misses": 0,
   "name": "Taijuben"
  },
+ "6845293451": {
+  "first_free_seen": null,
+  "last_price": 1.99,
+  "last_seen": "2026-12-20",
+  "max_price": 1.99,
+  "misses": 0,
+  "name": "Pod Duo"
+ },
  "6845463976": {
   "first_free_seen": null,
   "last_price": 2.99,
@@ -5030,6 +5038,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Discord - Talk, Play, Hang Out"
+ },
+ "990062908": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-20",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Aura Frames"
  },
  "992600579": {
   "first_free_seen": null,
