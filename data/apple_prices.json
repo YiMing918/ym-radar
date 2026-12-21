@@ -3055,6 +3055,14 @@
   "misses": 0,
   "name": "Aeropostale: Teen Clothing"
  },
+ "6504849169": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-21",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "NetShort - Popular Dramas & TV"
+ },
  "650684932": {
   "first_free_seen": null,
   "last_price": 9.99,
@@ -4270,6 +4278,14 @@
   "max_price": 7.99,
   "misses": 0,
   "name": "Super C80: Epic Synth + MPE"
+ },
+ "6831212598": {
+  "first_free_seen": null,
+  "last_price": 8.99,
+  "last_seen": "2026-12-21",
+  "max_price": 8.99,
+  "misses": 0,
+  "name": "ReStory: Chill Repair Shop™"
  },
  "6831588472": {
   "first_free_seen": null,
