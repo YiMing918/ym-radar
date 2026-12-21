@@ -351,6 +351,14 @@
   "misses": 0,
   "name": "AutoSleep: Watch Sleep Tracker"
  },
+ "1179744119": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-21",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Frameo"
+ },
  "1182474649": {
   "first_free_seen": null,
   "last_price": 0.0,
