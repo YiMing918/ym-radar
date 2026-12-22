@@ -2615,6 +2615,14 @@
   "misses": 0,
   "name": "DiDi China: Ride Hailing"
  },
+ "554937499": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-22",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Earn to Die"
+ },
  "556653197": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -4367,6 +4375,14 @@
   "misses": 0,
   "name": "Three Kingdoms: Warlords"
  },
+ "6832067258": {
+  "first_free_seen": null,
+  "last_price": 5.99,
+  "last_seen": "2026-12-22",
+  "max_price": 5.99,
+  "misses": 0,
+  "name": "Hidden - The Mental System"
+ },
  "6832405958": {
   "first_free_seen": null,
   "last_price": 0.99,
@@ -4630,6 +4646,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "星跃练"
+ },
+ "6844374167": {
+  "first_free_seen": null,
+  "last_price": 1.29,
+  "last_seen": "2026-12-22",
+  "max_price": 1.29,
+  "misses": 0,
+  "name": "PawCat小猫键盘 - 萌宠输入法"
  },
  "6844809071": {
   "first_free_seen": null,
