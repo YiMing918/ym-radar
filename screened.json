@@ -380,22 +380,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "duoduo61/netease-music-source",
-   "url": "https://raw.githubusercontent.com/duoduo61/netease-music-source/refs/heads/main/%E7%BD%91%E6%98%93%E4%BA%91%E9%9F%B3%E4%B9%90-1.0.0.js",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
+   "name": "Sippy: Track All Drinks",
+   "url": "https://testflight.apple.com/join/2dkDfq3b",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "254057007-eng/best-cf-ips-personal",
-   "url": "https://raw.githubusercontent.com/254057007-eng/best-cf-ips-personal/main/best-cf-ipv4.txt",
-   "slug": "cfip",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Nexuspt753/GitHub-Sub-Scanner",
-   "url": "https://github.com/Nexuspt753/GitHub-Sub-Scanner",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -572,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-22T00:18:15.727Z"
+ "updatedAt": "2026-12-22T05:58:53.036Z"
 }

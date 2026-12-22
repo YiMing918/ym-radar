@@ -1167,6 +1167,14 @@
   "misses": 0,
   "name": "e-CNY"
  },
+ "1575414319": {
+  "first_free_seen": null,
+  "last_price": 6.99,
+  "last_seen": "2026-12-22",
+  "max_price": 6.99,
+  "misses": 0,
+  "name": "Dune: Imperium"
+ },
  "1576763082": {
   "first_free_seen": null,
   "last_price": 0.99,
@@ -4198,6 +4206,14 @@
   "max_price": 5.99,
   "misses": 0,
   "name": "AltoPaint: Oil & Watercolor"
+ },
+ "6825611661": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-22",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Google Antigravity"
  },
  "6826192828": {
   "first_free_seen": null,
