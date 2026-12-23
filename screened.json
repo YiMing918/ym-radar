@@ -392,9 +392,15 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "alireza786786/V2RAY-BREACHING-THE-BARRIERS",
-   "url": "https://raw.githubusercontent.com/alireza786786/V2RAY-BREACHING-THE-BARRIERS/main/sub/normal/mix.txt",
-   "slug": "node",
+   "name": "Lanternfall: Puzzle Adventure",
+   "url": "https://testflight.apple.com/join/3hjvXDSk",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "akuncadangans1tu-beep/iptv-indonesia",
+   "url": "https://github.com/akuncadangans1tu-beep/iptv-indonesia",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -410,14 +416,14 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
-   "name": "maclub-net/IPAToolKit",
-   "url": "https://github.com/maclub-net/IPAToolKit/releases",
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
+   "name": "maclub-net/IPAToolKit",
+   "url": "https://github.com/maclub-net/IPAToolKit/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -572,5 +578,5 @@
    "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-22T22:58:56.167Z"
+ "updatedAt": "2026-12-23T04:39:03.060Z"
 }
