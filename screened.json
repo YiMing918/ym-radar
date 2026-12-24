@@ -392,63 +392,69 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yeezy Tracker: Drop Alerts",
-   "url": "https://testflight.apple.com/join/2ndj5KQk",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bloop.email",
-   "url": "https://testflight.apple.com/join/4wAKYnNp",
+   "name": "酷狗概念版",
+   "url": "https://testflight.apple.com/join/DdscKm1S",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Below",
-   "url": "https://testflight.apple.com/join/AYX6BjDj",
+   "name": "Mochi Pack: Packing List",
+   "url": "https://testflight.apple.com/join/E5CPuP4X",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "CarrierMSG",
-   "url": "https://testflight.apple.com/join/B8Y7WSTa",
+   "name": "Bulletide: Pantry overrun",
+   "url": "https://testflight.apple.com/join/EFmzFhWQ",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Folio Money",
-   "url": "https://testflight.apple.com/join/4be89t1Q",
+   "name": "Plozz Player",
+   "url": "https://testflight.apple.com/join/EKfReNMu",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yarn+duo",
-   "url": "https://testflight.apple.com/join/CB7Tczm3",
+   "name": "Documents by Readdle",
+   "url": "https://testflight.apple.com/join/EOPEVoDA",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bolo: Speak &amp; Swipe",
-   "url": "https://testflight.apple.com/join/DhXY8vhy",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "OneForAllHub/free-llm-apis-live",
-   "url": "https://oneforallhub.github.io/free-llm-apis-live/",
-   "slug": "ai",
+   "name": "wyglaf01/WygTV-AndroidTV",
+   "url": "https://github.com/wyglaf01/WygTV-AndroidTV",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "junhong044/tvbox-ysc-config",
-   "url": "https://6296.kstore.vip/facat.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "OneForAllHub/free-for-devs-live",
-   "url": "https://oneforallhub.github.io/free-for-devs-live/",
+   "name": "tolsocooperations/free-claude-code",
+   "url": "https://github.com/tolsocooperations/free-claude-code",
    "slug": "service",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "F0rc3Run/F0rc3Run",
+   "url": "https://raw.githubusercontent.com/F0rc3Run/F0rc3Run/refs/heads/main/Best-Results/proxies.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "mahdyaralipor/v2all",
+   "url": "https://raw.githubusercontent.com/mahdyaralipor/v2all/main/real_sub.txt",
+   "slug": "node",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Tereseus/PAN",
+   "url": "https://github.com/Tereseus/PAN/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -606,13 +612,7 @@
    "url": "https://github.com/moul/pkgman/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "cdnjs/logs",
-   "url": "https://cdnjs.com",
-   "slug": "service",
-   "reason": "跨栏目去重：同一链接只留一个栏目（FIX20）"
   }
  ],
- "updatedAt": "2026-12-24T04:48:47.894Z"
+ "updatedAt": "2026-12-24T13:21:36.547Z"
 }
