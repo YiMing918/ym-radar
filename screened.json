@@ -1,5 +1,5 @@
 {
- "date": "2026-12-25",
+ "date": "2026-12-26",
  "removed": [
   {
    "name": "Feedly",
@@ -82,6 +82,12 @@
   {
    "name": "RocketChat",
    "url": "https://testflight.apple.com/join/3gcYeoMr",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Microsoft Excel",
+   "url": "https://testflight.apple.com/join/3lIiz1eZ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -380,76 +386,40 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Urbit Aero",
-   "url": "https://testflight.apple.com/join/5yaneksC",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Nathan Run",
-   "url": "https://testflight.apple.com/join/ACgt1Jnt",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Kosmo Camera",
-   "url": "https://testflight.apple.com/join/EJbecAQ6",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Yeezy Tracker: Drop Alerts",
-   "url": "https://testflight.apple.com/join/2ndj5KQk",
+   "name": "Just Smaller: Image Compressor",
+   "url": "https://testflight.apple.com/join/DCrvvcbG",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Folio Money",
-   "url": "https://testflight.apple.com/join/4be89t1Q",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Bloop.email",
-   "url": "https://testflight.apple.com/join/4wAKYnNp",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Below",
-   "url": "https://testflight.apple.com/join/AYX6BjDj",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "CarrierMSG",
-   "url": "https://testflight.apple.com/join/B8Y7WSTa",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "xXFlyingBananaXx/TikTokUnsaver",
-   "url": "https://github.com/xXFlyingBananaXx/TikTokUnsaver/releases",
-   "slug": "apple",
-   "reason": "连续 3 次验活不通"
-  },
-  {
-   "name": "neshboy/ioclens",
-   "url": "https://crt.sh/",
-   "slug": "domain",
+   "name": "xiaobao1980/autosub",
+   "url": "https://raw.githubusercontent.com/xiaobao1980/autosub/sub/autosub.yaml",
+   "slug": "node",
    "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "plentysoftware/plenty-recipes",
-   "url": "https://github.com/plentysoftware/plenty-recipes/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
-  },
-  {
-   "name": "plentysoftware/plenty-clock",
-   "url": "https://github.com/plentysoftware/plenty-clock/releases",
-   "slug": "app",
-   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -596,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-25T13:11:55.948Z"
+ "updatedAt": "2026-12-25T22:38:41.455Z"
 }
