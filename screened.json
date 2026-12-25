@@ -380,9 +380,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "shiningsprk-arch/tool_book_source",
-   "url": "https://github.com/shiningsprk-arch/tool_book_source",
-   "slug": "book",
+   "name": "Undefined-TSK/bili-songbot",
+   "url": "https://github.com/Undefined-TSK/bili-songbot",
+   "slug": "music",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -398,5 +398,5 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   }
  ],
- "updatedAt": "2026-12-24T22:35:31.333Z"
+ "updatedAt": "2026-12-25T04:16:18.667Z"
 }
