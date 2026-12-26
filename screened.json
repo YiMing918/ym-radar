@@ -416,22 +416,10 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "1088766-sketch/freeapi-radar",
-   "url": "https://github.com/1088766-sketch/freeapi-radar",
-   "slug": "ai",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "Kosthi/ipatool-rs",
-   "url": "https://github.com/Kosthi/ipatool-rs/releases",
-   "slug": "apple",
-   "reason": "连续 3 次验活不通"
-  },
-  {
-   "name": "bgm6335/Stark-Hub-Forge",
-   "url": "https://bgm6335.github.io/Stark-Hub-Forge/",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
+   "name": "TBnasa/omon-launcher",
+   "url": "https://github.com/TBnasa/omon-launcher/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -578,5 +566,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-26T04:22:44.605Z"
+ "updatedAt": "2026-12-26T12:32:52.502Z"
 }
