@@ -416,9 +416,21 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "xiaobao1980/autosub",
-   "url": "https://raw.githubusercontent.com/xiaobao1980/autosub/sub/autosub.yaml",
-   "slug": "node",
+   "name": "1088766-sketch/freeapi-radar",
+   "url": "https://github.com/1088766-sketch/freeapi-radar",
+   "slug": "ai",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "Kosthi/ipatool-rs",
+   "url": "https://github.com/Kosthi/ipatool-rs/releases",
+   "slug": "apple",
+   "reason": "连续 3 次验活不通"
+  },
+  {
+   "name": "bgm6335/Stark-Hub-Forge",
+   "url": "https://bgm6335.github.io/Stark-Hub-Forge/",
+   "slug": "service",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -566,5 +578,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-25T22:38:41.455Z"
+ "updatedAt": "2026-12-26T04:22:44.605Z"
 }
