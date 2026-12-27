@@ -386,20 +386,14 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "wjs1987/tvbox-auto",
-   "url": "https://cdn.jsdelivr.net/gh/WJS1987/tvbox-auto@main/latest.json",
-   "slug": "video",
+   "name": "meishero/cf-bestip",
+   "url": "https://github.com/meishero/cf-bestip",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "gsel001/one-meal-forward",
-   "url": "https://gsel001.github.io/one-meal-forward/",
-   "slug": "service",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "myikuns/jichangtz-tuijian",
-   "url": "https://github.com/myikuns/jichangtz-tuijian",
+   "name": "modporbme/qingyunti",
+   "url": "https://github.com/modporbme/qingyunti",
    "slug": "node",
    "reason": "连续 6 次验活不通"
   },
@@ -418,6 +412,12 @@
   {
    "name": "skka3134/TrollStore",
    "url": "https://github.com/skka3134/TrollStore/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
+  },
+  {
+   "name": "lgg/awesome-ios-sideloading",
+   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -454,12 +454,6 @@
   {
    "name": "lan741/horizon-ios",
    "url": "https://github.com/lan741/horizon-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "lgg/awesome-ios-sideloading",
-   "url": "https://github.com/lgg/awesome-ios-sideloading/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -542,5 +536,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-26T21:36:03.716Z"
+ "updatedAt": "2026-12-27T04:06:09.462Z"
 }
