@@ -3151,6 +3151,14 @@
   "misses": 0,
   "name": "Netflix Game Controller"
  },
+ "6448176203": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-27",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "GoodShort - Short Dramas Hub"
+ },
  "6448311069": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3318,6 +3326,14 @@
   "max_price": 1.99,
   "misses": 0,
   "name": "Papa's Paleteria To Go!"
+ },
+ "6478287619": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-27",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Exploding Kittens® 2"
  },
  "6479529917": {
   "first_free_seen": null,
@@ -5070,6 +5086,14 @@
   "max_price": 1.99,
   "misses": 0,
   "name": "FoldBowl"
+ },
+ "6845933348": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-27",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "Little Lifetimes"
  },
  "6848137130": {
   "first_free_seen": null,

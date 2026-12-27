@@ -386,16 +386,16 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "meishero/cf-bestip",
-   "url": "https://github.com/meishero/cf-bestip",
-   "slug": "cfip",
+   "name": "Hululu007/XingHeVideo",
+   "url": "https://github.com/Hululu007/XingHeVideo",
+   "slug": "adult",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "modporbme/qingyunti",
-   "url": "https://github.com/modporbme/qingyunti",
-   "slug": "node",
-   "reason": "连续 6 次验活不通"
+   "name": "oscarlosu-lab/oscarlosu-lab",
+   "url": "https://github.com/oscarlosu-lab/oscarlosu-lab/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -500,12 +500,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "ossypder/NoiseRepViewer-iOS",
-   "url": "https://github.com/ossypder/NoiseRepViewer-iOS/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -536,5 +530,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-27T04:06:09.462Z"
+ "updatedAt": "2026-12-27T12:47:52.528Z"
 }
