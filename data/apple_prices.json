@@ -263,6 +263,14 @@
   "misses": 0,
   "name": "T-Life"
  },
+ "1112429079": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-28",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Origin - The Big Bang"
+ },
  "1113153706": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -302,6 +310,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "NFHS Network"
+ },
+ "1116905928": {
+  "first_free_seen": null,
+  "last_price": 4.99,
+  "last_seen": "2026-12-28",
+  "max_price": 4.99,
+  "misses": 0,
+  "name": "nPlayer"
  },
  "1117405948": {
   "first_free_seen": null,
@@ -550,6 +566,14 @@
   "max_price": 3.99,
   "misses": 0,
   "name": "Heroine Anthem Zero"
+ },
+ "1286676015": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-28",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "The Room: Old Sins"
  },
  "1288723196": {
   "first_free_seen": null,
@@ -1158,6 +1182,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "CapCut: Video & Photo Editor"
+ },
+ "1502936453": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-28",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "LADDER Strength Training Plans"
  },
  "1504496868": {
   "first_free_seen": null,
@@ -3934,6 +3966,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "VibeShort: AI Short Dramas"
+ },
+ "6759160117": {
+  "first_free_seen": null,
+  "last_price": 6.99,
+  "last_seen": "2026-12-28",
+  "max_price": 6.99,
+  "misses": 0,
+  "name": "What Plane? Overhead Widget"
  },
  "6759580674": {
   "first_free_seen": null,

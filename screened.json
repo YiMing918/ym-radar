@@ -422,8 +422,8 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "dpacecca/DPTV-Server",
-   "url": "https://github.com/dpacecca/DPTV-Server",
+   "name": "onersaygin/nedra-tv-releases",
+   "url": "https://github.com/onersaygin/nedra-tv-releases",
    "slug": "live",
    "reason": "连续 6 次验活不通"
   },
@@ -438,6 +438,12 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "slug": "apple",
+   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
    "name": "skka3134/TrollStore",
@@ -460,12 +466,6 @@
   {
    "name": "maclub-net/IPAToolKit",
    "url": "https://github.com/maclub-net/IPAToolKit/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -560,5 +560,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-28T04:28:08.086Z"
+ "updatedAt": "2026-12-28T15:38:43.168Z"
 }
