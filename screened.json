@@ -1,5 +1,5 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "removed": [
   {
    "name": "Feedly",
@@ -86,12 +86,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Microsoft Excel",
-   "url": "https://testflight.apple.com/join/3lIiz1eZ",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Proton VPN: Fast & Secure",
    "url": "https://testflight.apple.com/join/3yl2MSbw",
    "slug": "apple",
@@ -100,6 +94,12 @@
   {
    "name": "Cuterdio - Internet Radio",
    "url": "https://testflight.apple.com/join/3zVoYTjL",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信输入法",
+   "url": "https://testflight.apple.com/join/406CXlN8",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -118,6 +118,12 @@
   {
    "name": "AmazFaces",
    "url": "https://testflight.apple.com/join/4hBEKHHg",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "微信读书",
+   "url": "https://testflight.apple.com/join/5MWjLpYl",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -160,12 +166,6 @@
   {
    "name": "PDF Viewer Pro by PSPDFKit",
    "url": "https://testflight.apple.com/join/6IMUtZ8n",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Loane – Coach de vie & Journal",
-   "url": "https://testflight.apple.com/join/6Mmry4w4",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -398,36 +398,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Just Smaller: Image Compressor",
-   "url": "https://testflight.apple.com/join/DCrvvcbG",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Buffer: Social Media Manager",
-   "url": "https://testflight.apple.com/join/DOpMcusn",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "酷狗概念版",
-   "url": "https://testflight.apple.com/join/DdscKm1S",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "onersaygin/nedra-tv-releases",
-   "url": "https://github.com/onersaygin/nedra-tv-releases",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
-  },
-  {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
    "url": "https://bestcf.pages.dev/cfyes/ipv4.txt",
    "slug": "cfip",
@@ -440,14 +410,14 @@
    "reason": "跨栏重复，保留在「cfip」栏"
   },
   {
-   "name": "scs0209/app-anatomy",
-   "url": "https://github.com/scs0209/app-anatomy/releases",
+   "name": "skka3134/TrollStore",
+   "url": "https://github.com/skka3134/TrollStore/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "skka3134/TrollStore",
-   "url": "https://github.com/skka3134/TrollStore/releases",
+   "name": "scs0209/app-anatomy",
+   "url": "https://github.com/scs0209/app-anatomy/releases",
    "slug": "apple",
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
@@ -524,12 +494,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "Iuricorreia/jarvis-mobile-ios-releases",
-   "url": "https://github.com/Iuricorreia/jarvis-mobile-ios-releases/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -560,5 +524,5 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   }
  ],
- "updatedAt": "2026-12-28T15:38:43.168Z"
+ "updatedAt": "2026-12-29T01:44:27.430Z"
 }
