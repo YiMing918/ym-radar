@@ -2047,6 +2047,14 @@
   "misses": 0,
   "name": "携程旅行-订酒店机票火车票"
  },
+ "380200364": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "MyTSA"
+ },
  "382201985": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -3951,6 +3959,14 @@
   "misses": 0,
   "name": "云徒步-赛博穿越鳌太线"
  },
+ "6757905722": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "MyTSA PreCheck ID"
+ },
  "6758328352": {
   "first_free_seen": null,
   "last_price": 4.19,
@@ -4519,6 +4535,14 @@
   "misses": 0,
   "name": "Cursed Game Dev Simulator"
  },
+ "6818916400": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2026-12-29",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Gold Miner - Watch Edition"
+ },
  "6818976583": {
   "first_free_seen": null,
   "last_price": 0.99,
@@ -4534,6 +4558,14 @@
   "max_price": 1.99,
   "misses": 0,
   "name": "Duo Aquarium"
+ },
+ "6819187251": {
+  "first_free_seen": null,
+  "last_price": 5.99,
+  "last_seen": "2026-12-29",
+  "max_price": 5.99,
+  "misses": 0,
+  "name": "SALT PILGRIM"
  },
  "6819758319": {
   "first_free_seen": null,
@@ -4784,9 +4816,9 @@
   "name": "手机警报器Pro"
  },
  "6831618502": {
-  "first_free_seen": null,
-  "last_price": 0.69,
-  "last_seen": "2026-12-23",
+  "first_free_seen": "2026-12-29",
+  "last_price": 0.0,
+  "last_seen": "2026-12-29",
   "max_price": 0.69,
   "misses": 0,
   "name": "Pretend Piano: Air Instruments"
