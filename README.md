@@ -1,8 +1,8 @@
 # 雷达站 · ym-radar
 
-一个**全自动的免费资源雷达站**：13 个栏目、4100+ 条资源，全部由脚本自动采集、自动验活、自动清理——没人管它，它也能自己一直更新、一直活着。站点是纯静态页（`index.html` + `data.json`），部署在 Cloudflare Pages 上，仓库推什么它显示什么，每月花费 0 元。
+一个**全自动的免费资源雷达站**：13 个栏目、4400+ 条资源，全部由脚本自动采集、自动验活、自动清理——没人管它，它也能自己一直更新、一直活着。站点是纯静态页（`index.html` + `data.json`），部署在 Cloudflare Pages 上，仓库推什么它显示什么，每月花费 0 元。
 
-[![自动采集](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml/badge.svg)](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml) ![栏目](https://img.shields.io/badge/栏目-13%20类-blue) ![条目](https://img.shields.io/badge/条目-4100%2B-brightgreen) ![更新](https://img.shields.io/badge/更新-每%206%20小时-orange) ![费用](https://img.shields.io/badge/费用-0%20元-brightgreen) [![Stars](https://img.shields.io/github/stars/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/stargazers) [![Forks](https://img.shields.io/github/forks/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/forks) [![License](https://img.shields.io/github/license/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/blob/main/LICENSE) ![最近提交](https://img.shields.io/github/last-commit/YiMing918/ym-radar)
+[![自动采集](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml/badge.svg)](https://github.com/YiMing918/ym-radar/actions/workflows/update.yml) ![栏目](https://img.shields.io/badge/栏目-13%20类-blue) ![条目](https://img.shields.io/badge/条目-4400%2B-brightgreen) ![更新](https://img.shields.io/badge/更新-每%206%20小时-orange) ![费用](https://img.shields.io/badge/费用-0%20元-brightgreen) [![Stars](https://img.shields.io/github/stars/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/stargazers) [![Forks](https://img.shields.io/github/forks/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/forks) [![License](https://img.shields.io/github/license/YiMing918/ym-radar)](https://github.com/YiMing918/ym-radar/blob/main/LICENSE) ![最近提交](https://img.shields.io/github/last-commit/YiMing918/ym-radar)
 
 **[13 个栏目一览](#13-个栏目一览) · [自动更新机制](#它怎么保证一直活着) · [自己搭一个](#自己搭一个fork--部署) · [仓库结构](#仓库结构)**
 
@@ -49,22 +49,22 @@
 
 ## 13 个栏目一览
 
-条数为 2026-11-28 的快照（合计 3867 条），实时数字以仓库 `data.json` 为准——它每 6 小时变一次。
+条数为 2026-12-30 的快照（合计 4429 条），实时数字以仓库 `data.json` 为准——它每 6 小时变一次。
 
 | 栏目 | 条数 | 看什么 |
 |---|---:|---|
 | AI福利雷达 | 500 | 国内外 AI 免费额度与赠金，额度来源逐项拆清 |
-| 苹果雷达 | 178 | App Store 限免降价与 TestFlight 招募 |
-| 影视源雷达 | 382 | TVBox / 影视仓接口源排行，成人源单独成榜 |
-| 音源雷达 | 160 | 音乐源排行，带评分与导入说明 |
-| 书源雷达 | 171 | 阅读（Legado）书源排行榜，每条带详细数据 |
+| 苹果雷达 | 241 | App Store 限免降价与 TestFlight 招募 |
+| 影视源雷达 | 500 | TVBox / 影视仓接口源排行，成人源单独成榜 |
+| 音源雷达 | 284 | 音乐源排行，带评分与导入说明 |
+| 书源雷达 | 275 | 阅读（Legado）书源排行榜，每条带详细数据 |
 | 直播源雷达 | 500 | IPTV 直播源排行，标注直连 / 需代理 |
 | 免费服务雷达 | 500 | 建站、托管、工具类免费服务，长期免费为主 |
-| 免费域名雷达 | 347 | 免费域名提供商清单，标注能否整户加进 Cloudflare |
-| 优选IP雷达 | 227 | Cloudflare 优选 IP 来源清单，停更的诚实标出 |
-| 节点订阅雷达 | 320 | 免费节点订阅来源，带节点数量与安全提醒 |
+| 免费域名雷达 | 500 | 免费域名提供商清单，标注能否整户加进 Cloudflare |
+| 优选IP雷达 | 218 | Cloudflare 优选 IP 来源清单，停更的诚实标出 |
+| 节点订阅雷达 | 301 | 免费节点订阅来源，带节点数量与安全提醒 |
 | 好用APP雷达 | 500 | 免费好用应用清单，优先开源 |
-| 成人雷达 | 23 | 只收免费：长视频 / 短视频 / APP，按地区分 |
+| 成人雷达 | 51 | 只收免费：长视频 / 短视频 / APP，按地区分 |
 | 代理工具雷达 | 59 | 代理客户端、内核与订阅转换工具，按平台分 |
 
 每条条目的地址都是能直接用的东西（订阅链接、源文件、下载页、官网），仓库主页只作「来源」标注；同一个链接只进一个栏目，标题能看出是什么的进对应栏目，看不出的才进免费服务。
@@ -137,7 +137,7 @@
 想自己跑一份的话，整套东西都在这个仓库里，不需要任何私人令牌和服务器：
 
 1. **Fork 本仓库**到你自己的 GitHub 名下。仓库自带的 `data.json` 就是一份
-   现成数据，你的站一上线就有 4100+ 条内容打底，之后每轮采集在此基础上更新。
+   现成数据，你的站一上线就有 4400+ 条内容打底，之后每轮采集在此基础上更新。
 2. **启用 Actions。** GitHub 对 Fork 来的仓库默认禁用定时工作流：打开你
    Fork 后仓库的「Actions」页，把「自动采集（每 6 小时）」和「每月心跳保活」
    两个工作流启用。采集只用仓库自带的 `GITHUB_TOKEN` 给 GitHub API 提限额，
