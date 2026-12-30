@@ -398,16 +398,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NodeHub 订阅 · 台湾地区",
-   "url": "https://crazygeeky.com/sub/tw.yaml",
-   "slug": "node",
-   "reason": "节点通道：NodeHub 文件连续 2 轮不存在"
+   "name": "Kingdom Rush Frontiers TD",
+   "url": "https://apps.apple.com/us/app/kingdom-rush-frontiers-td/id598581396?uo=4",
+   "slug": "apple",
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "huime180/4k_anime",
-   "url": "https://gh-proxy.com/https://raw.githubusercontent.com/huime180/4k_anime/main/config/4k_anime_with_fty.json",
-   "slug": "video",
-   "reason": "连续 6 次验活不通"
+   "name": "Pretend Piano: Air Instruments",
+   "url": "https://apps.apple.com/us/app/pretend-piano-air-instruments/id6831618502?uo=4",
+   "slug": "apple",
+   "reason": "苹果栏：限免结束（价格回升）"
+  },
+  {
+   "name": "FSDDash",
+   "url": "https://testflight.apple.com/join/14Wk4wF8",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -542,5 +548,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-29T23:17:35.062Z"
+ "updatedAt": "2026-12-30T04:48:47.789Z"
 }
