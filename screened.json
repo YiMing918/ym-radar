@@ -1,5 +1,5 @@
 {
- "date": "2026-12-30",
+ "date": "2026-12-31",
  "removed": [
   {
    "name": "Feedly",
@@ -44,8 +44,20 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
+   "name": "Weibo intl. beta",
+   "url": "https://testflight.apple.com/join/2LslNUOW",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
    "name": "Monzo Bank - Mobile Banking",
    "url": "https://testflight.apple.com/join/2NZLBFyb",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Pinnie",
+   "url": "https://testflight.apple.com/join/2W1YtsgY",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -404,58 +416,22 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Call of Duty: Mobile Beta Test",
-   "url": "https://testflight.apple.com/join/7M4pPKqb",
+   "name": "Pal Again",
+   "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Memelord: Meme Library &amp; Maker",
-   "url": "https://testflight.apple.com/join/9UvnrVpR",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Alcove 3D",
-   "url": "https://testflight.apple.com/join/73VmRRpT",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "GioStamp",
-   "url": "https://testflight.apple.com/join/7cxtSHEd",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "OneJot: AI Life &amp; Money Log",
-   "url": "https://testflight.apple.com/join/CaGJDYvy",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "Cove One",
-   "url": "https://testflight.apple.com/join/Ceb45eVS",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
-  },
-  {
-   "name": "dido10102013-bit/PS4Emu",
-   "url": "https://github.com/dido10102013-bit/PS4Emu/releases",
+   "name": "carlosramosdomiciano/jarvis-apps",
+   "url": "https://github.com/carlosramosdomiciano/jarvis-apps/releases",
    "slug": "apple",
    "reason": "连续 3 次验活不通"
-  },
-  {
-   "name": "liudubin/melody-hub",
-   "url": "https://github.com/liudubin/melody-hub",
-   "slug": "music",
-   "reason": "连续 6 次验活不通"
-  },
-  {
-   "name": "hotren1977/book-source-editor",
-   "url": "https://github.com/hotren1977/book-source-editor",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -548,12 +524,6 @@
    "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
   },
   {
-   "name": "nicolasjweber/mensa-ka-ios",
-   "url": "https://github.com/nicolasjweber/mensa-ka-ios/releases",
-   "slug": "apple",
-   "reason": "签名分区清理：与签名无关的应用/资源库/杂项仓库（FIX18）"
-  },
-  {
    "name": "gablilli/chocomilkyX",
    "url": "https://github.com/gablilli/chocomilkyX/releases",
    "slug": "apple",
@@ -590,5 +560,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-30T13:47:52.588Z"
+ "updatedAt": "2026-12-30T23:30:15.053Z"
 }
