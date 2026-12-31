@@ -1,5 +1,5 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "removed": [
   {
    "name": "Feedly",
@@ -44,12 +44,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Weibo intl. beta",
-   "url": "https://testflight.apple.com/join/2LslNUOW",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "Monzo Bank - Mobile Banking",
    "url": "https://testflight.apple.com/join/2NZLBFyb",
    "slug": "apple",
@@ -64,6 +58,12 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Angel Live - tvOS",
+   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -178,6 +178,12 @@
   {
    "name": "Canvases",
    "url": "https://testflight.apple.com/join/65RCk8Xh",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Emma’s Library",
+   "url": "https://testflight.apple.com/join/69PadvA5",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -416,51 +422,51 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Kingsley: Dungeon Puzzler",
-   "url": "https://testflight.apple.com/join/3XAM7zQd",
+   "name": "Pal Again",
+   "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "SwiftFlClash",
-   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Prophet - AI for Fun",
-   "url": "https://testflight.apple.com/join/B4a9Dbad",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Glanceboard: EV Dashboard",
-   "url": "https://testflight.apple.com/join/BWk671ut",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Alcove 3D",
-   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "name": "Just Smaller: Image Compressor",
+   "url": "https://testflight.apple.com/join/DCrvvcbG",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Memelord: The Meme Folder App",
-   "url": "https://testflight.apple.com/join/9UvnrVpR",
-   "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "name": "taslord/car-musicfree-folia",
+   "url": "https://github.com/taslord/car-musicfree-folia",
+   "slug": "music",
+   "reason": "连续 6 次验活不通"
   },
   {
-   "name": "FEI352/legado-server-rs",
-   "url": "https://github.com/FEI352/legado-server-rs",
+   "name": "xyzjhe/Sorceplayer",
+   "url": "https://github.com/xyzjhe/Sorceplayer",
    "slug": "book",
    "reason": "连续 6 次验活不通"
   },
   {
-   "name": "kennethtran91/m3u-hub",
-   "url": "https://github.com/kennethtran91/m3u-hub",
-   "slug": "live",
+   "name": "rafayshhh/calculator",
+   "url": "https://github.com/rafayshhh/calculator/releases",
+   "slug": "app",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -590,5 +596,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-31T14:02:50.587Z"
+ "updatedAt": "2026-12-31T23:20:09.950Z"
 }
