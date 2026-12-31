@@ -416,22 +416,28 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
+   "name": "Wingspan: The Board Game",
+   "url": "https://apps.apple.com/us/app/wingspan-the-board-game/id1459520638?uo=4",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
+   "name": "The Past Within",
+   "url": "https://apps.apple.com/us/app/the-past-within/id1642601792?uo=4",
    "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+   "reason": "苹果栏：降价结束（价格回到原价）"
   },
   {
-   "name": "carlosramosdomiciano/jarvis-apps",
-   "url": "https://github.com/carlosramosdomiciano/jarvis-apps/releases",
+   "name": "Servant of the Lake",
+   "url": "https://apps.apple.com/us/app/servant-of-the-lake/id6748751735?uo=4",
    "slug": "apple",
-   "reason": "连续 3 次验活不通"
+   "reason": "苹果栏：降价结束（价格回到原价）"
+  },
+  {
+   "name": "langyouge/langyouyuming",
+   "url": "http://kwjdyf.com",
+   "slug": "domain",
+   "reason": "连续 6 次验活不通"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -560,5 +566,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-30T23:30:15.053Z"
+ "updatedAt": "2026-12-31T04:57:43.390Z"
 }
