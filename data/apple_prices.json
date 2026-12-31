@@ -839,6 +839,14 @@
   "misses": 0,
   "name": "个人所得税"
  },
+ "1437669537": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-31",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Bendy and the Ink Machine"
+ },
  "1437843273": {
   "first_free_seen": null,
   "last_price": 0.0,
@@ -1310,6 +1318,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "Boxbollen / Footbollen"
+ },
+ "1525347157": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "DClock - Digital Flip Clock"
  },
  "1526466468": {
   "first_free_seen": null,
@@ -3193,8 +3209,8 @@
  },
  "640364616": {
   "first_free_seen": null,
-  "last_price": 4.99,
-  "last_seen": "2026-11-25",
+  "last_price": 2.99,
+  "last_seen": "2026-12-31",
   "max_price": 4.99,
   "misses": 0,
   "name": "Terraria"
@@ -3326,6 +3342,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "Skul: The Hero Slayer"
+ },
+ "6463562198": {
+  "first_free_seen": null,
+  "last_price": 0.99,
+  "last_seen": "2026-12-31",
+  "max_price": 0.99,
+  "misses": 0,
+  "name": "Ye said"
  },
  "6463616555": {
   "first_free_seen": null,
@@ -5550,6 +5574,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "微店 - 头号玩家带你入坑"
+ },
+ "863882795": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2026-12-31",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "斗鱼直播-直播热门电子竞技平台"
  },
  "878577184": {
   "first_free_seen": null,

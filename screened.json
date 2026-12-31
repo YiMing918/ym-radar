@@ -416,27 +416,51 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Wingspan: The Board Game",
-   "url": "https://apps.apple.com/us/app/wingspan-the-board-game/id1459520638?uo=4",
+   "name": "Kingsley: Dungeon Puzzler",
+   "url": "https://testflight.apple.com/join/3XAM7zQd",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "The Past Within",
-   "url": "https://apps.apple.com/us/app/the-past-within/id1642601792?uo=4",
+   "name": "SwiftFlClash",
+   "url": "https://testflight.apple.com/join/4yP8Jyw5",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "Servant of the Lake",
-   "url": "https://apps.apple.com/us/app/servant-of-the-lake/id6748751735?uo=4",
+   "name": "Prophet - AI for Fun",
+   "url": "https://testflight.apple.com/join/B4a9Dbad",
    "slug": "apple",
-   "reason": "苹果栏：降价结束（价格回到原价）"
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "langyouge/langyouyuming",
-   "url": "http://kwjdyf.com",
-   "slug": "domain",
+   "name": "Glanceboard: EV Dashboard",
+   "url": "https://testflight.apple.com/join/BWk671ut",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Alcove 3D",
+   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Memelord: The Meme Folder App",
+   "url": "https://testflight.apple.com/join/9UvnrVpR",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "FEI352/legado-server-rs",
+   "url": "https://github.com/FEI352/legado-server-rs",
+   "slug": "book",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "kennethtran91/m3u-hub",
+   "url": "https://github.com/kennethtran91/m3u-hub",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -566,5 +590,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2026-12-31T04:57:43.390Z"
+ "updatedAt": "2026-12-31T14:02:50.587Z"
 }
