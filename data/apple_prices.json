@@ -2055,6 +2055,14 @@
   "misses": 0,
   "name": "Venmo"
  },
+ "357404131": {
+  "first_free_seen": null,
+  "last_price": 2.99,
+  "last_seen": "2027-01-01",
+  "max_price": 2.99,
+  "misses": 0,
+  "name": "Slow Shutter Cam"
+ },
  "357421934": {
   "first_free_seen": null,
   "last_price": 5.99,
@@ -3798,6 +3806,14 @@
   "max_price": 0.0,
   "misses": 0,
   "name": "DealSeek: Coupons & Discounts"
+ },
+ "6745781406": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-01",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "ReelMe: AI Photo & Video"
  },
  "6746049430": {
   "first_free_seen": null,

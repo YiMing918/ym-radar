@@ -422,15 +422,39 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "wio-ki/legadoC-win",
-   "url": "https://github.com/wio-ki/legadoC-win",
-   "slug": "book",
-   "reason": "连续 6 次验活不通"
+   "name": "Kingsley: Dungeon Puzzler",
+   "url": "https://testflight.apple.com/join/3XAM7zQd",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
   },
   {
-   "name": "aitji/id.thatako.net",
-   "url": "https://thatako.net/subdomain/register",
-   "slug": "domain",
+   "name": "SwiftFlClash",
+   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Alcove 3D",
+   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Prophet - AI for Fun",
+   "url": "https://testflight.apple.com/join/B4a9Dbad",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "Glanceboard: EV Dashboard",
+   "url": "https://testflight.apple.com/join/BWk671ut",
+   "slug": "apple",
+   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+  },
+  {
+   "name": "xiaotian112233/iptv-m3u",
+   "url": "https://raw.githubusercontent.com/xiaotian112233/iptv-m3u/main/live.m3u",
+   "slug": "live",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -560,5 +584,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-01T05:09:07.732Z"
+ "updatedAt": "2027-01-01T14:36:09.953Z"
 }
