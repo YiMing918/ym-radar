@@ -7859,10 +7859,13 @@ def seed_issue_sites(categories, removed_keys):
     进 ai 栏；58q8 山羊胡导航（免费浏览的 AI 工具导航，无 AI 额度可领，
     不硬塞 ai 栏）进 service 栏。vivyTV（issue #18，免费动漫站无版权
     授权信息）已拒，不在此列。
-    两栏都满 500 条：只在本轮移除腾出空位时才补录（有效条数 =
-    现有条数 − 本轮待移除数），没空位就留到下一轮，绝不冲破单栏上限
-    拖垮整轮门禁。调用点在新增波次之前，补录占的空位会从自动新增的
-    名额里扣。返回 [(slug, name, url), ...] 供调用方同步去重账本。
+    两栏都满 500 条且实测整轮零周转（2027-01-01 首跑：ai/service
+    一条没删没进），等空位等于永远进不去。故满栏时由本栏最低分
+    自动条目让位（人工条目和福利四来源条目不动），让位走正常
+    removed_keys/REMOVED 流程、进 screened.json 写明原因；有空位
+    时直接补录。绝不冲破单栏上限拖垮整轮门禁。调用点在新增波次
+    之前，补录占的空位会从自动新增的名额里扣。返回
+    [(slug, name, url), ...] 供调用方同步去重账本。
     """
     seeds = [
         ("ai", "MusicToVideo", "https://musictovideo.im/",
@@ -7944,9 +7947,27 @@ def seed_issue_sites(categories, removed_keys):
         effective = len(items) - sum(
             1 for it in items if _item_key(it) in removed_keys)
         if effective >= MAX_PER_CAT:
-            log(f"issue 收录种子 {name}：{slug} 栏本轮无空位"
-                f"（有效 {effective}/{MAX_PER_CAT}），下一轮再补录")
-            continue
+            # 满栏腾位：最低分自动条目让位（同分取排名最靠后的；
+            # 人工条目、福利四来源条目 feed 标记的不动）
+            victims = [it for it in items
+                       if it.get("auto") and not it.get("feed")
+                       and _item_key(it) not in removed_keys]
+            if not victims:
+                log(f"issue 收录种子 {name}：{slug} 栏满栏且无可让位"
+                    f"自动条目，下一轮再补录")
+                continue
+            victim = min(victims, key=lambda it: (
+                it.get("score") or 0, -(it.get("rank") or 0)))
+            removed_keys.add(_item_key(victim))
+            REMOVED.append((slug, victim.get("name") or "",
+                            victim.get("url") or "",
+                            "人工收录种子腾位：满栏时最低分自动条目"
+                            "让位给人工核实条目"))
+            bump("seed_displace")
+            log(f"issue 收录种子 {name}：{slug} 栏满栏，"
+                f"最低分自动条目「{victim.get('name')}」"
+                f"（score {victim.get('score')}）让位")
+            effective -= 1
         max_id += 1
         items.append(_fix20_seed_item(
             max_id, name, url, summary, desc, details, tags, region, img))
