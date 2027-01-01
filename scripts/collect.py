@@ -7851,6 +7851,113 @@ def fix20_seed_proxy(categories, max_id_hint=0):
     log("FIX20 代理种子补录：Clash Verge Rev 桌面客户端")
 
 
+def seed_issue_sites(categories, removed_keys):
+    """补录经人工核实的 issue 收录站（已在册则跳过，幂等）。
+
+    2027-01-01 核 issue #19/#20 后收两家合规免费站：
+    MusicToVideo（AI 音乐转视频，免费可视化不限量、AI 生成按积分收费）
+    进 ai 栏；58q8 山羊胡导航（免费浏览的 AI 工具导航，无 AI 额度可领，
+    不硬塞 ai 栏）进 service 栏。vivyTV（issue #18，免费动漫站无版权
+    授权信息）已拒，不在此列。
+    两栏都满 500 条：只在本轮移除腾出空位时才补录（有效条数 =
+    现有条数 − 本轮待移除数），没空位就留到下一轮，绝不冲破单栏上限
+    拖垮整轮门禁。调用点在新增波次之前，补录占的空位会从自动新增的
+    名额里扣。返回 [(slug, name, url), ...] 供调用方同步去重账本。
+    """
+    seeds = [
+        ("ai", "MusicToVideo", "https://musictovideo.im/",
+         "浏览器里把 MP3/WAV 做成节拍可视化视频，免费版不限量免登录；"
+         "AI 电影感 MV 和 AI 歌曲按积分收费。",
+         "MusicToVideo 是浏览器端的 AI 音乐转视频工具。免费的 Beat "
+         "Visualizer 在本地把音频做成频谱/歌词动态视频并导出 WebM，"
+         "官网称不限量、无水印、免登录，音频不上传；支持地区每天还有 "
+         "1 首免费 AI 歌曲预览（名额和地区以官网为准）。真正的 AI "
+         "电影感 MV、AI 歌曲、人声分离按积分收费，积分包一次性购买、"
+         "官网称不过期、失败自动退积分，付费包带商用权。适合给 "
+         "Suno/Udio 歌曲或自己的音频快速做短视频素材的人，先用免费"
+         "可视化就够，AI 生成再考虑买积分。",
+         [("首次注册送", "未公布（免费可视化免登录，无注册赠金口径）"),
+          ("每天额度", "支持地区每天 1 首免费 AI 歌曲预览（官网口径，"
+                       "名额/地区以官网为准）"),
+          ("其他途径", "免费 Beat Visualizer 不限量（浏览器本地运行，"
+                       "免登录、无水印导出 WebM）"),
+          ("总额度", "免费可视化不限量；AI 生成按积分（积分包 "
+                     "$4.90/45 积分起，一次性购买）"),
+          ("额度有效期", "免费预览按天重置；付费积分官网称长期有效"),
+          ("是否要绑卡", "不要（免费免登录；买积分走 Stripe 访客结账）"),
+          ("领取门槛", "浏览器打开即用；免费歌曲预览限支持地区"),
+          ("最近检查", today_cst() + " 通"),
+          ("语言", "英文"),
+          ("能否改中文", "只有英文，改不了（浏览器可自动翻译）"),
+          ("额度核实", "已核实（2027-01-01，官网首页与定价页）"),
+          ("免费模型", "官网称免费预览为 Lyria 4（支持地区，名额以官网为准）"),
+          ("签到额度", "未公布"),
+          ("每周额度", "未公布"),
+          ("每月额度", "未公布")],
+         ["AI 音乐", "音乐转视频", "免费可视化"], "海外",
+         "https://www.google.com/s2/favicons?domain=musictovideo.im&sz=128"),
+        ("service", "58q8 山羊胡导航", "https://58q8.com/",
+         "按办事场景组织网站的中文导航：1294 个站点、24 个场景包，"
+         "另有国内可用 AI 工具核验清单，免费浏览。",
+         "58q8 山羊胡导航是中文网址导航，不按分类堆链接，而是按"
+         "「想办什么事」组织：24 个场景包把做 PPT、做短视频、写论文"
+         "这类任务拆成先后步骤，每步给出能直接打开的网站；全站收录 "
+         "1294 个站点，底部保留 15 个传统分类。它的 /cn-direct 页"
+         "列了 10 款核验过国内可用的 AI 工具（2026-12-17 核验，"
+         "逐条标证据范围和价格口径），另有 20 款官网未声明可用地区"
+         "的如实标未核验、不推断。浏览免费、不用注册；站内工具本身"
+         "的收费以各工具官网为准。适合不知道该选哪个工具、想先看"
+         "完整流程再挑的人。",
+         [("类别", "AI 工具导航"),
+          ("免费额度", "免费浏览全站导航与场景包，不用注册"),
+          ("免费期限", "未公布（目前免费浏览，未见收费计划）"),
+          ("领取条件", "打开网站即用，不用注册"),
+          ("是否绑卡", "不用绑卡"),
+          ("到期后怎么办", "未公布"),
+          ("最近检查", today_cst() + " 通"),
+          ("免费时长", "未公布（目前免费浏览，未见收费计划）"),
+          ("额度", "1294 个站点、24 个场景包、15 个传统分类（站方口径）"),
+          ("申请要求", "不用注册、不用绑卡"),
+          ("能干什么", "按办事场景找网站和 AI 工具，查国内可用核验清单"),
+          ("语言", "中文"),
+          ("能否改中文", "本身就是中文")],
+         ["AI 工具导航", "场景包", "中文导航"], "中国",
+         "https://www.google.com/s2/favicons?domain=58q8.com&sz=128"),
+    ]
+    # 同一链接只进一个栏目：全站已有同域名条目就不再补录
+    hosts = set()
+    max_id = 0
+    for cat in categories.values():
+        for it in (cat or {}).get("items") or []:
+            hosts.add(_fix20_host(it))
+            if isinstance(it.get("id"), int):
+                max_id = max(max_id, it["id"])
+    added = []
+    for slug, name, url, summary, desc, details, tags, region, img in seeds:
+        host = urllib.parse.urlparse(url).netloc.lower()
+        if host in hosts or ("www." + host) in hosts:
+            continue
+        cat = categories.get(slug) or {}
+        items = cat.get("items")
+        if not isinstance(items, list):
+            continue
+        effective = len(items) - sum(
+            1 for it in items if _item_key(it) in removed_keys)
+        if effective >= MAX_PER_CAT:
+            log(f"issue 收录种子 {name}：{slug} 栏本轮无空位"
+                f"（有效 {effective}/{MAX_PER_CAT}），下一轮再补录")
+            continue
+        max_id += 1
+        items.append(_fix20_seed_item(
+            max_id, name, url, summary, desc, details, tags, region, img))
+        hosts.add(host)
+        added.append((slug, name, url))
+    if added:
+        log("issue 收录种子补录：" +
+            "、".join(f"{n}（{s} 栏）" for s, n, _u in added))
+    return added
+
+
 def _dedup_same_url(categories):
     """写盘前兜底：同一栏里归一化网址相同的条目只留一条。
     入库去重管的是新条目，但地址解析发生在去重之后（两个来源解析到
@@ -8560,6 +8667,17 @@ def main():
                 ok = False
             if ok:
                 added_here += len(items) - before
+
+    # issue 收录种子（人工核实过的合规免费站）在新增波次之前补录：
+    # 占的空位从自动新增名额里扣，去重账本同步登记，防同轮重复收。
+    try:
+        for _s_slug, _s_name, _s_url in seed_issue_sites(categories,
+                                                         removed_keys):
+            claimed_urls.add(norm_url(_s_url))
+            existing_names.append(_s_name)
+            max_id[0] += 1
+    except Exception as e:
+        log(f"issue 收录种子补录失败（跳过）：{e}")
 
     # 两波新增：先收专栏，免费服务最后收——专栏和兜底栏同时抢到同一链接时，
     # 专栏赢；兜底栏只收专栏都不要的。
