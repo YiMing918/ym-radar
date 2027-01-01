@@ -5,9 +5,9 @@
    {
     "blurb": "国内外 AI 免费额度与赠金，额度来源逐项拆清",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 30 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "AI福利雷达",
     "slug": "ai",
     "status": "idle"
@@ -15,9 +15,9 @@
    {
     "blurb": "App Store 限免降价与 TestFlight 招募",
     "count": 239,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 239 条（人工核实 16 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "苹果雷达",
     "slug": "apple",
     "status": "idle"
@@ -25,9 +25,9 @@
    {
     "blurb": "TVBox / 影视仓接口源排行，成人源单独成榜",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 18 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "影视源雷达",
     "slug": "video",
     "status": "idle"
@@ -35,19 +35,19 @@
    {
     "blurb": "音乐源排行，带评分与导入说明",
     "count": 291,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 291 条（人工核实 9 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "音源雷达",
     "slug": "music",
     "status": "idle"
    },
    {
     "blurb": "阅读（Legado）书源排行榜，每条带详细数据",
-    "count": 280,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
-    "lastNote": "自动采集维护：现共 280 条（人工核实 11 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "count": 279,
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
+    "lastNote": "自动采集维护：现共 279 条（人工核实 11 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "书源雷达",
     "slug": "book",
     "status": "idle"
@@ -55,9 +55,9 @@
    {
     "blurb": "IPTV 直播源排行，标注直连 / 需代理",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 15 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "直播源雷达",
     "slug": "live",
     "status": "idle"
@@ -65,9 +65,9 @@
    {
     "blurb": "建站、托管、工具类免费服务，长期免费为主",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 17 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "免费服务雷达",
     "slug": "service",
     "status": "idle"
@@ -75,9 +75,9 @@
    {
     "blurb": "免费域名提供商清单，标注能否整户加进 Cloudflare",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 17 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "免费域名雷达",
     "slug": "domain",
     "status": "idle"
@@ -85,9 +85,9 @@
    {
     "blurb": "Cloudflare 优选 IP 来源清单，停更的诚实标出",
     "count": 217,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 217 条（人工核实 11 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "优选IP雷达",
     "slug": "cfip",
     "status": "idle"
@@ -95,9 +95,9 @@
    {
     "blurb": "免费节点订阅来源，带节点数量与安全提醒",
     "count": 301,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 301 条（人工核实 10 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "节点订阅雷达",
     "slug": "node",
     "status": "idle"
@@ -105,9 +105,9 @@
    {
     "blurb": "免费好用应用清单，优先开源",
     "count": 500,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 500 条（人工核实 15 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "好用APP雷达",
     "slug": "app",
     "status": "idle"
@@ -115,9 +115,9 @@
    {
     "blurb": "只收免费：长视频 / 短视频 / APP，按地区分",
     "count": 53,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 53 条（人工核实 19 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "成人雷达",
     "slug": "adult",
     "status": "idle"
@@ -127,9 +127,9 @@
     "name": "代理工具雷达",
     "blurb": "代理客户端、内核与订阅转换工具，按平台分",
     "count": 59,
-    "lastAttemptAt": "2027-01-01T04:42:35.177Z",
+    "lastAttemptAt": "2027-01-01T05:09:07.356Z",
     "lastNote": "自动采集维护：现共 59 条（人工核实 34 条排在前面），最近更新 2027-01-01；失效、过期条目会自动移除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "status": "idle"
    }
   ]
@@ -141,7 +141,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-22T22:29:56.813Z",
     "lastNote": "本次共收29条：长期免费档25条（国内外对话、API、编程、绘图、音乐、视频全覆盖），限时赠金4条；排除了已下架的GitHub Models、已取消的Mistral免费API和无免费层的Replicate、Together AI；配图因浏览器故障未能逐张验活，暂留空用首字占位。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "AI福利雷达",
     "slug": "ai",
     "status": "idle"
@@ -53217,6 +53217,10 @@
       {
        "label": "免费档位",
        "value": "可再生额度"
+      },
+      {
+       "label": "中文说明",
+       "value": "MusicToVideo 是一个AI 工具/服务。浏览器里把 MP3/WAV 做成节拍可视化视频，免费版不限量免登录；AI 电影感 MV 和 AI 歌曲按积分收费。适合想低成本用上 AI 的人。"
       }
      ],
      "id": 17343,
@@ -53248,7 +53252,7 @@
     "count": 239,
     "lastAttemptAt": "2026-11-23T04:39:56.249Z",
     "lastNote": "2026-11-23 核实：限免12款（苹果官方接口现价均为免费）、降价9款（现价与原价均经官方接口核对）、TestFlight招募7款（Provenance、Pokeet 及 ReLeaf 5款），共28条；中国区用苹果中国区接口逐个查过，9款可下、12款不可下，WEATHERCAST 中国区标价¥98、限免仅限美区。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "苹果雷达",
     "slug": "apple",
     "status": "idle"
@@ -66874,7 +66878,8 @@
      "verifiedAt": "2027-01-01",
      "warning": "",
      "auto": true,
-     "publishedAt": ""
+     "publishedAt": "",
+     "tfMiss": 1
     },
     {
      "access": "direct",
@@ -66972,7 +66977,8 @@
      "verifiedAt": "2027-01-01",
      "warning": "",
      "auto": true,
-     "publishedAt": ""
+     "publishedAt": "",
+     "tfMiss": 1
     },
     {
      "access": "direct",
@@ -67045,7 +67051,8 @@
      "verifiedAt": "2027-01-01",
      "warning": "",
      "auto": true,
-     "publishedAt": ""
+     "publishedAt": "",
+     "tfMiss": 1
     },
     {
      "access": "direct",
@@ -67118,7 +67125,8 @@
      "verifiedAt": "2027-01-01",
      "warning": "",
      "auto": true,
-     "publishedAt": ""
+     "publishedAt": "",
+     "tfMiss": 1
     },
     {
      "access": "direct",
@@ -67191,7 +67199,8 @@
      "verifiedAt": "2027-01-01",
      "warning": "",
      "auto": true,
-     "publishedAt": ""
+     "publishedAt": "",
+     "tfMiss": 1
     },
     {
      "access": "direct",
@@ -67229,7 +67238,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17273,
+     "id": 17345,
      "imageUrl": "",
      "name": "Feedly",
      "rank": 11,
@@ -67286,7 +67295,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17274,
+     "id": 17346,
      "imageUrl": "",
      "name": "Hand-Me-Down Cameras",
      "rank": 12,
@@ -67343,7 +67352,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17275,
+     "id": 17347,
      "imageUrl": "",
      "name": "Home Assistant",
      "rank": 13,
@@ -67400,7 +67409,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17276,
+     "id": 17348,
      "imageUrl": "",
      "name": "SHARE NOW (car2go & DriveNow)",
      "rank": 14,
@@ -67457,7 +67466,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17277,
+     "id": 17349,
      "imageUrl": "",
      "name": "PhaseX – Interval Timer",
      "rank": 15,
@@ -67514,7 +67523,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17278,
+     "id": 17350,
      "imageUrl": "",
      "name": "ESP32 Agent",
      "rank": 16,
@@ -67571,7 +67580,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17279,
+     "id": 17351,
      "imageUrl": "",
      "name": "Allspark",
      "rank": 17,
@@ -67628,7 +67637,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17280,
+     "id": 17352,
      "imageUrl": "",
      "name": "Monzo Bank - Mobile Banking",
      "rank": 18,
@@ -67685,7 +67694,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17281,
+     "id": 17353,
      "imageUrl": "",
      "name": "Pinnie",
      "rank": 19,
@@ -67742,7 +67751,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17282,
+     "id": 17354,
      "imageUrl": "",
      "name": "Jira Cloud by Atlassian",
      "rank": 20,
@@ -67799,7 +67808,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17283,
+     "id": 17355,
      "imageUrl": "",
      "name": "Angel Live - tvOS",
      "rank": 21,
@@ -67856,7 +67865,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17284,
+     "id": 17356,
      "imageUrl": "",
      "name": "AURIGA: Chariot Racing",
      "rank": 22,
@@ -67913,7 +67922,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17285,
+     "id": 17357,
      "imageUrl": "",
      "name": "TP-Link Deco",
      "rank": 23,
@@ -67970,7 +67979,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17286,
+     "id": 17358,
      "imageUrl": "",
      "name": "zilazila",
      "rank": 24,
@@ -68027,7 +68036,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17287,
+     "id": 17359,
      "imageUrl": "",
      "name": "Avec: Best way to write emails",
      "rank": 25,
@@ -68084,7 +68093,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17288,
+     "id": 17360,
      "imageUrl": "",
      "name": "RocketChat",
      "rank": 26,
@@ -68141,7 +68150,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17289,
+     "id": 17361,
      "imageUrl": "",
      "name": "North Memory",
      "rank": 27,
@@ -68198,7 +68207,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17290,
+     "id": 17362,
      "imageUrl": "",
      "name": "Proton VPN: Fast & Secure",
      "rank": 28,
@@ -68255,7 +68264,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17291,
+     "id": 17363,
      "imageUrl": "",
      "name": "Cuterdio - Internet Radio",
      "rank": 29,
@@ -68312,7 +68321,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17292,
+     "id": 17364,
      "imageUrl": "",
      "name": "微信输入法",
      "rank": 30,
@@ -68369,7 +68378,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17293,
+     "id": 17365,
      "imageUrl": "",
      "name": "EchoDrop",
      "rank": 31,
@@ -68426,7 +68435,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17294,
+     "id": 17366,
      "imageUrl": "",
      "name": "Squirrel Patrol",
      "rank": 32,
@@ -68483,7 +68492,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17295,
+     "id": 17367,
      "imageUrl": "",
      "name": "Theta Wellness",
      "rank": 33,
@@ -68540,7 +68549,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17296,
+     "id": 17368,
      "imageUrl": "",
      "name": "Fogón",
      "rank": 34,
@@ -68597,7 +68606,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17297,
+     "id": 17369,
      "imageUrl": "",
      "name": "AmazFaces",
      "rank": 35,
@@ -68654,7 +68663,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17298,
+     "id": 17370,
      "imageUrl": "",
      "name": "ReadStreak",
      "rank": 36,
@@ -68711,7 +68720,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17299,
+     "id": 17371,
      "imageUrl": "",
      "name": "AuditionAlly",
      "rank": 37,
@@ -68768,7 +68777,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17300,
+     "id": 17372,
      "imageUrl": "",
      "name": "YACReader",
      "rank": 38,
@@ -68825,7 +68834,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17301,
+     "id": 17373,
      "imageUrl": "",
      "name": "uPic",
      "rank": 39,
@@ -68882,7 +68891,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17302,
+     "id": 17374,
      "imageUrl": "",
      "name": "Canvases",
      "rank": 40,
@@ -68939,7 +68948,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17303,
+     "id": 17375,
      "imageUrl": "",
      "name": "Emma’s Library",
      "rank": 41,
@@ -68996,7 +69005,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17304,
+     "id": 17376,
      "imageUrl": "",
      "name": "GroupMe",
      "rank": 42,
@@ -69053,7 +69062,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17305,
+     "id": 17377,
      "imageUrl": "",
      "name": "PDF Viewer Pro by PSPDFKit",
      "rank": 43,
@@ -69110,7 +69119,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17306,
+     "id": 17378,
      "imageUrl": "",
      "name": "Conflux - Video Player",
      "rank": 44,
@@ -69167,7 +69176,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17307,
+     "id": 17379,
      "imageUrl": "",
      "name": "Zombies Endless",
      "rank": 45,
@@ -69224,7 +69233,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17308,
+     "id": 17380,
      "imageUrl": "",
      "name": "酷狗音乐",
      "rank": 46,
@@ -69281,7 +69290,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17309,
+     "id": 17381,
      "imageUrl": "",
      "name": "DocMate Suite",
      "rank": 47,
@@ -69338,7 +69347,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17310,
+     "id": 17382,
      "imageUrl": "",
      "name": "Ampena",
      "rank": 48,
@@ -69395,7 +69404,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17311,
+     "id": 17383,
      "imageUrl": "",
      "name": "Lanewall: Merge Tower Defense",
      "rank": 49,
@@ -69452,7 +69461,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17312,
+     "id": 17384,
      "imageUrl": "",
      "name": "Reword Game",
      "rank": 50,
@@ -69509,7 +69518,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17313,
+     "id": 17385,
      "imageUrl": "",
      "name": "Easy List Plan",
      "rank": 51,
@@ -69566,7 +69575,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17314,
+     "id": 17386,
      "imageUrl": "",
      "name": "Newsbite",
      "rank": 52,
@@ -69623,7 +69632,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17315,
+     "id": 17387,
      "imageUrl": "",
      "name": "腾讯自选股-在线炒股票证券交易",
      "rank": 53,
@@ -69680,7 +69689,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17316,
+     "id": 17388,
      "imageUrl": "",
      "name": "Downcast",
      "rank": 54,
@@ -69737,7 +69746,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17317,
+     "id": 17389,
      "imageUrl": "",
      "name": "Signal - Private Messenger",
      "rank": 55,
@@ -69794,7 +69803,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17318,
+     "id": 17390,
      "imageUrl": "",
      "name": "Sleep Cycle alarm clock",
      "rank": 56,
@@ -69851,7 +69860,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17319,
+     "id": 17391,
      "imageUrl": "",
      "name": "Vigilant Word of the LORD",
      "rank": 57,
@@ -69908,7 +69917,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17320,
+     "id": 17392,
      "imageUrl": "",
      "name": "Twitch Beta",
      "rank": 58,
@@ -69965,7 +69974,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17321,
+     "id": 17393,
      "imageUrl": "",
      "name": "World Clock Time Widget",
      "rank": 59,
@@ -70022,7 +70031,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17322,
+     "id": 17394,
      "imageUrl": "",
      "name": "Chronicle",
      "rank": 60,
@@ -70079,7 +70088,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17323,
+     "id": 17395,
      "imageUrl": "",
      "name": "PopCin",
      "rank": 61,
@@ -70136,7 +70145,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17324,
+     "id": 17396,
      "imageUrl": "",
      "name": "微博",
      "rank": 62,
@@ -70193,7 +70202,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17325,
+     "id": 17397,
      "imageUrl": "",
      "name": "Slips - Quick Notes",
      "rank": 63,
@@ -70250,7 +70259,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17326,
+     "id": 17398,
      "imageUrl": "",
      "name": "Row Counter: Skeino Knitting",
      "rank": 64,
@@ -70307,7 +70316,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17327,
+     "id": 17399,
      "imageUrl": "",
      "name": "Vik: Podcast Player",
      "rank": 65,
@@ -70364,7 +70373,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17328,
+     "id": 17400,
      "imageUrl": "",
      "name": "Ulysses: Writing App",
      "rank": 66,
@@ -70421,7 +70430,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17329,
+     "id": 17401,
      "imageUrl": "",
      "name": "DS Music - Synology群晖NAS音乐播放器",
      "rank": 67,
@@ -70478,7 +70487,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17330,
+     "id": 17402,
      "imageUrl": "",
      "name": "SproutFlow",
      "rank": 68,
@@ -70535,7 +70544,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17331,
+     "id": 17403,
      "imageUrl": "",
      "name": "Time for Coffee!",
      "rank": 69,
@@ -70592,7 +70601,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17332,
+     "id": 17404,
      "imageUrl": "",
      "name": "PodLocal",
      "rank": 70,
@@ -70649,7 +70658,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17333,
+     "id": 17405,
      "imageUrl": "",
      "name": "Opera Touch web browser",
      "rank": 71,
@@ -70706,7 +70715,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17334,
+     "id": 17406,
      "imageUrl": "",
      "name": "Microsoft Defender: Security",
      "rank": 72,
@@ -70763,7 +70772,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17335,
+     "id": 17407,
      "imageUrl": "",
      "name": "WordPress",
      "rank": 73,
@@ -70820,7 +70829,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17336,
+     "id": 17408,
      "imageUrl": "",
      "name": "Mornin: Heavy Sleeper Alarm",
      "rank": 74,
@@ -70877,7 +70886,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17337,
+     "id": 17409,
      "imageUrl": "",
      "name": "Vardum Private Messaging",
      "rank": 75,
@@ -70934,7 +70943,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17338,
+     "id": 17410,
      "imageUrl": "",
      "name": "豆瓣阅读",
      "rank": 76,
@@ -70991,7 +71000,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17339,
+     "id": 17411,
      "imageUrl": "",
      "name": "My Vinyl+ Scanner for Discogs",
      "rank": 77,
@@ -71048,7 +71057,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17340,
+     "id": 17412,
      "imageUrl": "",
      "name": "NewQuake: Earthquake Tracker",
      "rank": 78,
@@ -71105,7 +71114,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17341,
+     "id": 17413,
      "imageUrl": "",
      "name": "Meowtch: Cat Dating & Friends",
      "rank": 79,
@@ -71162,7 +71171,7 @@
        "value": "未知（待核）"
       }
      ],
-     "id": 17342,
+     "id": 17414,
      "imageUrl": "",
      "name": "NPMusic",
      "rank": 80,
@@ -71191,7 +71200,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-22T23:41:15.979Z",
     "lastNote": "共22条：主榜16份整份配置、成人榜6条（h.json 125站+5个接口，均实测返回片目数据）。饭太硬等6个未通过验活已排除；美少女、淫水机未验出片目字段，未单独收录。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "影视源雷达",
     "slug": "video",
     "status": "idle"
@@ -103658,7 +103667,7 @@
     "count": 291,
     "lastAttemptAt": "2026-11-22T23:03:01.317Z",
     "lastNote": "11 条：洛雪单源 7 条、MusicFree 订阅 4 条。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "音源雷达",
     "slug": "music",
     "status": "idle"
@@ -108449,11 +108458,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -108506,7 +108515,7 @@
      "details": [
       {
        "label": "最近检查",
-       "value": "2027-01-01 通"
+       "value": "2027-01-01 不通"
       },
       {
        "label": "最近更新",
@@ -108522,7 +108531,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "未公布"
       },
       {
        "label": "发布时间",
@@ -108548,9 +108557,9 @@
      "id": 1960,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "hdjsvsnj/musicfree-desktop-patched",
-     "rank": 258,
+     "rank": 291,
      "region": "",
-     "score": 52,
+     "score": 15,
      "screenshots": [],
      "section": "main",
      "sourceUrl": "",
@@ -108656,11 +108665,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -108790,11 +108799,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -108859,11 +108868,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -108889,7 +108898,7 @@
      "id": 2001,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Arpey/Arpey-MusicFree-Aggregator",
-     "rank": 259,
+     "rank": 258,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -108997,11 +109006,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109027,7 +109036,7 @@
      "id": 2011,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "junlovejing/lx-music-mobile-auto-source",
-     "rank": 260,
+     "rank": 259,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -109066,11 +109075,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109096,7 +109105,7 @@
      "id": 2017,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "junlovejing/lx-music-desktop-auto-source",
-     "rank": 261,
+     "rank": 260,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -109208,11 +109217,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109277,11 +109286,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109376,7 +109385,7 @@
      "id": 2048,
      "imageUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
      "name": "hanklzl/MusicFreeAndroid",
-     "rank": 262,
+     "rank": 261,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -109415,11 +109424,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109484,11 +109493,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109514,7 +109523,7 @@
      "id": 2065,
      "imageUrl": "https://www.google.com/s2/favicons?domain=github.com&sz=128",
      "name": "wenfer/qy-music",
-     "rank": 263,
+     "rank": 262,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -109618,11 +109627,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109683,11 +109692,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109752,11 +109761,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109894,11 +109903,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -109963,11 +109972,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110032,11 +110041,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110097,11 +110106,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110127,7 +110136,7 @@
      "id": 2114,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "00hx/lx-music",
-     "rank": 264,
+     "rank": 263,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -110166,11 +110175,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110235,11 +110244,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110304,11 +110313,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110334,7 +110343,7 @@
      "id": 2127,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "TRAfoer/Lx-cli",
-     "rank": 265,
+     "rank": 264,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -110373,11 +110382,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110442,11 +110451,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110511,11 +110520,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110541,7 +110550,7 @@
      "id": 2149,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "hmily91/music-hardlink",
-     "rank": 266,
+     "rank": 265,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -110649,11 +110658,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110718,11 +110727,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110748,7 +110757,7 @@
      "id": 2171,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "via2009/lxserver",
-     "rank": 267,
+     "rank": 266,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -110787,11 +110796,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110921,11 +110930,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -110990,11 +110999,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111055,11 +111064,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111124,11 +111133,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111154,7 +111163,7 @@
      "id": 2203,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "zeal-hope-love/lucid-music",
-     "rank": 273,
+     "rank": 272,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111219,7 +111228,7 @@
      "id": 2208,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "fengs2021/lx-music-merged-source",
-     "rank": 274,
+     "rank": 273,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111258,11 +111267,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111288,7 +111297,7 @@
      "id": 2214,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "happy-everyday-everyweek/spicamusic-fork",
-     "rank": 269,
+     "rank": 268,
      "region": "",
      "score": 50,
      "screenshots": [],
@@ -111353,7 +111362,7 @@
      "id": 2219,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "scoutfield/mymusic",
-     "rank": 275,
+     "rank": 274,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111392,11 +111401,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111422,7 +111431,7 @@
      "id": 2226,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Sanmmz/fnos_music_ext",
-     "rank": 270,
+     "rank": 269,
      "region": "",
      "score": 50,
      "screenshots": [],
@@ -111461,11 +111470,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111530,11 +111539,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111599,11 +111608,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111629,7 +111638,7 @@
      "id": 2244,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "2488054910/Mineradio-LX",
-     "rank": 278,
+     "rank": 277,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111668,11 +111677,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111698,7 +111707,7 @@
      "id": 2248,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "HUPAIXIN/echo-lx-resolver",
-     "rank": 286,
+     "rank": 285,
      "region": "",
      "score": 45,
      "screenshots": [],
@@ -111767,7 +111776,7 @@
      "id": 2253,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ryan159115/lxmusic-source",
-     "rank": 279,
+     "rank": 278,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111806,11 +111815,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -111836,7 +111845,7 @@
      "id": 2260,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "0klaus0/songloft-plugin-playlist-importer",
-     "rank": 280,
+     "rank": 279,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -111974,7 +111983,7 @@
      "id": 2276,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ycquah00/lx-music-source-v5",
-     "rank": 281,
+     "rank": 280,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -112013,11 +112022,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112043,7 +112052,7 @@
      "id": 2281,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "sdwsljy/fnos-daoyin",
-     "rank": 282,
+     "rank": 281,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -112082,11 +112091,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112112,7 +112121,7 @@
      "id": 2287,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Lostonelzq/MusicFreeTV",
-     "rank": 271,
+     "rank": 270,
      "region": "",
      "score": 50,
      "screenshots": [],
@@ -112151,11 +112160,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112254,7 +112263,7 @@
      "id": 2298,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "scrisme/lxmusic",
-     "rank": 272,
+     "rank": 271,
      "region": "",
      "score": 49,
      "screenshots": [],
@@ -112293,11 +112302,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112323,7 +112332,7 @@
      "id": 2307,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "hllsg/lx-music-myvip",
-     "rank": 283,
+     "rank": 282,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -112362,11 +112371,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112392,7 +112401,7 @@
      "id": 2313,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ccccshark/UniBeatMusic",
-     "rank": 284,
+     "rank": 283,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -112431,11 +112440,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112461,7 +112470,7 @@
      "id": 2319,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "skywolf520/songloft-plugin-lxmusic",
-     "rank": 285,
+     "rank": 284,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -112500,11 +112509,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112530,7 +112539,7 @@
      "id": 2328,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "boluofan/mimusic-plugin-lxmusic",
-     "rank": 288,
+     "rank": 287,
      "region": "",
      "score": 40,
      "screenshots": [],
@@ -112569,11 +112578,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112599,7 +112608,7 @@
      "id": 2342,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Mdlee404/LiSync",
-     "rank": 290,
+     "rank": 289,
      "region": "",
      "score": 38,
      "screenshots": [],
@@ -112638,11 +112647,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112668,7 +112677,7 @@
      "id": 2348,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "itsharex/MusicBox-1",
-     "rank": 289,
+     "rank": 288,
      "region": "",
      "score": 40,
      "screenshots": [],
@@ -112707,11 +112716,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "发布时间",
@@ -112737,7 +112746,7 @@
      "id": 2351,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "akFace/MusicFreeTheme",
-     "rank": 287,
+     "rank": 286,
      "region": "",
      "score": 43,
      "screenshots": [],
@@ -112806,7 +112815,7 @@
      "id": 2357,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Rantele/Rantele-MusicFreeThemePacks",
-     "rank": 291,
+     "rank": 290,
      "region": "",
      "score": 32,
      "screenshots": [],
@@ -112845,11 +112854,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -112918,7 +112927,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113060,11 +113069,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113125,11 +113134,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113194,11 +113203,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -113332,11 +113341,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113470,11 +113479,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -113539,11 +113548,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -113746,11 +113755,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113815,11 +113824,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -113953,11 +113962,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114022,11 +114031,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114156,11 +114165,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114371,11 +114380,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114712,11 +114721,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114781,11 +114790,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114846,11 +114855,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -114984,7 +114993,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -115049,11 +115058,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -115187,11 +115196,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -115325,11 +115334,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -115394,11 +115403,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -115554,7 +115563,7 @@
      "id": 10922,
      "imageUrl": "",
      "name": "wzxxcz/dyr1980musicfree-plugins20261129",
-     "rank": 268,
+     "rank": 267,
      "region": "",
      "score": 51,
      "screenshots": [],
@@ -115601,11 +115610,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -115743,11 +115752,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -115881,11 +115890,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -115950,11 +115959,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116019,11 +116028,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "适用软件",
@@ -116088,11 +116097,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116425,11 +116434,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116494,11 +116503,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116628,11 +116637,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116766,11 +116775,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116835,11 +116844,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116904,11 +116913,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -116969,11 +116978,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117038,11 +117047,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117107,11 +117116,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117172,11 +117181,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117241,11 +117250,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117310,11 +117319,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -117379,11 +117388,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "免费档位",
@@ -117677,7 +117686,7 @@
      "id": 12590,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "raishq/mymusic",
-     "rank": 276,
+     "rank": 275,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -117953,7 +117962,7 @@
      "id": 12799,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "raisailab/mymusic",
-     "rank": 277,
+     "rank": 276,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -123659,10 +123668,10 @@
   "book": {
    "category": {
     "blurb": "阅读（Legado）书源排行榜，每条带详细数据",
-    "count": 280,
+    "count": 279,
     "lastAttemptAt": "2026-11-22T23:30:11.509Z",
     "lastNote": "本次核实 20 条阅读（Legado）书源合集，全部是整份可直接网络导入的 JSON 合集；aoaostar 系 6 条经浏览器亲眼核对条数与同步时间（2026-11-16），其余经出处页面核实，同步失败的 shidahuilang 已排除。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "书源雷达",
     "slug": "book",
     "status": "idle"
@@ -134007,7 +134016,7 @@
      "id": 6734,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "mu-shan-beep/shiyue-read",
-     "rank": 280,
+     "rank": 279,
      "region": "",
      "score": 15,
      "screenshots": [],
@@ -136006,71 +136015,6 @@
      "warning": "",
      "auto": true,
      "publishedAt": "2026-08-19"
-    },
-    {
-     "access": "direct",
-     "builtinConfigName": "",
-     "builtinConfigUrl": "",
-     "description": "阅读C Windows 桌面版 - 原样移植 CCSSNE/legadoC（完整书源引擎、液态玻璃UI、嵌套合集与书源融合、段评气泡、多角色听书TTS、AI净化/陪读/创作、WebDAV备份互通与软件内自动更新） 阅读C · Windows 桌面版 (legadoC-win) 基于 CCSSNE/legadoC（阅读Color / 阅读C） 完整设计理念、数据协议与视觉体系移植打造的原生 Windows 桌面端阅读器。原汁原味阅读C 液态玻璃 UI 内核： - 完整复刻阅读C 悬浮液态玻璃胶囊底栏 + 独立圆形搜索悬浮球（单击搜书、右键秒开 AI 伴读），同时支持桌面侧边栏模式自由切换。适合用阅读 App 看小说的人。",
-     "descriptionOriginal": "",
-     "details": [
-      {
-       "label": "最近检查",
-       "value": "2027-01-01 不通"
-      },
-      {
-       "label": "收费情况",
-       "value": "免费"
-      },
-      {
-       "label": "最近更新",
-       "value": "2026-12-30"
-      },
-      {
-       "label": "星标数",
-       "value": "4"
-      },
-      {
-       "label": "发布时间",
-       "value": "2026-12-05"
-      },
-      {
-       "label": "语言",
-       "value": "英文"
-      },
-      {
-       "label": "能否改中文",
-       "value": "未公布"
-      },
-      {
-       "label": "中文说明",
-       "value": "wio-ki/legadoC-win 是一个阅读书源。阅读C Windows 桌面版 - 原样移植适合用阅读 App 看小说的人。"
-      },
-      {
-       "label": "免费档位",
-       "value": "永久免费"
-      }
-     ],
-     "id": 11179,
-     "imageUrl": "https://github.com/favicon.ico",
-     "name": "wio-ki/legadoC-win",
-     "rank": 279,
-     "region": "",
-     "score": 15,
-     "screenshots": [],
-     "section": "main",
-     "sourceUrl": "",
-     "summary": "阅读C Windows 桌面版 - 原样移植",
-     "tags": [
-      "自动收录"
-     ],
-     "url": "https://github.com/wio-ki/legadoC-win",
-     "usageKind": "",
-     "usageNote": "",
-     "verifiedAt": "2026-12-31",
-     "warning": "",
-     "auto": true,
-     "publishedAt": "2026-12-05"
     },
     {
      "access": "direct",
@@ -141946,11 +141890,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -142149,11 +142093,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -142214,15 +142158,19 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "免费档位",
        "value": "永久免费"
+      },
+      {
+       "label": "中文说明",
+       "value": "sontallive/amber-reader 是一个阅读书源。安泊阅读（AmberReader）—为越狱Kindle打造的原生墨水屏阅读器（安装包发布与问题反馈）专为越狱Kindle原生打造的墨水屏阅读。适合用阅读 App 看小说的人。"
       }
      ],
      "id": 17103,
@@ -142275,11 +142223,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -142319,7 +142267,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-22T23:36:58.529Z",
     "lastNote": "本次核实 15 条直播源：iptv-org 全量及中文/新闻/体育/中国分片、Free-TV、范明明 IPv6、iptv-api 默认与 IPv6、YanG、YueChan、vbskycn、suxuang、epg.pw 大陆频道、BurningC4 央视源；范明明 global.m3u 实测 404 已剔除，全部为可直接导入的完整 m3u 列表。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "直播源雷达",
     "slug": "live",
     "status": "idle"
@@ -143782,11 +143730,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -144375,11 +144323,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -144505,11 +144453,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -144769,11 +144717,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -144903,7 +144851,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -146028,7 +145976,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -146499,11 +146447,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -147161,11 +147109,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -147490,7 +147438,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -148335,11 +148283,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -150857,7 +150805,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -151113,11 +151061,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -151247,11 +151195,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -151312,11 +151260,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -151580,11 +151528,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -153761,11 +153709,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -153891,11 +153839,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154021,11 +153969,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154086,11 +154034,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154220,11 +154168,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154354,11 +154302,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154484,11 +154432,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154549,11 +154497,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154683,11 +154631,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154748,11 +154696,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154813,11 +154761,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154878,11 +154826,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -154943,11 +154891,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155138,11 +155086,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155203,11 +155151,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155597,11 +155545,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155662,11 +155610,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155926,11 +155874,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -155991,11 +155939,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -156454,11 +156402,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -156990,7 +156938,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -157782,11 +157730,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -158830,7 +158778,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -159220,7 +159168,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -174020,7 +173968,7 @@
       },
       {
        "label": "频道数",
-       "value": "275"
+       "value": "285"
       },
       {
        "label": "收费情况",
@@ -175068,11 +175016,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -175133,11 +175081,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -175705,7 +175653,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-22T22:23:54.469Z",
     "lastNote": "本次核实20条真实免费服务，全部长期免费档，覆盖托管、数据库、云厂商、邮箱与API；图片因浏览器打开故障未验活，暂用首字占位。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "免费服务雷达",
     "slug": "service",
     "status": "idle"
@@ -186319,11 +186267,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -196299,7 +196247,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -203625,11 +203573,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -203868,11 +203816,11 @@
       },
       {
        "label": "语言",
-       "value": "英文"
+       "value": "中英双语"
       },
       {
        "label": "能否改中文",
-       "value": "只有英文，改不了（浏览器可自动翻译）"
+       "value": "可切换中文"
       },
       {
        "label": "中文说明",
@@ -215036,7 +214984,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-23T02:44:32.724Z",
     "lastNote": "2026-11-23复核15家：DNSHE/Gname/DigitalPlat/eu.org等基准逐家重查，HapDNS官方已改仅邀请且只开gn0.cc/niuma.club，Yunamo/FurryBox后缀刚入PSL故CF标未确认，新增KataBump/Stackryze/pp.ua/L53/PublicFreeSuffix等。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "免费域名雷达",
     "slug": "domain",
     "status": "idle"
@@ -216564,7 +216512,7 @@
      "id": 2622,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "intuinode/omnexlab-registry",
-     "rank": 76,
+     "rank": 77,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -216894,83 +216842,6 @@
      "access": "direct",
      "builtinConfigName": "",
      "builtinConfigUrl": "",
-     "description": "aitji/id.thatako.net 是 GitHub 上的一个开源免费域名来源。ศูนย์รวมโดเมน id.thatako.net适合想搭站又不想先花钱买域名的人。页面是英文的，可以用浏览器自动翻译看。",
-     "descriptionOriginal": "grab free domain [name].id.thatako.net. Contribute to aitji/id.thatako.net development by creating an account on GitHub.",
-     "details": [
-      {
-       "label": "最近检查",
-       "value": "2027-01-01 不通"
-      },
-      {
-       "label": "最近更新",
-       "value": "2026-12-31"
-      },
-      {
-       "label": "星标数",
-       "value": "1"
-      },
-      {
-       "label": "免费时长",
-       "value": "未公布"
-      },
-      {
-       "label": "能否续费",
-       "value": "未公布"
-      },
-      {
-       "label": "续费价格",
-       "value": "未公布"
-      },
-      {
-       "label": "能否进 CF",
-       "value": "未公布"
-      },
-      {
-       "label": "语言",
-       "value": "英文"
-      },
-      {
-       "label": "能否改中文",
-       "value": "未公布"
-      },
-      {
-       "label": "中文说明",
-       "value": "aitji/id.thatako.net 是一个免费域名来源。grab free domain [name].id.thatako.net.适合想搭站又不想先花钱买域名的人。"
-      },
-      {
-       "label": "发布时间",
-       "value": "2026-02-28"
-      },
-      {
-       "label": "免费档位",
-       "value": "永久免费"
-      }
-     ],
-     "id": 2745,
-     "imageUrl": "https://github.com/favicon.ico",
-     "name": "aitji/id.thatako.net",
-     "rank": 398,
-     "region": "",
-     "score": 15,
-     "screenshots": [],
-     "section": "main",
-     "sourceUrl": "https://github.com/aitji/id.thatako.net",
-     "summary": "ศูนย์รวมโดเมน id.thatako.net [!",
-     "tags": [
-      "自动收录"
-     ],
-     "url": "https://thatako.net/subdomain/register",
-     "usageKind": "",
-     "usageNote": "",
-     "verifiedAt": "2026-12-31",
-     "warning": "",
-     "auto": true,
-     "publishedAt": "2026-02-28"
-    },
-    {
-     "access": "direct",
-     "builtinConfigName": "",
-     "builtinConfigUrl": "",
      "description": "TORCH (The Open Routing & Community Hub) is an open, decentralized, and completely free naming system built for developers. Claim your own .torch domain without central authorities, gatekeepers, or annual renewal fees. Live Root DNS Endpoint Our automated root registry compiles all verified。适合想搭站又不想先花钱买域名的人。（英文介绍，可用浏览器自动翻译）",
      "descriptionOriginal": "🔥 TORCH DNS Registry (.torch)\nTORCH (The Open Routing & Community Hub) is an open, decentralized, and completely free naming system built for developers. Claim your own .torch domain without central authorities, gatekeepers, or annual renewal fees.\n🌐 Live Root DNS Endpoint Our automated root registry compiles all verified domains in real-time: https://rh-devlab.github.io/torch-dns/all-domains.json",
      "details": [
@@ -217026,7 +216897,7 @@
      "id": 2778,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "rh-devlab/torch-dns",
-     "rank": 99,
+     "rank": 100,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -217411,7 +217282,7 @@
      "id": 2920,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "jn-aman/is-my.app",
-     "rank": 45,
+     "rank": 46,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -217642,7 +217513,7 @@
      "id": 2934,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "got-a-page/claim",
-     "rank": 33,
+     "rank": 34,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -217719,7 +217590,7 @@
      "id": 2971,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "is-a-software/is-a-software",
-     "rank": 72,
+     "rank": 73,
      "region": "",
      "score": 61,
      "screenshots": [],
@@ -217796,7 +217667,7 @@
      "id": 2982,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "kumarsumit68439-code/free-domain-hub",
-     "rank": 198,
+     "rank": 199,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -218335,7 +218206,7 @@
      "id": 3045,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "IlyaP358/fluxcast-domains",
-     "rank": 35,
+     "rank": 36,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -218643,7 +218514,7 @@
      "id": 3076,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "AU-Bcube/b-cube-subdomain-lending",
-     "rank": 199,
+     "rank": 200,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -218797,7 +218668,7 @@
      "id": 3092,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "TinyBrickBoy/register",
-     "rank": 51,
+     "rank": 52,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -219028,7 +218899,7 @@
      "id": 3136,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "partofmyid/register",
-     "rank": 37,
+     "rank": 38,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -219336,7 +219207,7 @@
      "id": 3159,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "intentfreedomain/intentfreedomain.github.io",
-     "rank": 39,
+     "rank": 40,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -219875,7 +219746,7 @@
      "id": 3234,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "is-app-top/register",
-     "rank": 62,
+     "rank": 63,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -220029,7 +219900,7 @@
      "id": 3257,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "w3teal/ill.my.id",
-     "rank": 397,
+     "rank": 398,
      "region": "",
      "score": 15,
      "screenshots": [],
@@ -220491,7 +220362,7 @@
      "id": 3320,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "mujtbabbas/FreeDomain",
-     "rank": 123,
+     "rank": 124,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -220953,7 +220824,7 @@
      "id": 3424,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "MrSyaid/FreeDomain",
-     "rank": 158,
+     "rank": 159,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -221107,7 +220978,7 @@
      "id": 3435,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "is-cod-in/register",
-     "rank": 124,
+     "rank": 125,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -221569,7 +221440,7 @@
      "id": 3513,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "shanmukhasaireddy13/Go-Live",
-     "rank": 159,
+     "rank": 160,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -222031,7 +221902,7 @@
      "id": 3583,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "moodyawhvh/FreeDomain-chinese",
-     "rank": 217,
+     "rank": 218,
      "region": "",
      "score": 45,
      "screenshots": [],
@@ -222185,7 +222056,7 @@
      "id": 3641,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ternilabs/made-in.app",
-     "rank": 48,
+     "rank": 49,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -222339,7 +222210,7 @@
      "id": 3689,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "kasefuchs/domains",
-     "rank": 212,
+     "rank": 213,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -222493,7 +222364,7 @@
      "id": 3721,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "open-domains/register",
-     "rank": 126,
+     "rank": 127,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -222570,7 +222441,7 @@
      "id": 3725,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "til-my-id/register",
-     "rank": 213,
+     "rank": 214,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -222647,7 +222518,7 @@
      "id": 3737,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "LewisStarkov/ownowl",
-     "rank": 200,
+     "rank": 201,
      "region": "",
      "score": 50,
      "screenshots": [],
@@ -222801,7 +222672,7 @@
      "id": 3782,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "rc-chuah/Termi-Domain",
-     "rank": 228,
+     "rank": 229,
      "region": "",
      "score": 38,
      "screenshots": [],
@@ -223109,7 +222980,7 @@
      "id": 3809,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "is-cool-me/register",
-     "rank": 201,
+     "rank": 202,
      "region": "",
      "score": 50,
      "screenshots": [],
@@ -223263,7 +223134,7 @@
      "id": 3820,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "thedev-me/register",
-     "rank": 215,
+     "rank": 216,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -223417,7 +223288,7 @@
      "id": 3852,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "sofalegacy/lituk-register",
-     "rank": 220,
+     "rank": 221,
      "region": "",
      "score": 40,
      "screenshots": [],
@@ -223648,7 +223519,7 @@
      "id": 3871,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "lgbt-sh/lgbt-sh-v1",
-     "rank": 392,
+     "rank": 393,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -223956,7 +223827,7 @@
      "id": 3896,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "electric-otter/connectblock",
-     "rank": 395,
+     "rank": 396,
      "region": "",
      "score": 32,
      "screenshots": [],
@@ -224714,7 +224585,7 @@
      "id": 4753,
      "imageUrl": "https://pages.github.com/favicon.ico",
      "name": "JS.ORG - the JavaScript organization",
-     "rank": 229,
+     "rank": 230,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -224844,7 +224715,7 @@
      "id": 4757,
      "imageUrl": "",
      "name": "Home | is-a-good.dev",
-     "rank": 377,
+     "rank": 378,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -224909,7 +224780,7 @@
      "id": 4759,
      "imageUrl": "https://www.google.com/s2/favicons?domain=pages.cloudflare.com&sz=128",
      "name": "is-not.cool",
-     "rank": 230,
+     "rank": 231,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -224974,7 +224845,7 @@
      "id": 4761,
      "imageUrl": "https://is-cod.in/favicon.ico",
      "name": "is-cod.in - Free Developer Subdomains",
-     "rank": 231,
+     "rank": 232,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225039,7 +224910,7 @@
      "id": 4763,
      "imageUrl": "https://www.google.com/s2/favicons?domain=thedev.id&sz=128",
      "name": "thedev.id - A free identity for developers on the web",
-     "rank": 232,
+     "rank": 233,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225104,7 +224975,7 @@
      "id": 4766,
      "imageUrl": "",
      "name": "something.cli.rs for Rust projects! | cli.rs",
-     "rank": 378,
+     "rank": 379,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -225169,7 +225040,7 @@
      "id": 4767,
      "imageUrl": "https://env.pm/favicon.ico",
      "name": "env.pm — Free Developer Subdomains & Cloud DNS — Free Developer Subdomains",
-     "rank": 233,
+     "rank": 234,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225234,7 +225105,7 @@
      "id": 4769,
      "imageUrl": "",
      "name": "Регистрација домена - Регистар .IZ.RS домена - бесплатан .RS домен (регистрација",
-     "rank": 379,
+     "rank": 380,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -225299,7 +225170,7 @@
      "id": 4771,
      "imageUrl": "https://vexr.dev/favicon.ico",
      "name": "vexr.dev — Free Developer Subdomains & DNS Management",
-     "rank": 234,
+     "rank": 235,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225364,7 +225235,7 @@
      "id": 4773,
      "imageUrl": "https://www.google.com/s2/favicons?domain=is-local.host&sz=128",
      "name": "vexr.dev — Free Developer Subdomains & DNS Management",
-     "rank": 235,
+     "rank": 236,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225429,7 +225300,7 @@
      "id": 4782,
      "imageUrl": "https://www.google.com/s2/favicons?domain=devs.surf&sz=128",
      "name": "Free Subdomain on devs.surf — Always Free, Forever",
-     "rank": 236,
+     "rank": 237,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225697,7 +225568,7 @@
      "id": 4788,
      "imageUrl": "",
      "name": "moe.page - 免费的萌系二级域名",
-     "rank": 380,
+     "rank": 381,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -225762,7 +225633,7 @@
      "id": 4796,
      "imageUrl": "https://www.google.com/s2/favicons?domain=isroot.in&sz=128",
      "name": "isroot.in - Free Subdomains for Developers",
-     "rank": 237,
+     "rank": 238,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225827,7 +225698,7 @@
      "id": 4798,
      "imageUrl": "https://www.google.com/s2/favicons?domain=fluxcast.dev&sz=128",
      "name": "Get a free .fluxcast.dev subdomain for developers",
-     "rank": 238,
+     "rank": 239,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225892,7 +225763,7 @@
      "id": 4800,
      "imageUrl": "https://www.dynu.com/favicon.ico",
      "name": "Free dynamic DNS service | Dynu Systems, Inc.",
-     "rank": 239,
+     "rank": 240,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -225957,7 +225828,7 @@
      "id": 4801,
      "imageUrl": "https://dynv6.com/favicon.ico",
      "name": "Free dynamic DNS for IPv6",
-     "rank": 240,
+     "rank": 241,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226022,7 +225893,7 @@
      "id": 4802,
      "imageUrl": "https://freemyip.com/favicon.ico",
      "name": "Free DDNS",
-     "rank": 241,
+     "rank": 242,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226087,7 +225958,7 @@
      "id": 4803,
      "imageUrl": "https://www.google.com/s2/favicons?domain=freedns.my&sz=128",
      "name": "Free domain names — freedns.my",
-     "rank": 242,
+     "rank": 243,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226152,7 +226023,7 @@
      "id": 4804,
      "imageUrl": "https://pntr.dev/favicon.ico",
      "name": "PNTR — DNS, email, and webhook capture on a free subdomain",
-     "rank": 243,
+     "rank": 244,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226213,7 +226084,7 @@
      "id": 4805,
      "imageUrl": "https://dev-in.tw/favicon.ico",
      "name": "Dev-in.tw — 給臺灣開發者的一個名字",
-     "rank": 244,
+     "rank": 245,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226278,7 +226149,7 @@
      "id": 4807,
      "imageUrl": "https://www.from-mm.dev/favicon.ico",
      "name": "from-mm.dev - Free subdomains for Myanmar developers",
-     "rank": 245,
+     "rank": 246,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226343,7 +226214,7 @@
      "id": 4808,
      "imageUrl": "https://www.google.com/s2/favicons?domain=awesomeprojects.tech&sz=128",
      "name": "awesomeprojects.tech · free names for the things you build",
-     "rank": 246,
+     "rank": 247,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226473,7 +226344,7 @@
      "id": 4810,
      "imageUrl": "https://www.lovie.me/favicon.ico",
      "name": "LovieMe — The Subdomain & Anycast DNS Cloud Built for Developers & AI Agents",
-     "rank": 247,
+     "rank": 248,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226538,7 +226409,7 @@
      "id": 4811,
      "imageUrl": "",
      "name": "Free Names: free subdomains",
-     "rank": 381,
+     "rank": 382,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -226603,7 +226474,7 @@
      "id": 4812,
      "imageUrl": "https://www.google.com/s2/favicons?domain=has-a.space&sz=128",
      "name": "Free Names: free subdomains",
-     "rank": 248,
+     "rank": 249,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226668,7 +226539,7 @@
      "id": 4813,
      "imageUrl": "https://www.google.com/s2/favicons?domain=is-a.wiki&sz=128",
      "name": "Free Names: free subdomains",
-     "rank": 249,
+     "rank": 250,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226733,7 +226604,7 @@
      "id": 4814,
      "imageUrl": "https://www.google.com/s2/favicons?domain=linkora.top&sz=128",
      "name": "Linkora - Free Developer Subdomains",
-     "rank": 250,
+     "rank": 251,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226798,7 +226669,7 @@
      "id": 4815,
      "imageUrl": "",
      "name": "the-dev.xyz — Free developer subdomains",
-     "rank": 382,
+     "rank": 383,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -226863,7 +226734,7 @@
      "id": 4816,
      "imageUrl": "https://www.google.com/s2/favicons?domain=is-an.ai&sz=128",
      "name": "is-an.ai - Free AI Subdomains",
-     "rank": 251,
+     "rank": 252,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -226928,7 +226799,7 @@
      "id": 4817,
      "imageUrl": "https://www.google.com/s2/favicons?domain=cluster.ws&sz=128",
      "name": "GitHub - Olivr/free-domain: Get a cluster.ws & wip.la domain for free and instan",
-     "rank": 252,
+     "rank": 253,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -227313,7 +227184,7 @@
      "id": 4967,
      "imageUrl": "",
      "name": "openfootball/world",
-     "rank": 88,
+     "rank": 89,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -227390,7 +227261,7 @@
      "id": 4970,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "benbucar/Domain-Hosting-Tracking-For-Freelancers",
-     "rank": 144,
+     "rank": 145,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -227467,7 +227338,7 @@
      "id": 4972,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "invite-to-me/register",
-     "rank": 153,
+     "rank": 154,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -227532,7 +227403,7 @@
      "id": 5082,
      "imageUrl": "https://www.google.com/s2/favicons?domain=spinebrew.com&sz=128",
      "name": "Spine · free books to read and hear",
-     "rank": 262,
+     "rank": 263,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -227609,7 +227480,7 @@
      "id": 5092,
      "imageUrl": "",
      "name": "posture-sec/guage",
-     "rank": 114,
+     "rank": 115,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -227686,7 +227557,7 @@
      "id": 5095,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "tahaenasraoui-debug/Open-source-book-downloader",
-     "rank": 86,
+     "rank": 87,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -227763,7 +227634,7 @@
      "id": 5104,
      "imageUrl": "https://www.youtube.com/favicon.ico",
      "name": "chaitanya3306/ProTube",
-     "rank": 69,
+     "rank": 70,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -227840,7 +227711,7 @@
      "id": 5108,
      "imageUrl": "",
      "name": "maximilianfeix/free-short-domains",
-     "rank": 111,
+     "rank": 112,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -227917,7 +227788,7 @@
      "id": 5268,
      "imageUrl": "https://git-scm.com/favicon.ico",
      "name": "hhhhaq1/Boke_DeepSeek",
-     "rank": 46,
+     "rank": 47,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -227994,7 +227865,7 @@
      "id": 5270,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Aeth247/XC-Cursor",
-     "rank": 122,
+     "rank": 123,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -228071,7 +227942,7 @@
      "id": 5274,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "gc535/custom-domain-email-with-aws-ses",
-     "rank": 214,
+     "rank": 215,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -228136,7 +228007,7 @@
      "id": 5280,
      "imageUrl": "https://cdn.jsdelivr.net/favicon.ico",
      "name": "CDN",
-     "rank": 142,
+     "rank": 143,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -228201,7 +228072,7 @@
      "id": 5291,
      "imageUrl": "https://gist.github.com/favicon.ico",
      "name": "A list of free email provider domains. Some of these are probably not around any",
-     "rank": 253,
+     "rank": 254,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -228278,7 +228149,7 @@
      "id": 5910,
      "imageUrl": "",
      "name": "Adit-Mugdha-das/NeuroBloom",
-     "rank": 118,
+     "rank": 119,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -228355,7 +228226,7 @@
      "id": 5913,
      "imageUrl": "https://www.google.com/s2/favicons?domain=tryreachfold.com&sz=128",
      "name": "TryReachFold/cold-email-mcp",
-     "rank": 191,
+     "rank": 192,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -228432,7 +228303,7 @@
      "id": 5918,
      "imageUrl": "",
      "name": "Eifi1/ui-kit",
-     "rank": 133,
+     "rank": 134,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -228509,7 +228380,7 @@
      "id": 5919,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Berry4241/Hive",
-     "rank": 192,
+     "rank": 193,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -228586,7 +228457,7 @@
      "id": 5922,
      "imageUrl": "https://www.google.com/s2/favicons?domain=purelee.in&sz=128",
      "name": "Krishna-Sahu0-0/purelee-website",
-     "rank": 64,
+     "rank": 65,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -229041,7 +228912,7 @@
      "id": 6011,
      "imageUrl": "https://www.google.com/s2/favicons?domain=raw.githubusercontent.com&sz=128",
      "name": "GitHub",
-     "rank": 143,
+     "rank": 144,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -229118,7 +228989,7 @@
      "id": 6147,
      "imageUrl": "https://prepclubs.com/favicon.ico",
      "name": "mkhalid1/cissp-study-notes",
-     "rank": 155,
+     "rank": 156,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -229195,7 +229066,7 @@
      "id": 6151,
      "imageUrl": "https://prepclubs.com/favicon.ico",
      "name": "mkhalid1/cisa-study-notes",
-     "rank": 186,
+     "rank": 187,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -229272,7 +229143,7 @@
      "id": 6155,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "yehon106/FreeDomainPc",
-     "rank": 193,
+     "rank": 194,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -229349,7 +229220,7 @@
      "id": 6157,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "mentealterne/GYOS",
-     "rank": 156,
+     "rank": 157,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -229426,7 +229297,7 @@
      "id": 6158,
      "imageUrl": "https://www.google.com/s2/favicons?domain=luongnv.com&sz=128",
      "name": "luongnv89/cmail",
-     "rank": 57,
+     "rank": 58,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -229503,7 +229374,7 @@
      "id": 6161,
      "imageUrl": "",
      "name": "jliushi/website-insights",
-     "rank": 130,
+     "rank": 131,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -229580,7 +229451,7 @@
      "id": 6163,
      "imageUrl": "https://www.nuget.org/favicon.ico",
      "name": "LayeredCraft/dynamo-mapper",
-     "rank": 81,
+     "rank": 82,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -229645,7 +229516,7 @@
      "id": 6164,
      "imageUrl": "https://librivox.org/favicon.ico",
      "name": "LibriVox | free public domain audiobooks",
-     "rank": 254,
+     "rank": 255,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -229722,7 +229593,7 @@
      "id": 6283,
      "imageUrl": "https://www.google.com/s2/favicons?domain=bibleguide.io&sz=128",
      "name": "CypherPunkNFT/bible-project",
-     "rank": 98,
+     "rank": 99,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -229799,7 +229670,7 @@
      "id": 6286,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "IlyasO6/ScribbleMon",
-     "rank": 194,
+     "rank": 195,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -229876,7 +229747,7 @@
      "id": 6293,
      "imageUrl": "https://rubygems.org/favicon.ico",
      "name": "smudge/freemail",
-     "rank": 34,
+     "rank": 35,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -229953,7 +229824,7 @@
      "id": 6296,
      "imageUrl": "https://danhorntx.com/favicon.ico",
      "name": "danhorntx/dpanel",
-     "rank": 157,
+     "rank": 158,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -230030,7 +229901,7 @@
      "id": 6297,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "paslavskyi/llm-wiki",
-     "rank": 66,
+     "rank": 67,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -230107,7 +229978,7 @@
      "id": 6299,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "NexusLocal/nexus",
-     "rank": 50,
+     "rank": 51,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -230184,7 +230055,7 @@
      "id": 6300,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.synapsedojo.com&sz=128",
      "name": "sedoglia/Synapse-Dojo",
-     "rank": 85,
+     "rank": 86,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -230261,7 +230132,7 @@
      "id": 6304,
      "imageUrl": "https://musicbrainz.org/favicon.ico",
      "name": "WebWalker3D/Kairoify",
-     "rank": 83,
+     "rank": 84,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -230338,7 +230209,7 @@
      "id": 6309,
      "imageUrl": "https://www.google.com/s2/favicons?domain=supabase.com&sz=128",
      "name": "ahf011/supabase-free-google-signin",
-     "rank": 195,
+     "rank": 196,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -230415,7 +230286,7 @@
      "id": 6313,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "VolcanicMG/claim-it",
-     "rank": 196,
+     "rank": 197,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -230492,7 +230363,7 @@
      "id": 6450,
      "imageUrl": "",
      "name": "eder-rimarachinr/open_herd",
-     "rank": 210,
+     "rank": 211,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -230569,7 +230440,7 @@
      "id": 6567,
      "imageUrl": "",
      "name": "intentfreedomain/FreeDomain",
-     "rank": 105,
+     "rank": 106,
      "region": "",
      "score": 59,
      "screenshots": [],
@@ -230723,7 +230594,7 @@
      "id": 6733,
      "imageUrl": "https://apify.com/favicon.ico",
      "name": "arShen6/b2b-buying-signals-n8n-clay-templates",
-     "rank": 165,
+     "rank": 166,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -230800,7 +230671,7 @@
      "id": 6740,
      "imageUrl": "",
      "name": "Joshuv-AI/tower-of-babel-catalog",
-     "rank": 208,
+     "rank": 209,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -230877,7 +230748,7 @@
      "id": 6745,
      "imageUrl": "https://docs.is-pinoy.dev/favicon.ico",
      "name": "is-pinoy-dev/domains",
-     "rank": 31,
+     "rank": 32,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -230954,7 +230825,7 @@
      "id": 6899,
      "imageUrl": "https://www.google.com/s2/favicons?domain=opentiles.site&sz=128",
      "name": "KunalGehlot/OpenTiles",
-     "rank": 32,
+     "rank": 33,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -231031,7 +230902,7 @@
      "id": 6903,
      "imageUrl": "https://studiokreator.com/favicon.ico",
      "name": "studiokreator/landing",
-     "rank": 171,
+     "rank": 172,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -231108,7 +230979,7 @@
      "id": 6914,
      "imageUrl": "",
      "name": "siedysoes/csix-cciso",
-     "rank": 202,
+     "rank": 203,
      "region": "",
      "score": 49,
      "screenshots": [],
@@ -231185,7 +231056,7 @@
      "id": 6916,
      "imageUrl": "",
      "name": "siedysoes/csix-cpent",
-     "rank": 209,
+     "rank": 210,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -231262,7 +231133,7 @@
      "id": 6917,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "seyifalode-cmd/operation-forager-detection-lab",
-     "rank": 187,
+     "rank": 188,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -231339,7 +231210,7 @@
      "id": 6919,
      "imageUrl": "",
      "name": "RiahStudio/riah-tv",
-     "rank": 127,
+     "rank": 128,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -231416,7 +231287,7 @@
      "id": 6921,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "GooseyPrime/ggt-domain-ssl-report",
-     "rank": 94,
+     "rank": 95,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -231493,7 +231364,7 @@
      "id": 6925,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "CulweenXXX/SFDA-MIS-Sys",
-     "rank": 84,
+     "rank": 85,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -231570,7 +231441,7 @@
      "id": 6927,
      "imageUrl": "https://www.google.com/s2/favicons?domain=doi.org&sz=128",
      "name": "shijieS/coal-gangue-cross-plant",
-     "rank": 188,
+     "rank": 189,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -231647,7 +231518,7 @@
      "id": 6928,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "hhanzla/HMMails",
-     "rank": 121,
+     "rank": 122,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -231724,7 +231595,7 @@
      "id": 7048,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "sajidhussainraza/malware-ioc-extractor",
-     "rank": 182,
+     "rank": 183,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -231801,7 +231672,7 @@
      "id": 7052,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "dreamplantgaurav-alt/dreamplantgaurav-website",
-     "rank": 74,
+     "rank": 75,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -231878,7 +231749,7 @@
      "id": 7195,
      "imageUrl": "",
      "name": "BUR4KBEY/shelf",
-     "rank": 134,
+     "rank": 135,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -231943,7 +231814,7 @@
      "id": 7199,
      "imageUrl": "https://brand.shipbastion.com/favicon.ico",
      "name": "BrandShield — Instant 78-TLD Domain Search, RDAP/DNS & USPTO Trademark Clearance",
-     "rank": 255,
+     "rank": 256,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -232008,7 +231879,7 @@
      "id": 7200,
      "imageUrl": "https://brand.shipbastion.com/favicon.ico",
      "name": "Startup Typosquatting & Lookalike Domain Shield (/typos) | BrandShield v6.5",
-     "rank": 256,
+     "rank": 257,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -232073,7 +231944,7 @@
      "id": 7209,
      "imageUrl": "",
      "name": "InstantDomainSearch vs. BrandShield (2026) — Free Live RDAP Domains, USPTO Trade",
-     "rank": 383,
+     "rank": 384,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -232142,7 +232013,7 @@
      "id": 7212,
      "imageUrl": "https://api.shipbastion.com/favicon.ico",
      "name": "Gumroad Bundle",
-     "rank": 221,
+     "rank": 222,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -232211,7 +232082,7 @@
      "id": 7213,
      "imageUrl": "https://api.shipbastion.com/favicon.ico",
      "name": "2 Once",
-     "rank": 222,
+     "rank": 223,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -232276,7 +232147,7 @@
      "id": 7214,
      "imageUrl": "https://shipbastion.com/favicon.ico",
      "name": "VibeShield v7.0 — 6-Phase Deep Security Scanner for Websites & AI-Built Apps",
-     "rank": 257,
+     "rank": 258,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -232341,7 +232212,7 @@
      "id": 7215,
      "imageUrl": "https://inbox.shipbastion.com/favicon.ico",
      "name": "InboxShield — Email Deliverability Workbench | SPF, DKIM, DMARC, BIMI & DNSBL",
-     "rank": 258,
+     "rank": 259,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -232406,7 +232277,7 @@
      "id": 7216,
      "imageUrl": "https://cite.shipbastion.com/favicon.ico",
      "name": "CiteReady — AI Search Readiness Auditor, Side-by-Side PK & /llms.txt Workbench",
-     "rank": 259,
+     "rank": 260,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -232483,7 +232354,7 @@
      "id": 7217,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "docxology/bond-casino_royale_2006",
-     "rank": 53,
+     "rank": 54,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -232560,7 +232431,7 @@
      "id": 7220,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "StampedeStamps/freeforcharity.com",
-     "rank": 189,
+     "rank": 190,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -232637,7 +232508,7 @@
      "id": 7223,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.kaggle.com&sz=128",
      "name": "iamzeeshan95/NASA-Kepler-Exoplanet-1D-CNN",
-     "rank": 190,
+     "rank": 191,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -232714,7 +232585,7 @@
      "id": 7225,
      "imageUrl": "",
      "name": "Mayank-Kushwaha/Stashwise",
-     "rank": 113,
+     "rank": 114,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -232791,7 +232662,7 @@
      "id": 7320,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.youstable.com&sz=128",
      "name": "sanjeet-chauhan/free-domain-with-hosting",
-     "rank": 183,
+     "rank": 184,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -232868,7 +232739,7 @@
      "id": 7325,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "LiGoldragon/memory",
-     "rank": 54,
+     "rank": 55,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -232945,7 +232816,7 @@
      "id": 7328,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "XRSec/cloudflare-email-manager",
-     "rank": 170,
+     "rank": 171,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -233022,7 +232893,7 @@
      "id": 7331,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "rieorg/panelista",
-     "rank": 63,
+     "rank": 64,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -233099,7 +232970,7 @@
      "id": 7335,
      "imageUrl": "",
      "name": "xsrazy/tmail",
-     "rank": 207,
+     "rank": 208,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -233176,7 +233047,7 @@
      "id": 7337,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "SamiulAlom/public-domain-day-editions",
-     "rank": 184,
+     "rank": 185,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -233253,7 +233124,7 @@
      "id": 7341,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Dox6174/Wifi-CSI-Human-Activity-Recognition",
-     "rank": 179,
+     "rank": 180,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -233318,7 +233189,7 @@
      "id": 7372,
      "imageUrl": "https://www.google.com/s2/favicons?domain=blitz.cloud&sz=128",
      "name": "Free subdomain with HTTPS: check yourname.prod.page | blitz.cloud",
-     "rank": 260,
+     "rank": 261,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -233395,7 +233266,7 @@
      "id": 7488,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "chandansaipavanpadala/spectra",
-     "rank": 101,
+     "rank": 102,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -233472,7 +233343,7 @@
      "id": 7616,
      "imageUrl": "https://apexfaucet.xyz/favicon.ico",
      "name": "apexfaucet-hub/ai-readiness-audit",
-     "rank": 90,
+     "rank": 91,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -233537,7 +233408,7 @@
      "id": 7635,
      "imageUrl": "https://www.google.com/s2/favicons?domain=nic.ngo.us&sz=128",
      "name": "Home | .NGO.US Domain Registry",
-     "rank": 261,
+     "rank": 262,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -233614,7 +233485,7 @@
      "id": 7775,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "koraybaysoy/app-teardown-research",
-     "rank": 150,
+     "rank": 151,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -233691,7 +233562,7 @@
      "id": 7777,
      "imageUrl": "https://cdnjs.com/favicon.ico",
      "name": "cdnjs/cf-stats",
-     "rank": 41,
+     "rank": 42,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -233768,7 +233639,7 @@
      "id": 7779,
      "imageUrl": "",
      "name": "mostafa3srawy-cyber/rokn-fatma",
-     "rank": 137,
+     "rank": 138,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -233845,7 +233716,7 @@
      "id": 7782,
      "imageUrl": "https://arxiv.org/favicon.ico",
      "name": "szxtj/HomeoSleep-Brain",
-     "rank": 55,
+     "rank": 56,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -233922,7 +233793,7 @@
      "id": 7802,
      "imageUrl": "",
      "name": "cesarsilva14/sharecli",
-     "rank": 204,
+     "rank": 205,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -233999,7 +233870,7 @@
      "id": 7807,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "customgento/module-youtube-no-cookie-m2",
-     "rank": 154,
+     "rank": 155,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -234076,7 +233947,7 @@
      "id": 7814,
      "imageUrl": "",
      "name": "zhao62/Control-Aware-Domain-Adversarial-Network",
-     "rank": 136,
+     "rank": 137,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -234153,7 +234024,7 @@
      "id": 7816,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "SK-HC/dino-sfda",
-     "rank": 160,
+     "rank": 161,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -234230,7 +234101,7 @@
      "id": 7818,
      "imageUrl": "",
      "name": "DreamTechAI/Direct3D-V3",
-     "rank": 43,
+     "rank": 44,
      "region": "",
      "score": 64,
      "screenshots": [],
@@ -234307,7 +234178,7 @@
      "id": 7819,
      "imageUrl": "https://www.google.com/s2/favicons?domain=standardebooks.org&sz=128",
      "name": "lazarenkod/fluent-books-catalog",
-     "rank": 185,
+     "rank": 186,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -234380,7 +234251,7 @@
      "id": 7826,
      "imageUrl": "https://www.google.com/s2/favicons?domain=localhost.cc&sz=128",
      "name": "localhost-cc/Freedomain",
-     "rank": 120,
+     "rank": 121,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -234457,7 +234328,7 @@
      "id": 7932,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "woodjamesley-cyber/streamline",
-     "rank": 181,
+     "rank": 182,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -234534,7 +234405,7 @@
      "id": 7934,
      "imageUrl": "",
      "name": "projectatomai/textley",
-     "rank": 138,
+     "rank": 139,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -234611,7 +234482,7 @@
      "id": 7938,
      "imageUrl": "",
      "name": "projectatomai/voxley",
-     "rank": 140,
+     "rank": 141,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -234688,7 +234559,7 @@
      "id": 7941,
      "imageUrl": "",
      "name": "projectatomai/pulsecanvas",
-     "rank": 119,
+     "rank": 120,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -234765,7 +234636,7 @@
      "id": 7944,
      "imageUrl": "https://opentalon.ai/favicon.ico",
      "name": "projectatomai/opentalon",
-     "rank": 70,
+     "rank": 71,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -234842,7 +234713,7 @@
      "id": 7946,
      "imageUrl": "https://jotley.ai/favicon.ico",
      "name": "projectatomai/jotley",
-     "rank": 68,
+     "rank": 69,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -234919,7 +234790,7 @@
      "id": 7948,
      "imageUrl": "",
      "name": "projectatomai/jobley",
-     "rank": 139,
+     "rank": 140,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -234996,7 +234867,7 @@
      "id": 7950,
      "imageUrl": "https://www.google.com/s2/favicons?domain=inkspring.ai&sz=128",
      "name": "projectatomai/inkspring",
-     "rank": 102,
+     "rank": 103,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -235073,7 +234944,7 @@
      "id": 7952,
      "imageUrl": "https://glimmertoday.com/favicon.ico",
      "name": "projectatomai/glimmer",
-     "rank": 103,
+     "rank": 104,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -235150,7 +235021,7 @@
      "id": 7955,
      "imageUrl": "",
      "name": "projectatomai/bucksley",
-     "rank": 141,
+     "rank": 142,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -235227,7 +235098,7 @@
      "id": 8092,
      "imageUrl": "https://database.lichess.org/favicon.ico",
      "name": "victorsotofr/open-chess-trainer",
-     "rank": 173,
+     "rank": 174,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -235292,7 +235163,7 @@
      "id": 8105,
      "imageUrl": "https://nezrkaan.com/favicon.ico",
      "name": "Archive — Nezr Kaan",
-     "rank": 263,
+     "rank": 264,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235357,7 +235228,7 @@
      "id": 8106,
      "imageUrl": "https://nezrkaan.com/favicon.ico",
      "name": "Urban Symphony — Field Notes by Nezr Kaan",
-     "rank": 264,
+     "rank": 265,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235422,7 +235293,7 @@
      "id": 8122,
      "imageUrl": "https://earth.google.com/favicon.ico",
      "name": "Earth Versions – Google Earth",
-     "rank": 265,
+     "rank": 266,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235487,7 +235358,7 @@
      "id": 8128,
      "imageUrl": "https://www.openstreetmap.org/favicon.ico",
      "name": "OpenStreetMap",
-     "rank": 266,
+     "rank": 267,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235552,7 +235423,7 @@
      "id": 8131,
      "imageUrl": "https://yandex.com/favicon.ico",
      "name": "Yandex Maps",
-     "rank": 223,
+     "rank": 224,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -235613,7 +235484,7 @@
      "id": 8136,
      "imageUrl": "https://map.baidu.com/favicon.ico",
      "name": "百度地图",
-     "rank": 267,
+     "rank": 268,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235674,7 +235545,7 @@
      "id": 8140,
      "imageUrl": "https://www.amap.com/favicon.ico",
      "name": "高德地图",
-     "rank": 268,
+     "rank": 269,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235735,7 +235606,7 @@
      "id": 8143,
      "imageUrl": "https://map.qq.com/favicon.ico",
      "name": "腾讯地图",
-     "rank": 269,
+     "rank": 270,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235788,7 +235659,7 @@
      "id": 8146,
      "imageUrl": "https://map.kakao.com/favicon.ico",
      "name": "카카오맵",
-     "rank": 270,
+     "rank": 271,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235853,7 +235724,7 @@
      "id": 8153,
      "imageUrl": "https://mapy.com/favicon.ico",
      "name": "Mapy.com",
-     "rank": 271,
+     "rank": 272,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235918,7 +235789,7 @@
      "id": 8170,
      "imageUrl": "https://www.google.com/s2/favicons?domain=overpass-turbo.eu&sz=128",
      "name": "overpass turbo",
-     "rank": 272,
+     "rank": 273,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -235983,7 +235854,7 @@
      "id": 8174,
      "imageUrl": "https://peakvisor.com/favicon.ico",
      "name": "PeakVisor: 3D Mountain Maps & Peak Identification",
-     "rank": 273,
+     "rank": 274,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236048,7 +235919,7 @@
      "id": 8183,
      "imageUrl": "",
      "name": "Coordinate Converter – Polar Geospatial Center",
-     "rank": 384,
+     "rank": 385,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -236125,7 +235996,7 @@
      "id": 8184,
      "imageUrl": "https://www.google.com/s2/favicons?domain=chrome.google.com&sz=128",
      "name": "MapSwitcher",
-     "rank": 393,
+     "rank": 394,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236194,7 +236065,7 @@
      "id": 8186,
      "imageUrl": "https://browser.dataspace.copernicus.eu/favicon.ico",
      "name": "Copernicus Browser",
-     "rank": 216,
+     "rank": 217,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -236259,7 +236130,7 @@
      "id": 8187,
      "imageUrl": "https://www.google.com/s2/favicons?domain=livingatlas.arcgis.com&sz=128",
      "name": "World Imagery Wayback",
-     "rank": 274,
+     "rank": 275,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236324,7 +236195,7 @@
      "id": 8191,
      "imageUrl": "https://play.google.com/favicon.ico",
      "name": "Zoom Earth | Weather Map & Hurricane Tracker",
-     "rank": 275,
+     "rank": 276,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236389,7 +236260,7 @@
      "id": 8193,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.usgs.gov&sz=128",
      "name": "EarthExplorer",
-     "rank": 373,
+     "rank": 374,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236454,7 +236325,7 @@
      "id": 8194,
      "imageUrl": "https://access.earthdata.nasa.gov/favicon.ico",
      "name": "Earthdata Search",
-     "rank": 276,
+     "rank": 277,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236519,7 +236390,7 @@
      "id": 8196,
      "imageUrl": "https://www.esa.int/favicon.ico",
      "name": "Earth Online",
-     "rank": 277,
+     "rank": 278,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236584,7 +236455,7 @@
      "id": 8199,
      "imageUrl": "https://rammb-slider.cira.colostate.edu/favicon.ico",
      "name": "RAMMB/CIRA SLIDER: Satellite Loop Interactive Data Explorer in Real-time with GO",
-     "rank": 278,
+     "rank": 279,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236649,7 +236520,7 @@
      "id": 8201,
      "imageUrl": "https://www.google.com/s2/favicons?domain=umbra.space&sz=128",
      "name": "We Know Space • Umbra",
-     "rank": 279,
+     "rank": 280,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236714,7 +236585,7 @@
      "id": 8203,
      "imageUrl": "https://apollomapping.com/favicon.ico",
      "name": "Apollo Mapping | The Image Hunters",
-     "rank": 280,
+     "rank": 281,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236779,7 +236650,7 @@
      "id": 8204,
      "imageUrl": "https://www.google.com/s2/favicons?domain=earthengine.google.com&sz=128",
      "name": "Google Earth Engine",
-     "rank": 281,
+     "rank": 282,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236844,7 +236715,7 @@
      "id": 8205,
      "imageUrl": "https://firms.modaps.eosdis.nasa.gov/favicon.ico",
      "name": "NASA | LANCE | FIRMS",
-     "rank": 282,
+     "rank": 283,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236909,7 +236780,7 @@
      "id": 8209,
      "imageUrl": "https://www.suncalc.org/favicon.ico",
      "name": "SunCalc - sunrise, sunset, shadow length, solar eclipse, sun position, sun phase",
-     "rank": 283,
+     "rank": 284,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -236974,7 +236845,7 @@
      "id": 8211,
      "imageUrl": "https://www.mooncalc.org/favicon.ico",
      "name": "MoonCalc - moon phase, lunar eclipse, moon position, lunar calendar, moon calcul",
-     "rank": 284,
+     "rank": 285,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237116,7 +236987,7 @@
      "id": 8215,
      "imageUrl": "https://www.google.com/s2/favicons?domain=praytimes.org&sz=128",
      "name": "Pray Times!",
-     "rank": 285,
+     "rank": 286,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237181,7 +237052,7 @@
      "id": 8216,
      "imageUrl": "https://www.timeanddate.com/favicon.ico",
      "name": "timeanddate.com",
-     "rank": 286,
+     "rank": 287,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237246,7 +237117,7 @@
      "id": 8220,
      "imageUrl": "https://www.ogimet.com/favicon.ico",
      "name": "Entrada de Ogimet",
-     "rank": 287,
+     "rank": 288,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237311,7 +237182,7 @@
      "id": 8224,
      "imageUrl": "http://www.openstreetmap.org/favicon.ico",
      "name": "Windy: Wind map & weather forecast",
-     "rank": 288,
+     "rank": 289,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237376,7 +237247,7 @@
      "id": 8225,
      "imageUrl": "https://www.bing.com/favicon.ico",
      "name": "Search - Microsoft Bing",
-     "rank": 289,
+     "rank": 290,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237437,7 +237308,7 @@
      "id": 8228,
      "imageUrl": "",
      "name": "百度一下，你就知道",
-     "rank": 385,
+     "rank": 386,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -237502,7 +237373,7 @@
      "id": 8231,
      "imageUrl": "https://www.mojeek.com/favicon.ico",
      "name": "Mojeek",
-     "rank": 290,
+     "rank": 291,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237579,7 +237450,7 @@
      "id": 8235,
      "imageUrl": "https://pypi.org/favicon.ico",
      "name": "Instagram Location Search",
-     "rank": 390,
+     "rank": 391,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -237644,7 +237515,7 @@
      "id": 8240,
      "imageUrl": "https://www.google.com/s2/favicons?domain=mattw.io&sz=128",
      "name": "MW Metadata",
-     "rank": 291,
+     "rank": 292,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237709,7 +237580,7 @@
      "id": 8242,
      "imageUrl": "https://www.google.com/s2/favicons?domain=mattw.io&sz=128",
      "name": "Channel Search - Discover Geo-tagged Videos - MW Geofind",
-     "rank": 292,
+     "rank": 293,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237778,7 +237649,7 @@
      "id": 8243,
      "imageUrl": "https://www.google.com/s2/favicons?domain=values.snap.com&sz=128",
      "name": "Snap Map",
-     "rank": 224,
+     "rank": 225,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -237843,7 +237714,7 @@
      "id": 8244,
      "imageUrl": "https://www.strava.com/favicon.ico",
      "name": "Strava's Global Heatmap",
-     "rank": 293,
+     "rank": 294,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237908,7 +237779,7 @@
      "id": 8246,
      "imageUrl": "https://www.google.com/s2/favicons?domain=openmeasures.io&sz=128",
      "name": "Open Measures",
-     "rank": 294,
+     "rank": 295,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -237973,7 +237844,7 @@
      "id": 8247,
      "imageUrl": "https://www.skopenow.com/favicon.ico",
      "name": "Skopenow",
-     "rank": 295,
+     "rank": 296,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238038,7 +237909,7 @@
      "id": 8248,
      "imageUrl": "https://techaro.lol/favicon.ico",
      "name": "Making sure you're not a bot!",
-     "rank": 296,
+     "rank": 297,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238192,7 +238063,7 @@
      "id": 8257,
      "imageUrl": "",
      "name": "Blackbird",
-     "rank": 106,
+     "rank": 107,
      "region": "",
      "score": 59,
      "screenshots": [],
@@ -238269,7 +238140,7 @@
      "id": 8258,
      "imageUrl": "https://www.google.com/s2/favicons?domain=repl.it&sz=128",
      "name": "Social Analyzer",
-     "rank": 44,
+     "rank": 45,
      "region": "",
      "score": 64,
      "screenshots": [],
@@ -238334,7 +238205,7 @@
      "id": 8260,
      "imageUrl": "",
      "name": "Name Variant Search",
-     "rank": 386,
+     "rank": 387,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -238399,7 +238270,7 @@
      "id": 8262,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.idcrawl.com&sz=128",
      "name": "IDCrawl",
-     "rank": 297,
+     "rank": 298,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238553,7 +238424,7 @@
      "id": 8265,
      "imageUrl": "",
      "name": "Holehe",
-     "rank": 391,
+     "rank": 392,
      "region": "",
      "score": 37,
      "screenshots": [],
@@ -238618,7 +238489,7 @@
      "id": 8266,
      "imageUrl": "https://hunter.io/favicon.ico",
      "name": "Find email addresses and send cold emails • Hunter",
-     "rank": 298,
+     "rank": 299,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238683,7 +238554,7 @@
      "id": 8270,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.truecaller.com&sz=128",
      "name": "Truecaller – Identify Unknown Callers & Block Spam Calls",
-     "rank": 299,
+     "rank": 300,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238748,7 +238619,7 @@
      "id": 8271,
      "imageUrl": "https://www.hitta.se/favicon.ico",
      "name": "Hitta.se | Privatpersoner och Företag i Sverige",
-     "rank": 300,
+     "rank": 301,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238813,7 +238684,7 @@
      "id": 8273,
      "imageUrl": "https://pimeyes.com/favicon.ico",
      "name": "PimEyes: Face Recognition Search Engine and Reverse Image Search",
-     "rank": 301,
+     "rank": 302,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238878,7 +238749,7 @@
      "id": 8275,
      "imageUrl": "https://search4faces.com/favicon.ico",
      "name": "search4faces: поисковая система обратного поиска и распознования фотографий",
-     "rank": 302,
+     "rank": 303,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -238943,7 +238814,7 @@
      "id": 8276,
      "imageUrl": "https://facecomparison.toolpie.com/favicon.ico",
      "name": "Face Comparison / Face Similarity Test Online",
-     "rank": 303,
+     "rank": 304,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239008,7 +238879,7 @@
      "id": 8278,
      "imageUrl": "https://www.bing.com/favicon.ico",
      "name": "Free Visual Search Tool | Bing Visual Search",
-     "rank": 375,
+     "rank": 376,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239073,7 +238944,7 @@
      "id": 8281,
      "imageUrl": "https://reverseimage.app/favicon.ico",
      "name": "Reverse Image Search Anywhere — Free Browser Extension",
-     "rank": 304,
+     "rank": 305,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239138,7 +239009,7 @@
      "id": 8282,
      "imageUrl": "https://29a.ch/favicon.ico",
      "name": "Forensically, free online photo forensics tools - 29a.ch",
-     "rank": 305,
+     "rank": 306,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239203,7 +239074,7 @@
      "id": 8286,
      "imageUrl": "https://www.google.com/s2/favicons?domain=verify.contentauthenticity.org&sz=128",
      "name": "Content Credentials",
-     "rank": 306,
+     "rank": 307,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239268,7 +239139,7 @@
      "id": 8287,
      "imageUrl": "https://www.google.com/s2/favicons?domain=hivemoderation.com&sz=128",
      "name": "AI-Generated Content Detection | Hive",
-     "rank": 307,
+     "rank": 308,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239333,7 +239204,7 @@
      "id": 8289,
      "imageUrl": "https://sightengine.com/favicon.ico",
      "name": "AI Image Detector. Detect AI-Generated Images",
-     "rank": 308,
+     "rank": 309,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239402,7 +239273,7 @@
      "id": 8290,
      "imageUrl": "https://www.google.com/s2/favicons?domain=chromewebstore.google.com&sz=128",
      "name": "Fake news debunker InVID WeVerify VeraAI - Chrome Web Store",
-     "rank": 218,
+     "rank": 219,
      "region": "",
      "score": 43,
      "screenshots": [],
@@ -239467,7 +239338,7 @@
      "id": 8294,
      "imageUrl": "https://vi.microsoft.com/favicon.ico",
      "name": "Microsoft Azure AI Video Indexer - Unlock Video Insights",
-     "rank": 309,
+     "rank": 310,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239532,7 +239403,7 @@
      "id": 8296,
      "imageUrl": "https://ffmpeg.org/favicon.ico",
      "name": "ffprobe Documentation",
-     "rank": 310,
+     "rank": 311,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239597,7 +239468,7 @@
      "id": 8297,
      "imageUrl": "https://www.audacityteam.org/favicon.ico",
      "name": "Audacity | Free, Open Source Audio Editor and Recorder",
-     "rank": 311,
+     "rank": 312,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239662,7 +239533,7 @@
      "id": 8298,
      "imageUrl": "https://www.sonicvisualiser.org/favicon.ico",
      "name": "Sonic Visualiser",
-     "rank": 312,
+     "rank": 313,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239727,7 +239598,7 @@
      "id": 8300,
      "imageUrl": "https://www.google.com/s2/favicons?domain=friture.org&sz=128",
      "name": "Friture",
-     "rank": 313,
+     "rank": 314,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239804,7 +239675,7 @@
      "id": 8301,
      "imageUrl": "http://www.youtube.com/favicon.ico",
      "name": "Open ENF",
-     "rank": 394,
+     "rank": 395,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -239881,7 +239752,7 @@
      "id": 8302,
      "imageUrl": "https://galenreich.github.io/favicon.ico",
      "name": "ENF Fingerprinting Tool",
-     "rank": 396,
+     "rank": 397,
      "region": "",
      "score": 32,
      "screenshots": [],
@@ -240023,7 +239894,7 @@
      "id": 8304,
      "imageUrl": "https://www.google.com/s2/favicons?domain=birdnet.cornell.edu&sz=128",
      "name": "BirdNET Demo",
-     "rank": 314,
+     "rank": 315,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240088,7 +239959,7 @@
      "id": 8306,
      "imageUrl": "https://www.google.com/s2/favicons?domain=help.inaturalist.org&sz=128",
      "name": "A Community for Naturalists · iNaturalist",
-     "rank": 315,
+     "rank": 316,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240153,7 +240024,7 @@
      "id": 8307,
      "imageUrl": "https://freesound.org/favicon.ico",
      "name": "Freesound",
-     "rank": 316,
+     "rank": 317,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240230,7 +240101,7 @@
      "id": 8308,
      "imageUrl": "",
      "name": "Demucs",
-     "rank": 108,
+     "rank": 109,
      "region": "",
      "score": 59,
      "screenshots": [],
@@ -240307,7 +240178,7 @@
      "id": 8309,
      "imageUrl": "",
      "name": "Spleeter",
-     "rank": 107,
+     "rank": 108,
      "region": "",
      "score": 59,
      "screenshots": [],
@@ -240384,7 +240255,7 @@
      "id": 8311,
      "imageUrl": "https://openai.com/favicon.ico",
      "name": "Whisper (OpenAI)",
-     "rank": 125,
+     "rank": 126,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -240465,7 +240336,7 @@
      "id": 8313,
      "imageUrl": "https://www.google.com/s2/favicons?domain=apps.apple.com&sz=128",
      "name": "Song Finder: What Is This Song? Identify Any Song, Even Cover Songs | AHA Music",
-     "rank": 317,
+     "rank": 318,
      "region": "",
      "score": 35,
      "screenshots": [
@@ -240534,7 +240405,7 @@
      "id": 8314,
      "imageUrl": "https://www.google.com/s2/favicons?domain=archive.mpi.nl&sz=128",
      "name": "ELAN | The Language Archive",
-     "rank": 318,
+     "rank": 319,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240599,7 +240470,7 @@
      "id": 8315,
      "imageUrl": "https://opencorporates.com/favicon.ico",
      "name": "OpenCorporates",
-     "rank": 319,
+     "rank": 320,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240664,7 +240535,7 @@
      "id": 8316,
      "imageUrl": "https://www.google.com/s2/favicons?domain=find-and-update.company-information.service.gov.uk&sz=128",
      "name": "Search the register - Find and update company information - GOV.UK",
-     "rank": 320,
+     "rank": 321,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240729,7 +240600,7 @@
      "id": 8317,
      "imageUrl": "https://www.northdata.com/favicon.ico",
      "name": "North Data Smart Research",
-     "rank": 321,
+     "rank": 322,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240794,7 +240665,7 @@
      "id": 8323,
      "imageUrl": "https://offshoreleaks.icij.org/favicon.ico",
      "name": "ICIJ Offshore Leaks Database",
-     "rank": 322,
+     "rank": 323,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240859,7 +240730,7 @@
      "id": 8325,
      "imageUrl": "https://comtrade.un.org/favicon.ico",
      "name": "UN Comtrade",
-     "rank": 323,
+     "rank": 324,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -240924,7 +240795,7 @@
      "id": 8326,
      "imageUrl": "",
      "name": "Open Supply Hub: Map the World's Supply Chains, Together",
-     "rank": 387,
+     "rank": 388,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -240989,7 +240860,7 @@
      "id": 8328,
      "imageUrl": "https://www.find-tender.service.gov.uk/favicon.ico",
      "name": "Find a Tender",
-     "rank": 324,
+     "rank": 325,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241054,7 +240925,7 @@
      "id": 8329,
      "imageUrl": "https://www.google.com/s2/favicons?domain=transparency-register.europa.eu&sz=128",
      "name": "Home - Transparency register - European Union",
-     "rank": 325,
+     "rank": 326,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241119,7 +240990,7 @@
      "id": 8330,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.lobbyfacts.eu&sz=128",
      "name": "Search | lobbyfacts",
-     "rank": 326,
+     "rank": 327,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241184,7 +241055,7 @@
      "id": 8331,
      "imageUrl": "https://enable-javascript.com/favicon.ico",
      "name": "Campaign finance data | FEC",
-     "rank": 327,
+     "rank": 328,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241249,7 +241120,7 @@
      "id": 8332,
      "imageUrl": "https://search.electoralcommission.org.uk/favicon.ico",
      "name": "Search - The Electoral Commission",
-     "rank": 328,
+     "rank": 329,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241314,7 +241185,7 @@
      "id": 8333,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.propublica.org&sz=128",
      "name": "Nonprofit Explorer - ProPublica",
-     "rank": 329,
+     "rank": 330,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241379,7 +241250,7 @@
      "id": 8334,
      "imageUrl": "https://www.google.com/s2/favicons?domain=register-of-charities.charitycommission.gov.uk&sz=128",
      "name": "About the register of charities",
-     "rank": 376,
+     "rank": 377,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241444,7 +241315,7 @@
      "id": 8335,
      "imageUrl": "https://www.thegazette.co.uk/favicon.ico",
      "name": "Homepage | The Gazette",
-     "rank": 330,
+     "rank": 331,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241509,7 +241380,7 @@
      "id": 8336,
      "imageUrl": "https://www.opensanctions.org/favicon.ico",
      "name": "OpenSanctions: The open database of sanctions, PEPs and watchlists",
-     "rank": 331,
+     "rank": 332,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241574,7 +241445,7 @@
      "id": 8337,
      "imageUrl": "",
      "name": "United Nations Security Council Consolidated List | Security Council",
-     "rank": 388,
+     "rank": 389,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -241627,7 +241498,7 @@
      "id": 8338,
      "imageUrl": "https://www.google.com/s2/favicons?domain=rupep.org&sz=128",
      "name": "PEP: Открытая база данных <span>политически значимых лиц</span> России, Беларуси",
-     "rank": 332,
+     "rank": 333,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241692,7 +241563,7 @@
      "id": 8339,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.courtlistener.com&sz=128",
      "name": "Non-Profit Free Legal Search Engine and Alert System – CourtListener.com",
-     "rank": 333,
+     "rank": 334,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241757,7 +241628,7 @@
      "id": 8340,
      "imageUrl": "https://www.google.com/s2/favicons?domain=pacer.uscourts.gov&sz=128",
      "name": "Public Access to Court Electronic Records | PACER: Federal Court Records",
-     "rank": 334,
+     "rank": 335,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241822,7 +241693,7 @@
      "id": 8341,
      "imageUrl": "https://www.nationalarchives.gov.uk/favicon.ico",
      "name": "Find Case Law - The National Archives",
-     "rank": 335,
+     "rank": 336,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241887,7 +241758,7 @@
      "id": 8345,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.interpol.int&sz=128",
      "name": "INTERPOL",
-     "rank": 336,
+     "rank": 337,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -241952,7 +241823,7 @@
      "id": 8346,
      "imageUrl": "https://eumostwanted.eu/favicon.ico",
      "name": "EU Most Wanted - Help us find them",
-     "rank": 337,
+     "rank": 338,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242021,7 +241892,7 @@
      "id": 8351,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.oklink.com&sz=128",
      "name": "OKLink",
-     "rank": 225,
+     "rank": 226,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -242086,7 +241957,7 @@
      "id": 8353,
      "imageUrl": "https://metasleuth.io/favicon.ico",
      "name": "MetaSleuth | Crypto Tracking and Investigation Platform",
-     "rank": 338,
+     "rank": 339,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242151,7 +242022,7 @@
      "id": 8355,
      "imageUrl": "https://app.ens.domains/favicon.ico",
      "name": "ENS App",
-     "rank": 339,
+     "rank": 340,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242216,7 +242087,7 @@
      "id": 8357,
      "imageUrl": "https://www.chainalysis.com/favicon.ico",
      "name": "The Blockchain Data Platform - Chainalysis",
-     "rank": 340,
+     "rank": 341,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242281,7 +242152,7 @@
      "id": 8361,
      "imageUrl": "https://www.google.com/s2/favicons?domain=opensky-network.org&sz=128",
      "name": "OpenSky",
-     "rank": 341,
+     "rank": 342,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242350,7 +242221,7 @@
      "id": 8362,
      "imageUrl": "https://app.airframes.io/favicon.ico",
      "name": "Airframes",
-     "rank": 226,
+     "rank": 227,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -242415,7 +242286,7 @@
      "id": 8364,
      "imageUrl": "https://registry.faa.gov/favicon.ico",
      "name": "Aircraft Inquiry",
-     "rank": 342,
+     "rank": 343,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242480,7 +242351,7 @@
      "id": 8365,
      "imageUrl": "https://www.caa.co.uk/favicon.ico",
      "name": "Search the G-INFO aircraft register | UK Civil Aviation Authority",
-     "rank": 343,
+     "rank": 344,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242545,7 +242416,7 @@
      "id": 8368,
      "imageUrl": "https://www.n2yo.com/favicon.ico",
      "name": "LIVE REAL TIME SATELLITE TRACKING AND PREDICTIONS",
-     "rank": 344,
+     "rank": 345,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242610,7 +242481,7 @@
      "id": 8370,
      "imageUrl": "https://www.chronotrains.com/favicon.ico",
      "name": "Europe Train Map & Travel Times | Chronotrains",
-     "rank": 345,
+     "rank": 346,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242675,7 +242546,7 @@
      "id": 8371,
      "imageUrl": "https://vpic.nhtsa.dot.gov/favicon.ico",
      "name": "Welcome to VIN Decoding :: provided by vPIC",
-     "rank": 374,
+     "rank": 375,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242744,7 +242615,7 @@
      "id": 8372,
      "imageUrl": "https://www.lprmaps.com/favicon.ico",
      "name": "LPR Maps",
-     "rank": 227,
+     "rank": 228,
      "region": "",
      "score": 39,
      "screenshots": [],
@@ -242809,7 +242680,7 @@
      "id": 8374,
      "imageUrl": "https://www.marinetraffic.com/favicon.ico",
      "name": "MarineTraffic: Global Ship Tracking Intelligence | AIS Marine Traffic",
-     "rank": 346,
+     "rank": 347,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242874,7 +242745,7 @@
      "id": 8375,
      "imageUrl": "https://www.vesselfinder.com/favicon.ico",
      "name": "Ship & Container Tracking - VesselFinder",
-     "rank": 347,
+     "rank": 348,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -242939,7 +242810,7 @@
      "id": 8377,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.skylight.global&sz=128",
      "name": "Skylight - Home",
-     "rank": 348,
+     "rank": 349,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243004,7 +242875,7 @@
      "id": 8378,
      "imageUrl": "https://www.equasis.org/favicon.ico",
      "name": "Equasis - HomePage",
-     "rank": 349,
+     "rank": 350,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243069,7 +242940,7 @@
      "id": 8379,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.navtex.net&sz=128",
      "name": "The Navtex Archive - www.navtex.net",
-     "rank": 371,
+     "rank": 372,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243134,7 +243005,7 @@
      "id": 8380,
      "imageUrl": "https://whois.domaintools.com/favicon.ico",
      "name": "Whois Lookup, Domain Availability & IP Search - DomainTools",
-     "rank": 350,
+     "rank": 351,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243199,7 +243070,7 @@
      "id": 8381,
      "imageUrl": "https://www.whoxy.com/favicon.ico",
      "name": "WHOIS API | WHOIS Lookup API | Domain WHOIS API",
-     "rank": 351,
+     "rank": 352,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243264,7 +243135,7 @@
      "id": 8382,
      "imageUrl": "https://dnsdumpster.com/favicon.ico",
      "name": "DNSDumpster - Find & lookup dns records for recon & research",
-     "rank": 352,
+     "rank": 353,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243329,7 +243200,7 @@
      "id": 8383,
      "imageUrl": "https://viewdns.info/favicon.ico",
      "name": "ViewDNS.info - Your trusted source for domain and IP intelligence!",
-     "rank": 353,
+     "rank": 354,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243394,7 +243265,7 @@
      "id": 8384,
      "imageUrl": "https://www.google.com/s2/favicons?domain=dnslytics.com&sz=128",
      "name": "Online investigation tool - Reverse IP, NS, MX, WHOIS and Search Tools",
-     "rank": 354,
+     "rank": 355,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243459,7 +243330,7 @@
      "id": 8385,
      "imageUrl": "https://www.google.com/s2/favicons?domain=host.io&sz=128",
      "name": "Domain Name Data - host.io",
-     "rank": 355,
+     "rank": 356,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243524,7 +243395,7 @@
      "id": 8386,
      "imageUrl": "https://www.google.com/s2/favicons?domain=www.punycoder.com&sz=128",
      "name": "Punycode Converter — Unicode to IDN Encoder & Decoder 🧰",
-     "rank": 356,
+     "rank": 357,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243593,7 +243464,7 @@
      "id": 8387,
      "imageUrl": "https://ip.thc.org/favicon.ico",
      "name": "IP.THC.ORG - Free Reverse DNS, Subdomain & CNAME Lookup Tool",
-     "rank": 219,
+     "rank": 220,
      "region": "",
      "score": 43,
      "screenshots": [],
@@ -243658,7 +243529,7 @@
      "id": 8389,
      "imageUrl": "https://publicwww.com/favicon.ico",
      "name": "Search Engine for Source Code - PublicWWW.com",
-     "rank": 357,
+     "rank": 358,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243723,7 +243594,7 @@
      "id": 8390,
      "imageUrl": "https://www.wappalyzer.com/favicon.ico",
      "name": "Find out what websites are built with - Wappalyzer",
-     "rank": 358,
+     "rank": 359,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243788,7 +243659,7 @@
      "id": 8391,
      "imageUrl": "https://www.google.com/s2/favicons?domain=whatcms.org&sz=128",
      "name": "Detect which CMS a site is using - What CMS?",
-     "rank": 359,
+     "rank": 360,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243853,7 +243724,7 @@
      "id": 8393,
      "imageUrl": "",
      "name": "Information Laundromat",
-     "rank": 389,
+     "rank": 390,
      "region": "",
      "score": 30,
      "screenshots": [],
@@ -243918,7 +243789,7 @@
      "id": 8394,
      "imageUrl": "https://ipinfo.io/favicon.ico",
      "name": "IP Data Intelligence for Developers & Enterprises | IPinfo",
-     "rank": 360,
+     "rank": 361,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -243983,7 +243854,7 @@
      "id": 8396,
      "imageUrl": "https://www.ripe.net/favicon.ico",
      "name": "RIPEstat",
-     "rank": 361,
+     "rank": 362,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -244048,7 +243919,7 @@
      "id": 8398,
      "imageUrl": "https://en.fofa.info/favicon.ico",
      "name": "FOFA Search Engine",
-     "rank": 362,
+     "rank": 363,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -244113,7 +243984,7 @@
      "id": 8399,
      "imageUrl": "https://www.onyphe.com/favicon.ico",
      "name": "Big Data For Cyber Defense | ONYPHE",
-     "rank": 372,
+     "rank": 373,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -244190,7 +244061,7 @@
      "id": 8473,
      "imageUrl": "",
      "name": "freudianAngel/jellyfinRedirect",
-     "rank": 206,
+     "rank": 207,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -244267,7 +244138,7 @@
      "id": 8478,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "zezoy662-source/ZOZ",
-     "rank": 169,
+     "rank": 170,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -244344,7 +244215,7 @@
      "id": 8483,
      "imageUrl": "https://www.google.com/s2/favicons?domain=shielddeskhq.com&sz=128",
      "name": "Minhajul-Mahib/ShieldDesk",
-     "rank": 152,
+     "rank": 153,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -244421,7 +244292,7 @@
      "id": 8484,
      "imageUrl": "https://lxc.kmerhosting.com/favicon.ico",
      "name": "toscani-tenekeu/boukarou",
-     "rank": 65,
+     "rank": 66,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -244498,7 +244369,7 @@
      "id": 8490,
      "imageUrl": "https://www.wireguard.com/favicon.ico",
      "name": "HugoFiermein/freebsd-amneziawg-setup",
-     "rank": 151,
+     "rank": 152,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -244575,7 +244446,7 @@
      "id": 8496,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "cristianazelaya/recovered-pages",
-     "rank": 75,
+     "rank": 76,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -244652,7 +244523,7 @@
      "id": 8497,
      "imageUrl": "https://commons.wikimedia.org/favicon.ico",
      "name": "Download the latest release",
-     "rank": 47,
+     "rank": 48,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -244717,7 +244588,7 @@
      "id": 8501,
      "imageUrl": "https://www.rijksmuseum.nl/favicon.ico",
      "name": "Data - Rijksmuseum",
-     "rank": 363,
+     "rank": 364,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -244782,7 +244653,7 @@
      "id": 8504,
      "imageUrl": "https://creativecommons.org/favicon.ico",
      "name": "Open Access | Cleveland Museum of Art",
-     "rank": 364,
+     "rank": 365,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -244859,7 +244730,7 @@
      "id": 8601,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "slickszz1-dot/the-wedding-date",
-     "rank": 172,
+     "rank": 173,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -245757,7 +245628,7 @@
      "id": 8821,
      "imageUrl": "https://falconeye.osintph.info/favicon.ico",
      "name": "osintph/falconeye",
-     "rank": 38,
+     "rank": 39,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -245822,7 +245693,7 @@
      "id": 8825,
      "imageUrl": "https://www.google.com/s2/favicons?domain=pyo.dev&sz=128",
      "name": "thedev.id | Free subdomains for developers | upset.dev",
-     "rank": 365,
+     "rank": 366,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -245899,7 +245770,7 @@
      "id": 8862,
      "imageUrl": "https://wangchenyu.com/favicon.ico",
      "name": "iwangchenyu/acme-client",
-     "rank": 197,
+     "rank": 198,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -245976,7 +245847,7 @@
      "id": 8868,
      "imageUrl": "",
      "name": "huacao59109/cloudflare-free-site",
-     "rank": 211,
+     "rank": 212,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -246118,7 +245989,7 @@
      "id": 8986,
      "imageUrl": "",
      "name": "kingrudboy999/streamverse",
-     "rank": 203,
+     "rank": 204,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -246195,7 +246066,7 @@
      "id": 8992,
      "imageUrl": "https://runcabin.com/favicon.ico",
      "name": "RYAN-RC/runcabin-mcp",
-     "rank": 174,
+     "rank": 175,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -246662,7 +246533,7 @@
      "id": 9031,
      "imageUrl": "",
      "name": "rezearcher/greyridge-x402-tools",
-     "rank": 132,
+     "rank": 133,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -246739,7 +246610,7 @@
      "id": 9034,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "radhadev-official/T001-NETW01-Domain2IP",
-     "rank": 175,
+     "rank": 176,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -246816,7 +246687,7 @@
      "id": 9040,
      "imageUrl": "https://www.google.com/s2/favicons?domain=ieeexplore.ieee.org&sz=128",
      "name": "PrasannaPulakurthi/SPM",
-     "rank": 61,
+     "rank": 62,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -246893,7 +246764,7 @@
      "id": 9045,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "EternityForest/Free-SFX",
-     "rank": 176,
+     "rank": 177,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -246970,7 +246841,7 @@
      "id": 9046,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "dreamplantgaurav-alt/Test-29Nov",
-     "rank": 177,
+     "rank": 178,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -247047,7 +246918,7 @@
      "id": 9047,
      "imageUrl": "https://developers.cloudflare.com/favicon.ico",
      "name": "adv247/ZeroToHero",
-     "rank": 73,
+     "rank": 74,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -247124,7 +246995,7 @@
      "id": 9052,
      "imageUrl": "https://rubygems.org/favicon.ico",
      "name": "fnando/email_data",
-     "rank": 36,
+     "rank": 37,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -247201,7 +247072,7 @@
      "id": 9072,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ouyushan/opendesk-free",
-     "rank": 178,
+     "rank": 179,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -247278,7 +247149,7 @@
      "id": 9195,
      "imageUrl": "https://www.escrow.com/favicon.ico",
      "name": "fguinez/domain-parking-page",
-     "rank": 87,
+     "rank": 88,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -247355,7 +247226,7 @@
      "id": 9205,
      "imageUrl": "",
      "name": "MathCat0000/personal-finance-app-modulare",
-     "rank": 205,
+     "rank": 206,
      "region": "",
      "score": 47,
      "screenshots": [],
@@ -247432,7 +247303,7 @@
      "id": 9213,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "sblattj/domainsweep",
-     "rank": 82,
+     "rank": 83,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -247509,7 +247380,7 @@
      "id": 9225,
      "imageUrl": "https://artists-in-residence.small-business-intelligence-mcp.workers.dev/favicon.ico",
      "name": "2016judea/artists-in-residence",
-     "rank": 163,
+     "rank": 164,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -247586,7 +247457,7 @@
      "id": 9241,
      "imageUrl": "https://mail.bansify.com/favicon.ico",
      "name": "Bansify/mail",
-     "rank": 79,
+     "rank": 80,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -247663,7 +247534,7 @@
      "id": 9243,
      "imageUrl": "https://aishengchang.com/favicon.ico",
      "name": "shengchang-dev/shengchang-dev.github.io",
-     "rank": 180,
+     "rank": 181,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -247740,7 +247611,7 @@
      "id": 9369,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Robj1925/free-sfx-library",
-     "rank": 40,
+     "rank": 41,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -247817,7 +247688,7 @@
      "id": 9440,
      "imageUrl": "https://roy-elia.github.io/favicon.ico",
      "name": "roy-elia/corner-of-the-internet",
-     "rank": 164,
+     "rank": 165,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -247894,7 +247765,7 @@
      "id": 9441,
      "imageUrl": "",
      "name": "sergioSHKLR/nametag",
-     "rank": 131,
+     "rank": 132,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -247971,7 +247842,7 @@
      "id": 9442,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ansh1325/OutboundOS",
-     "rank": 49,
+     "rank": 50,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -248048,7 +247919,7 @@
      "id": 9445,
      "imageUrl": "https://games.zuujis.com/favicon.ico",
      "name": "zuujis-cc0/free-game-assets",
-     "rank": 149,
+     "rank": 150,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -248125,7 +247996,7 @@
      "id": 9551,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "JCarpe315/Slavery-Today-2026",
-     "rank": 166,
+     "rank": 167,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -248202,7 +248073,7 @@
      "id": 9552,
      "imageUrl": "",
      "name": "PHCSJC/sing-gfwlist",
-     "rank": 129,
+     "rank": 130,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -248279,7 +248150,7 @@
      "id": 9722,
      "imageUrl": "https://telegra.ph/favicon.ico",
      "name": "yuhanbae/domainscan-x402",
-     "rank": 96,
+     "rank": 97,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -248356,7 +248227,7 @@
      "id": 9727,
      "imageUrl": "https://jesuslovestyler.com/favicon.ico",
      "name": "jesuslovestyler/Link-hub",
-     "rank": 56,
+     "rank": 57,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -248433,7 +248304,7 @@
      "id": 9730,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Late123/domain-compact-public",
-     "rank": 167,
+     "rank": 168,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -248510,7 +248381,7 @@
      "id": 9731,
      "imageUrl": "",
      "name": "prime-server/gamble-guard",
-     "rank": 117,
+     "rank": 118,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -248587,7 +248458,7 @@
      "id": 9734,
      "imageUrl": "https://apify.com/favicon.ico",
      "name": "N-Tien-L/b2b-domain-enricher-mcp-starter",
-     "rank": 168,
+     "rank": 169,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -248664,7 +248535,7 @@
      "id": 9738,
      "imageUrl": "",
      "name": "technehub-labs/dea-catalog-business-objects",
-     "rank": 116,
+     "rank": 117,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -248741,7 +248612,7 @@
      "id": 9742,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "iamarasheslami/freelibrary",
-     "rank": 60,
+     "rank": 61,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -248818,7 +248689,7 @@
      "id": 9816,
      "imageUrl": "https://my.dnshe.com/favicon.ico",
      "name": "Jasonhuosun/DNSHE-Free-Domain-Auto-Renewal-Tool",
-     "rank": 147,
+     "rank": 148,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -248895,7 +248766,7 @@
      "id": 9829,
      "imageUrl": "https://identity-breach-response.org/favicon.ico",
      "name": "Open-Agent-Utilities/breachwatch-api",
-     "rank": 91,
+     "rank": 92,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -248972,7 +248843,7 @@
      "id": 9831,
      "imageUrl": "https://www.linkedin.com/favicon.ico",
      "name": "Pretius/pretius-ords-cf-proxy",
-     "rank": 148,
+     "rank": 149,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -249049,7 +248920,7 @@
      "id": 9938,
      "imageUrl": "https://ctf.lavirent.com/favicon.ico",
      "name": "Steam Tracker",
-     "rank": 146,
+     "rank": 147,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -249126,7 +248997,7 @@
      "id": 10022,
      "imageUrl": "",
      "name": "14technologies/mailos",
-     "rank": 110,
+     "rank": 111,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -249203,7 +249074,7 @@
      "id": 10024,
      "imageUrl": "https://freescout.net/favicon.ico",
      "name": "yguerdat/freescout-multibrand",
-     "rank": 161,
+     "rank": 162,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -249280,7 +249151,7 @@
      "id": 10027,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "newbie029/skyes-whmcs-sitemap",
-     "rank": 71,
+     "rank": 72,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -249357,7 +249228,7 @@
      "id": 10029,
      "imageUrl": "https://agi.alignment.id/favicon.ico",
      "name": "AIignment/no-slip-vanishing-viscosity-limit-in-the-energy-norm",
-     "rank": 97,
+     "rank": 98,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -249434,7 +249305,7 @@
      "id": 10042,
      "imageUrl": "https://www.apple.com/favicon.ico",
      "name": "TheSolai/headhelp-stillpoint",
-     "rank": 162,
+     "rank": 163,
      "region": "",
      "score": 52,
      "screenshots": [],
@@ -249511,7 +249382,7 @@
      "id": 10043,
      "imageUrl": "https://gnn.tr/favicon.ico",
      "name": "BigDesigner/project-backorder",
-     "rank": 52,
+     "rank": 53,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -249588,7 +249459,7 @@
      "id": 10051,
      "imageUrl": "https://zen-browser.app/favicon.ico",
      "name": "Nelkit/zen-flow",
-     "rank": 145,
+     "rank": 146,
      "region": "",
      "score": 54,
      "screenshots": [],
@@ -249665,7 +249536,7 @@
      "id": 10061,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "FrankieMa77/Kyocera-FS1120D",
-     "rank": 59,
+     "rank": 60,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -249742,7 +249613,7 @@
      "id": 10068,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "anulum/circuit-core",
-     "rank": 77,
+     "rank": 78,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -249819,7 +249690,7 @@
      "id": 10070,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ai-in-practice-linkedin-project/logic-auditor",
-     "rank": 78,
+     "rank": 79,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -249896,7 +249767,7 @@
      "id": 10091,
      "imageUrl": "",
      "name": "roko-help/roko",
-     "rank": 115,
+     "rank": 116,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -249973,7 +249844,7 @@
      "id": 10190,
      "imageUrl": "https://www.google.com/s2/favicons?domain=contentum.com&sz=128",
      "name": "techfunder/contentum-check",
-     "rank": 92,
+     "rank": 93,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -250038,7 +249909,7 @@
      "id": 10199,
      "imageUrl": "https://www.python.org/favicon.ico",
      "name": "Python Releases for Windows | Python.org",
-     "rank": 366,
+     "rank": 367,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -250103,7 +249974,7 @@
      "id": 10206,
      "imageUrl": "https://www.inforu.co.il/favicon.ico",
      "name": "עמוד הבית - inforu - מערכת רב ערוצית לקשר עם לקוחות",
-     "rank": 367,
+     "rank": 368,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -250168,7 +250039,7 @@
      "id": 10211,
      "imageUrl": "https://www.twilio.com/favicon.ico",
      "name": "Conversational AI and APIs for SMS, Email, Voice | Twilio",
-     "rank": 368,
+     "rank": 369,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -250233,7 +250104,7 @@
      "id": 10213,
      "imageUrl": "https://sms4free.co.il/favicon.ico",
      "name": "מערכת שליחת SMS לעסקים | דיוור הודעות ללקוחות - SMS4FREE",
-     "rank": 369,
+     "rank": 370,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -250298,7 +250169,7 @@
      "id": 10218,
      "imageUrl": "https://vibrate.co.il/favicon.ico",
      "name": "Vibrate - פלטפורמת SMS ו-WhatsApp לעסקים בישראל",
-     "rank": 370,
+     "rank": 371,
      "region": "",
      "score": 35,
      "screenshots": [],
@@ -250375,7 +250246,7 @@
      "id": 10220,
      "imageUrl": "",
      "name": "Mrprince-star/MovieNest",
-     "rank": 135,
+     "rank": 136,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -250452,7 +250323,7 @@
      "id": 10226,
      "imageUrl": "https://my.dnshe.com/favicon.ico",
      "name": "Elsht666/DNSHE-Auto-COMPAT",
-     "rank": 42,
+     "rank": 43,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -250529,7 +250400,7 @@
      "id": 10231,
      "imageUrl": "https://fsi-languages.yojik.eu/favicon.ico",
      "name": "adu-yeboah/hunukasa",
-     "rank": 104,
+     "rank": 105,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -250606,7 +250477,7 @@
      "id": 10336,
      "imageUrl": "https://www.google.com/s2/favicons?domain=archive.ics.uci.edu&sz=128",
      "name": "isaiahvarghese/concrete-strength-ml",
-     "rank": 89,
+     "rank": 90,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -250683,7 +250554,7 @@
      "id": 10343,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Lohastur/Specforge",
-     "rank": 100,
+     "rank": 101,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -250760,7 +250631,7 @@
      "id": 11373,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "iddnjgd/hawk-host-vs-hostinger",
-     "rank": 67,
+     "rank": 68,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -250837,7 +250708,7 @@
      "id": 11827,
      "imageUrl": "",
      "name": "Linghui/awesome-A4",
-     "rank": 109,
+     "rank": 110,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -250914,7 +250785,7 @@
      "id": 12869,
      "imageUrl": "https://pymupdf.readthedocs.io/favicon.ico",
      "name": "ItsNoted/Reader-Discovery-Manager",
-     "rank": 30,
+     "rank": 31,
      "region": "",
      "score": 65,
      "screenshots": [],
@@ -250991,7 +250862,7 @@
      "id": 12873,
      "imageUrl": "https://apify.com/favicon.ico",
      "name": "tuan10208-prog/b2b-domain-lead-enricher-mcp",
-     "rank": 95,
+     "rank": 96,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -251068,7 +250939,7 @@
      "id": 12877,
      "imageUrl": "https://www.google.com/s2/favicons?domain=liberfree.org&sz=128",
      "name": "liberfree-org/liber",
-     "rank": 80,
+     "rank": 81,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -251145,7 +251016,7 @@
      "id": 12880,
      "imageUrl": "https://emailscore.uk/favicon.ico",
      "name": "markkirby125/email-score-uk-mcp",
-     "rank": 93,
+     "rank": 94,
      "region": "",
      "score": 60,
      "screenshots": [],
@@ -251222,7 +251093,7 @@
      "id": 14034,
      "imageUrl": "https://archimedesbox.com/favicon.ico",
      "name": "SimplyAustinYT/archimedes-gamedb",
-     "rank": 58,
+     "rank": 59,
      "region": "",
      "score": 62,
      "screenshots": [],
@@ -251299,7 +251170,7 @@
      "id": 15698,
      "imageUrl": "",
      "name": "generect/generect_mcp",
-     "rank": 112,
+     "rank": 113,
      "region": "",
      "score": 57,
      "screenshots": [],
@@ -251376,7 +251247,7 @@
      "id": 17016,
      "imageUrl": "",
      "name": "paklik1102/brioq_tools",
-     "rank": 128,
+     "rank": 129,
      "region": "",
      "score": 55,
      "screenshots": [],
@@ -251393,6 +251264,83 @@
      "warning": "",
      "auto": true,
      "publishedAt": "2026-12-30"
+    },
+    {
+     "access": "direct",
+     "builtinConfigName": "",
+     "builtinConfigUrl": "",
+     "description": "Free, open-source alternative to Samsung Frame TV's Art Mode subscription. Pulls public domain masterpieces from museum APIs (Met, Rijksmuseum, Art Institute of Chicago, Cleveland Museum of Art, Wikimedia Commons), processes them to 4K with metadata labels, and saves to USB. No API keys needed.适合想搭站又不想先花钱买域名的人。（英文介绍，可用浏览器自动翻译）",
+     "descriptionOriginal": "Free, open-source alternative to Samsung Frame TV's Art Mode subscription. Pulls public domain masterpieces from museum APIs (Met, Rijksmuseum, Art Institute of Chicago, Cleveland Museum of Art, Wikimedia Commons), processes them to 4K with metadata labels, and saves to USB. No API keys needed. Gallery-quality art for your Samsung Frame TV — powered by museum APIs, no subscription needed. Pulls public domain masterpieces from three museum APIs plus Wikimedia Commons (a gateway to the Louvre, Orsay, Prado, and dozens more), filters for landscape works by major artists, processes them to 4K with metadata labels, and outputs them ready to push to your Frame TV over the network (or load by USB). A free, open-source alternative to Samsung's $5.99/month Art Store subscription.",
+     "details": [
+      {
+       "label": "最近检查",
+       "value": "2027-01-01 通"
+      },
+      {
+       "label": "最近更新",
+       "value": "2027-01-01"
+      },
+      {
+       "label": "星标数",
+       "value": "15"
+      },
+      {
+       "label": "发布时间",
+       "value": "2026-03-30"
+      },
+      {
+       "label": "免费时长",
+       "value": "未公布"
+      },
+      {
+       "label": "能否续费",
+       "value": "未公布"
+      },
+      {
+       "label": "续费价格",
+       "value": "未公布"
+      },
+      {
+       "label": "能否进 CF",
+       "value": "未公布"
+      },
+      {
+       "label": "语言",
+       "value": "英文"
+      },
+      {
+       "label": "能否改中文",
+       "value": "未公布"
+      },
+      {
+       "label": "中文说明",
+       "value": "n-pillai/frame-art-server 是一个免费域名来源。Free, open-source alternative to Samsung Frame TV's Art Mode适合想搭站又不想先花钱买域名的人。"
+      },
+      {
+       "label": "免费档位",
+       "value": "未知（待核）"
+      }
+     ],
+     "id": 17416,
+     "imageUrl": "https://nisha-pillai.com/favicon.ico",
+     "name": "n-pillai/frame-art-server",
+     "rank": 30,
+     "region": "",
+     "score": 65,
+     "screenshots": [],
+     "section": "main",
+     "sourceUrl": "https://github.com/n-pillai/frame-art-server",
+     "summary": "Free, open-source alternative to Samsung Frame TV's Art Mode",
+     "tags": [
+      "自动收录"
+     ],
+     "url": "https://nisha-pillai.com/frame-art",
+     "usageKind": "",
+     "usageNote": "",
+     "verifiedAt": "2027-01-01",
+     "warning": "",
+     "auto": true,
+     "publishedAt": "2026-03-30"
     }
    ]
   },
@@ -251402,7 +251350,7 @@
     "count": 217,
     "lastAttemptAt": "2026-11-22T23:34:31.717Z",
     "lastNote": "共 12 条：11 条活跃、1 条已停更（Fission 约 2 年未更新，排最后）；CFYes/VPS789 当日刚更新，best-cf-ips 当日刚提交，均逐页核实。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "优选IP雷达",
     "slug": "cfip",
     "status": "idle"
@@ -251705,11 +251653,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -252691,11 +252639,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -254053,7 +254001,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -254232,11 +254180,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "发布时间",
@@ -262417,7 +262365,7 @@
       },
       {
        "label": "条数",
-       "value": "241"
+       "value": "229"
       },
       {
        "label": "免费档位",
@@ -264139,11 +264087,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -264200,11 +264148,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -264501,7 +264449,7 @@
       },
       {
        "label": "清单时间",
-       "value": "01-01 12:10"
+       "value": "01-01 12:40"
       },
       {
        "label": "信息来源",
@@ -264557,7 +264505,7 @@
       },
       {
        "label": "清单时间",
-       "value": "01-01 12:10"
+       "value": "01-01 12:40"
       },
       {
        "label": "信息来源",
@@ -264613,7 +264561,7 @@
       },
       {
        "label": "清单时间",
-       "value": "01-01 12:10"
+       "value": "01-01 12:40"
       },
       {
        "label": "信息来源",
@@ -264717,7 +264665,7 @@
       },
       {
        "label": "更新时间",
-       "value": "2027-01-01 12:35:54"
+       "value": "2027-01-01 12:46:05"
       },
       {
        "label": "更新频率",
@@ -264764,7 +264712,7 @@
     "count": 301,
     "lastAttemptAt": "2026-11-22T23:30:58.515Z",
     "lastNote": "2026-11-23 全网核实11条活源：free18(125)、ermaozi(318实数)、Eternity(201实数)、Au1rxx(约1500-2000)、ClashNodeFree(4142)、NoMoreWalls(约100-150)、freevpnkeys(约50-60)为新入；NodesFree今日拉取空白、85la与ClashFreeNode订阅文件未能渲染核实，三条已剔除；Pawdroid订阅实拉仅约20条与快照648口径不符，已如实标注并降级。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "节点订阅雷达",
     "slug": "node",
     "status": "idle"
@@ -265273,7 +265221,7 @@
       },
       {
        "label": "节点数",
-       "value": "116"
+       "value": "124"
       },
       {
        "label": "语言",
@@ -265684,7 +265632,7 @@
      "id": 2728,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "grisha-seleznev/free-vless-keys-russia",
-     "rank": 116,
+     "rank": 115,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -265737,7 +265685,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -265759,7 +265707,7 @@
      "id": 2733,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/hiddify-singbox-configs-ru",
-     "rank": 110,
+     "rank": 109,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -265812,7 +265760,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -265834,7 +265782,7 @@
      "id": 2737,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/happ-v2rayng-configs",
-     "rank": 130,
+     "rank": 129,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -265895,7 +265843,7 @@
       },
       {
        "label": "节点数",
-       "value": "189"
+       "value": "193"
       },
       {
        "label": "收费情况",
@@ -265984,7 +265932,7 @@
      "id": 2751,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "junjun266/FreeProxyGo",
-     "rank": 112,
+     "rank": 111,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -266053,7 +266001,7 @@
      "id": 2754,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Leechuihui/FreeHarbor",
-     "rank": 88,
+     "rank": 87,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -266282,7 +266230,7 @@
      "id": 2766,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "zhuhaiuk/free-nodes",
-     "rank": 111,
+     "rank": 110,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -266335,7 +266283,7 @@
       },
       {
        "label": "节点数",
-       "value": "523"
+       "value": "536"
       },
       {
        "label": "中文说明",
@@ -266507,7 +266455,7 @@
      "id": 2789,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "noahclanman/free-xray-gcp",
-     "rank": 85,
+     "rank": 84,
      "region": "",
      "score": 78,
      "screenshots": [],
@@ -266765,7 +266713,7 @@
       },
       {
        "label": "节点数",
-       "value": "2"
+       "value": "9"
       },
       {
        "label": "中文说明",
@@ -267156,7 +267104,7 @@
      "id": 2828,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "skka3134/Free-servers",
-     "rank": 109,
+     "rank": 108,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -267290,7 +267238,7 @@
      "id": 2836,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "haiwanai/free-nodes",
-     "rank": 71,
+     "rank": 70,
      "region": "",
      "score": 81,
      "screenshots": [],
@@ -267444,7 +267392,7 @@
      "id": 2842,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "lorenzazy7kenyon/free-vpn-subscriptions",
-     "rank": 77,
+     "rank": 76,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -267744,7 +267692,7 @@
      "id": 2856,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "3000S-HTTP/sNSub",
-     "rank": 107,
+     "rank": 106,
      "region": "",
      "score": 74,
      "screenshots": [],
@@ -267819,7 +267767,7 @@
      "id": 2859,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "pctaha501-create/FreeVPN-Subscription-Mirror",
-     "rank": 79,
+     "rank": 78,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -267898,7 +267846,7 @@
      "id": 2864,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "xyfqzy/free-nodes",
-     "rank": 115,
+     "rank": 114,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -267969,7 +267917,7 @@
      "id": 2868,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "VPN-Subcription-Links/ClashX-V2Ray-TopFreeProxy",
-     "rank": 122,
+     "rank": 121,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -268610,7 +268558,7 @@
      "id": 2926,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "crossxx-labs/free-proxy",
-     "rank": 118,
+     "rank": 117,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -269369,7 +269317,7 @@
      "id": 2975,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "hamzawih0/zorVPN",
-     "rank": 106,
+     "rank": 105,
      "region": "",
      "score": 74,
      "screenshots": [],
@@ -269430,7 +269378,7 @@
       },
       {
        "label": "条数",
-       "value": "14"
+       "value": "7"
       },
       {
        "label": "收费情况",
@@ -269659,7 +269607,7 @@
      "id": 2997,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "SoliSpirit/SolVPN",
-     "rank": 89,
+     "rank": 88,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -269779,11 +269727,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -270008,7 +269956,7 @@
      "id": 3020,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "freeVpnMan/abc-configs-free-vpn-proxy",
-     "rank": 72,
+     "rank": 71,
      "region": "",
      "score": 81,
      "screenshots": [],
@@ -270264,7 +270212,7 @@
       },
       {
        "label": "条数",
-       "value": "42"
+       "value": "393"
       },
       {
        "label": "收费情况",
@@ -270278,9 +270226,9 @@
      "id": 3039,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "MohammadBahemmat/V2ray-Collector",
-     "rank": 87,
+     "rank": 23,
      "region": "",
-     "score": 77,
+     "score": 89,
      "screenshots": [],
      "section": "main",
      "sourceUrl": "https://github.com/MohammadBahemmat/V2ray-Collector",
@@ -270410,7 +270358,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -270432,7 +270380,7 @@
      "id": 3049,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/youtube-discord-vless-2026",
-     "rank": 128,
+     "rank": 127,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -270485,7 +270433,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -270507,7 +270455,7 @@
      "id": 3053,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/bypass-whitelist-vpn",
-     "rank": 129,
+     "rank": 128,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -270639,7 +270587,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -270661,7 +270609,7 @@
      "id": 3061,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/vless-free-keys-russia",
-     "rank": 131,
+     "rank": 130,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -270714,7 +270662,7 @@
       },
       {
        "label": "节点数",
-       "value": "40"
+       "value": "37"
       },
       {
        "label": "中文说明",
@@ -270736,7 +270684,7 @@
      "id": 3066,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Andrejewild/megavpn-russia-official",
-     "rank": 132,
+     "rank": 131,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -271365,7 +271313,7 @@
       },
       {
        "label": "条数",
-       "value": "388"
+       "value": "42"
       },
       {
        "label": "验活旁证",
@@ -271383,9 +271331,9 @@
      "id": 3118,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "ALIILAPRO/v2rayNG-Config",
-     "rank": 23,
+     "rank": 86,
      "region": "",
-     "score": 89,
+     "score": 77,
      "screenshots": [],
      "section": "main",
      "sourceUrl": "https://github.com/ALIILAPRO/v2rayNG-Config",
@@ -271454,7 +271402,7 @@
      "id": 3122,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "fscarmen/sing-box",
-     "rank": 123,
+     "rank": 122,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -271501,7 +271449,7 @@
       },
       {
        "label": "节点数",
-       "value": "1404"
+       "value": "1895"
       },
       {
        "label": "中文说明",
@@ -271860,7 +271808,7 @@
       },
       {
        "label": "节点数",
-       "value": "522"
+       "value": "530"
       },
       {
        "label": "中文说明",
@@ -271953,7 +271901,7 @@
      "id": 3199,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "HamedAp/ShahanPanel",
-     "rank": 125,
+     "rank": 124,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -272306,7 +272254,7 @@
      "id": 3228,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "niuniumen/auto-sub",
-     "rank": 80,
+     "rank": 79,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -272375,7 +272323,7 @@
      "id": 3233,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "haochenzhang218-ship-it/freesub-test",
-     "rank": 78,
+     "rank": 77,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -272882,7 +272830,7 @@
      "id": 3276,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "WLget/V2ray_free",
-     "rank": 92,
+     "rank": 91,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -272957,7 +272905,7 @@
      "id": 3280,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Leon406/SubCrawler",
-     "rank": 121,
+     "rank": 120,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -273026,7 +272974,7 @@
      "id": 3284,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "oversizexl/FreeSubsCheck",
-     "rank": 93,
+     "rank": 92,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -273231,7 +273179,7 @@
       },
       {
        "label": "节点数",
-       "value": "3416"
+       "value": "3387"
       },
       {
        "label": "收费情况",
@@ -273385,7 +273333,7 @@
      "id": 3308,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "nichecer/v2ray-node-share",
-     "rank": 114,
+     "rank": 113,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -273531,7 +273479,7 @@
      "id": 3319,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "nichecer/shadowrocket-node-share",
-     "rank": 127,
+     "rank": 126,
      "region": "",
      "score": 70,
      "screenshots": [],
@@ -273681,7 +273629,7 @@
      "id": 3328,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "VoroninaYanina/free-nodes",
-     "rank": 91,
+     "rank": 90,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -273750,7 +273698,7 @@
      "id": 3333,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "nodesfree/v2raynode",
-     "rank": 113,
+     "rank": 112,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -274032,7 +273980,7 @@
      "id": 3352,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "abshare/abshare.github.io",
-     "rank": 126,
+     "rank": 125,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -274172,7 +274120,7 @@
      "id": 3363,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "free-nodes/clashfree",
-     "rank": 120,
+     "rank": 119,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -274466,7 +274414,7 @@
      "id": 3400,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "free-nodes/v2rayfree",
-     "rank": 76,
+     "rank": 75,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -274681,7 +274629,7 @@
      "id": 3415,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "clash-s/clash-s.github.io",
-     "rank": 68,
+     "rank": 67,
      "region": "",
      "score": 81,
      "screenshots": [],
@@ -275036,7 +274984,7 @@
      "id": 3455,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "llcvds/gh-nodes",
-     "rank": 74,
+     "rank": 73,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -275111,7 +275059,7 @@
      "id": 3459,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "v2raynnodes/v2raynnodes.github.io",
-     "rank": 90,
+     "rank": 89,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -275190,7 +275138,7 @@
      "id": 3462,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "xrayfree/free-ssr-ss-v2ray-vpn-clash",
-     "rank": 73,
+     "rank": 72,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -275622,7 +275570,7 @@
      "id": 3500,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "lq707904686/free-nodes",
-     "rank": 81,
+     "rank": 80,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -275766,7 +275714,7 @@
      "id": 3516,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "sirenic-eu/n8n-nodes-sirenic",
-     "rank": 124,
+     "rank": 123,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -275971,7 +275919,7 @@
      "id": 3531,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "zhangdunlong/free-v2ray-nodes",
-     "rank": 86,
+     "rank": 85,
      "region": "",
      "score": 78,
      "screenshots": [],
@@ -277963,7 +277911,7 @@
      "id": 3728,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "xiaoji235/airport-free",
-     "rank": 108,
+     "rank": 107,
      "region": "",
      "score": 74,
      "screenshots": [],
@@ -278718,7 +278666,7 @@
      "id": 4399,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "throneproj/Throne",
-     "rank": 105,
+     "rank": 104,
      "region": "",
      "score": 76,
      "screenshots": [],
@@ -279570,7 +279518,7 @@
      "id": 4450,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Huibq/TrojanLinks",
-     "rank": 94,
+     "rank": 93,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -279639,7 +279587,7 @@
      "id": 4541,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "v2raynnodes/v2rayfree",
-     "rank": 70,
+     "rank": 69,
      "region": "",
      "score": 81,
      "screenshots": [],
@@ -280435,7 +280383,7 @@
       },
       {
        "label": "条数",
-       "value": "222903"
+       "value": "222488"
       },
       {
        "label": "收费情况",
@@ -280987,11 +280935,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -281586,11 +281534,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -281677,7 +281625,7 @@
      "id": 4658,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "chatgpt-helper-tech/airport-access",
-     "rank": 119,
+     "rank": 118,
      "region": "",
      "score": 72,
      "screenshots": [],
@@ -281959,7 +281907,7 @@
      "id": 4665,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "fanqiang123com/free-nodes",
-     "rank": 75,
+     "rank": 74,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -282034,7 +281982,7 @@
      "id": 4667,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "735754647/Free-Nodes",
-     "rank": 117,
+     "rank": 116,
      "region": "",
      "score": 73,
      "screenshots": [],
@@ -282487,7 +282435,7 @@
       },
       {
        "label": "能否改中文",
-       "value": "未公布"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "中文说明",
@@ -282495,7 +282443,7 @@
       },
       {
        "label": "条数",
-       "value": "35923"
+       "value": "42"
       },
       {
        "label": "发布时间",
@@ -282513,9 +282461,9 @@
      "id": 4723,
      "imageUrl": "https://github.com/favicon.ico",
      "name": "Erfan4700/iran-routing-rules",
-     "rank": 67,
+     "rank": 132,
      "region": "",
-     "score": 82,
+     "score": 70,
      "screenshots": [],
      "section": "main",
      "sourceUrl": "https://github.com/Erfan4700/iran-routing-rules",
@@ -282653,7 +282601,7 @@
      "id": 5010,
      "imageUrl": "https://www.google.com/s2/favicons?domain=raw.githubusercontent.com&sz=128",
      "name": "Mokafela/Config-Finder",
-     "rank": 69,
+     "rank": 68,
      "region": "",
      "score": 81,
      "screenshots": [],
@@ -282793,7 +282741,7 @@
      "id": 5020,
      "imageUrl": "",
      "name": "jichangmianfei/jichangmianfei.github.io",
-     "rank": 99,
+     "rank": 98,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -282929,7 +282877,7 @@
      "id": 5033,
      "imageUrl": "",
      "name": "vpnbaike/vpnbaike.github.io",
-     "rank": 103,
+     "rank": 102,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -283004,7 +282952,7 @@
      "id": 5039,
      "imageUrl": "",
      "name": "vpnmac/vpnmac.github.io",
-     "rank": 97,
+     "rank": 96,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -283154,7 +283102,7 @@
      "id": 5053,
      "imageUrl": "",
      "name": "thebestvpn/thebestvpn.github.io",
-     "rank": 100,
+     "rank": 99,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -283623,7 +283571,7 @@
      "id": 5090,
      "imageUrl": "",
      "name": "vpnopen/vpnopen.github.io",
-     "rank": 101,
+     "rank": 100,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -283828,7 +283776,7 @@
      "id": 5120,
      "imageUrl": "",
      "name": "indiavpn/indiavpn.github.io",
-     "rank": 83,
+     "rank": 82,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -283903,7 +283851,7 @@
      "id": 5127,
      "imageUrl": "",
      "name": "v2raynfree/v2raynfree.github.io",
-     "rank": 82,
+     "rank": 81,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -283978,7 +283926,7 @@
      "id": 5137,
      "imageUrl": "",
      "name": "tizinode/tizinode.github.io",
-     "rank": 102,
+     "rank": 101,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -284049,7 +283997,7 @@
      "id": 5148,
      "imageUrl": "",
      "name": "vpngpt/vpngpt.github.io",
-     "rank": 96,
+     "rank": 95,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -284189,7 +284137,7 @@
      "id": 5161,
      "imageUrl": "",
      "name": "jichangv2ray/jichangv2ray.github.io",
-     "rank": 98,
+     "rank": 97,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -284786,7 +284734,7 @@
      "id": 5209,
      "imageUrl": "",
      "name": "v2raydesktop/v2raydesktop.github.io",
-     "rank": 95,
+     "rank": 94,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -284932,7 +284880,7 @@
      "id": 5219,
      "imageUrl": "",
      "name": "vpnlogin/vpnlogin.github.io",
-     "rank": 104,
+     "rank": 103,
      "region": "",
      "score": 77,
      "screenshots": [],
@@ -285202,7 +285150,7 @@
      "id": 5230,
      "imageUrl": "",
      "name": "nodev2rayn/nodev2rayn.github.io",
-     "rank": 84,
+     "rank": 83,
      "region": "",
      "score": 80,
      "screenshots": [],
@@ -285832,7 +285780,7 @@
       },
       {
        "label": "节点数",
-       "value": "523"
+       "value": "536"
       },
       {
        "label": "语言",
@@ -286015,7 +285963,7 @@
     "count": 500,
     "lastAttemptAt": "2026-11-22T23:44:39.507Z",
     "lastNote": "15条免费开源安卓应用，2026-11-23核实；11条配实时浏览器验活过的官方图标，VLC等4条图标未取到已留空，截图未验活全部留空显示暂无截图；已剔除稳定版两年未更新的Seal。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "好用APP雷达",
     "slug": "app",
     "status": "idle"
@@ -294199,7 +294147,7 @@
       },
       {
        "label": "最新版本",
-       "value": "v0.1.399"
+       "value": "v0.1.400"
       },
       {
        "label": "版本日期",
@@ -320926,7 +320874,7 @@
     "count": 53,
     "lastAttemptAt": "2026-11-22T22:53:32.907Z",
     "lastNote": "本次共收录 19 条：长视频 7、短视频 7、APP 5，全部免费；浏览器直接打开功能故障，核实走多家 2026 年 11 月评测交叉核对，配图与截图暂空、待浏览器恢复后补验；欲火因无可信官方出处未收。",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "name": "成人雷达",
     "slug": "adult",
     "status": "idle"
@@ -322258,11 +322206,11 @@
       },
       {
        "label": "最近检查",
-       "value": "2027-01-01 通"
+       "value": "2027-01-01 不通"
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "中文"
       },
       {
        "label": "能否改中文",
@@ -322278,7 +322226,7 @@
      "name": "暮色",
      "rank": 5,
      "region": "国产",
-     "score": 62,
+     "score": 15,
      "screenshots": [],
      "section": "app",
      "sourceUrl": "https://bbs.6qu.cc/t/782/",
@@ -323391,11 +323339,11 @@
       },
       {
        "label": "语言",
-       "value": "中英双语"
+       "value": "英文"
       },
       {
        "label": "能否改中文",
-       "value": "可切换中文"
+       "value": "只有英文，改不了（浏览器可自动翻译）"
       },
       {
        "label": "免费档位",
@@ -324405,7 +324353,7 @@
     "count": 59,
     "lastAttemptAt": "",
     "lastNote": "新栏目，等自动收集长条目",
-    "lastSuccessAt": "2027-01-01T04:42:35.177Z",
+    "lastSuccessAt": "2027-01-01T05:09:07.356Z",
     "status": "idle"
    },
    "items": [
@@ -331204,6 +331152,22 @@
    "tier": "永久免费",
    "removedAt": "2027-01-01",
    "reason": "人工收录种子腾位：满栏时最低分自动条目让位给人工核实条目"
+  },
+  {
+   "name": "wio-ki/legadoC-win",
+   "slug": "book",
+   "url": "https://github.com/wio-ki/legadoC-win",
+   "tier": "永久免费",
+   "removedAt": "2027-01-01",
+   "reason": "连续 6 次验活不通"
+  },
+  {
+   "name": "aitji/id.thatako.net",
+   "slug": "domain",
+   "url": "https://thatako.net/subdomain/register",
+   "tier": "永久免费",
+   "removedAt": "2027-01-01",
+   "reason": "连续 6 次验活不通"
   }
  ]
 }
