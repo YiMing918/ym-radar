@@ -422,39 +422,9 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Pal Again",
-   "url": "https://testflight.apple.com/join/C3nYXZ7W",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Microsoft Authenticator",
-   "url": "https://testflight.apple.com/join/Coqmmppd",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "HonorDaily",
-   "url": "https://testflight.apple.com/join/CzDQu8Pq",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "AutoMounter",
-   "url": "https://testflight.apple.com/join/D2t2SGg9",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Just Smaller: Image Compressor",
-   "url": "https://testflight.apple.com/join/DCrvvcbG",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "2910856811/MusicFree",
-   "url": "https://github.com/2910856811/MusicFree",
-   "slug": "music",
+   "name": "onlyoyrao999/cfnatddnsgomod-2",
+   "url": "https://github.com/onlyoyrao999/cfnatddnsgomod-2",
+   "slug": "cfip",
    "reason": "连续 6 次验活不通"
   },
   {
@@ -468,6 +438,18 @@
    "url": "https://bestcf.pages.dev/vps789/top20.txt",
    "slug": "cfip",
    "reason": "跨栏重复，保留在「cfip」栏"
+  },
+  {
+   "name": "mgmehdiforme/UVT",
+   "url": "https://mgmehdiforme.github.io/UVT/",
+   "slug": "ai",
+   "reason": "人工收录种子腾位：满栏时最低分自动条目让位给人工核实条目"
+  },
+  {
+   "name": "Caplet1989/Brokies-AI-Foundry",
+   "url": "https://caplet1989.github.io/Brokies-AI-Foundry/",
+   "slug": "service",
+   "reason": "人工收录种子腾位：满栏时最低分自动条目让位给人工核实条目"
   },
   {
    "name": "ShrubHub-iOS/ShrubLibrary",
@@ -584,5 +566,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-01T04:22:45.916Z"
+ "updatedAt": "2027-01-01T04:42:35.432Z"
 }
