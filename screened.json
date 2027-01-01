@@ -1,5 +1,5 @@
 {
- "date": "2027-01-01",
+ "date": "2027-01-02",
  "removed": [
   {
    "name": "Feedly",
@@ -58,12 +58,6 @@
   {
    "name": "Jira Cloud by Atlassian",
    "url": "https://testflight.apple.com/join/2lm7vHBS",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
-   "name": "Angel Live - tvOS",
-   "url": "https://testflight.apple.com/join/2oZuwSHJ",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -182,12 +176,6 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Emma’s Library",
-   "url": "https://testflight.apple.com/join/69PadvA5",
-   "slug": "apple",
-   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
-  },
-  {
    "name": "GroupMe",
    "url": "https://testflight.apple.com/join/6CcTotfX",
    "slug": "apple",
@@ -220,6 +208,12 @@
   {
    "name": "DocMate Suite",
    "url": "https://testflight.apple.com/join/6dAXtmt3",
+   "slug": "apple",
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
+  },
+  {
+   "name": "Block Buddies",
+   "url": "https://testflight.apple.com/join/6h7H6UF9",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
@@ -416,46 +410,52 @@
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "NPMusic",
-   "url": "https://testflight.apple.com/join/BzeDCYX4",
+   "name": "Pal Again",
+   "url": "https://testflight.apple.com/join/C3nYXZ7W",
    "slug": "apple",
    "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Kingsley: Dungeon Puzzler",
-   "url": "https://testflight.apple.com/join/3XAM7zQd",
+   "name": "Microsoft Authenticator",
+   "url": "https://testflight.apple.com/join/Coqmmppd",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "SwiftFlClash",
-   "url": "https://testflight.apple.com/join/4yP8Jyw5",
+   "name": "HonorDaily",
+   "url": "https://testflight.apple.com/join/CzDQu8Pq",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Alcove 3D",
-   "url": "https://testflight.apple.com/join/73VmRRpT",
+   "name": "AutoMounter",
+   "url": "https://testflight.apple.com/join/D2t2SGg9",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Prophet - AI for Fun",
-   "url": "https://testflight.apple.com/join/B4a9Dbad",
+   "name": "Just Smaller: Image Compressor",
+   "url": "https://testflight.apple.com/join/DCrvvcbG",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "Glanceboard: EV Dashboard",
-   "url": "https://testflight.apple.com/join/BWk671ut",
+   "name": "Buffer: Social Media Manager",
+   "url": "https://testflight.apple.com/join/DOpMcusn",
    "slug": "apple",
-   "reason": "苹果栏：TestFlight 招募结束（连续 2 轮不在来源里）"
+   "reason": "苹果栏清理：仓库冒充限免/内购限免/TestFlight"
   },
   {
-   "name": "xiaotian112233/iptv-m3u",
-   "url": "https://raw.githubusercontent.com/xiaotian112233/iptv-m3u/main/live.m3u",
-   "slug": "live",
-   "reason": "连续 6 次验活不通"
+   "name": "imbaaalanced-dot/a",
+   "url": "https://github.com/imbaaalanced-dot/a/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
+  },
+  {
+   "name": "CustomGPTer/qvr-watch",
+   "url": "https://github.com/CustomGPTer/qvr-watch/releases",
+   "slug": "app",
+   "reason": "交付物探活连续 3 次失败（仓库无可下载的发布）"
   },
   {
    "name": "BestCF · CFYes IPV4 优选 IP 清单",
@@ -584,5 +584,5 @@
    "reason": "地址错位清理：条目地址落在通用站点（FIX20）"
   }
  ],
- "updatedAt": "2027-01-01T14:36:09.953Z"
+ "updatedAt": "2027-01-01T23:26:04.683Z"
 }

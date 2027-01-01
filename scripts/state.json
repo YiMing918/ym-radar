@@ -1,14 +1,13 @@
 {
  "fails": {
-  "https://github.com/mu-shan-beep/shiyue-read": 4,
-  "https://github.com/muown123/Sorceplayer": 4,
-  "https://github.com/hdjsvsnj/musicfree-desktop-patched": 2,
-  "https://api.apibdzy.com/api.php/provide/vod?ac=list": 1,
-  "https://github.com/ZeshawnMalvon/ShiyeReader": 1
+  "https://github.com/mu-shan-beep/shiyue-read": 5,
+  "https://github.com/muown123/Sorceplayer": 5,
+  "https://github.com/hdjsvsnj/musicfree-desktop-patched": 3,
+  "https://github.com/ZeshawnMalvon/ShiyeReader": 2,
+  "https://xfree.com/": 1,
+  "https://www.chiark.greenend.org.uk/~sgtatham/putty/latest.html": 1
  },
  "probe_fails": {
-  "https://github.com/CustomGPTer/qvr-watch/releases": 2,
-  "https://github.com/imbaaalanced-dot/a/releases": 2,
   "https://github.com/Langkurst/ruru/releases": 2,
   "https://github.com/DontKwo/OpenRecipeBook/releases": 1
  },
@@ -22,56 +21,55 @@
   "https://github.com/LUC4N3X/Levyra-deepsound/releases": "2027-01-01",
   "https://github.com/Rodriqe/PKArkTools/releases": "2027-01-01",
   "https://github.com/hoangkien1703/dual-sub-replay/releases": "2027-01-01",
-  "https://github.com/JiangNanGenius/floe-agent/releases": "2026-12-31",
-  "https://github.com/IrvingGuerra/litedash/releases": "2026-12-31",
-  "https://github.com/markfishurupa-dot/siteverum/releases": "2026-12-31",
-  "https://github.com/peol-13/unicum/releases": "2026-12-31",
-  "https://github.com/darriousliu/PiPixiv/releases": "2026-12-31",
-  "https://github.com/badruddin-tasnim/bridge/releases": "2026-12-31",
-  "https://github.com/imbaaalanced-dot/a/releases": "2026-12-31",
-  "https://github.com/Davidix07TV/Nest-Music/releases": "2026-12-31",
-  "https://github.com/tn3w/Shelf/releases": "2026-12-31",
-  "https://github.com/DarkTama/Anyleap/releases": "2026-12-31",
-  "https://github.com/nextcloud/android/releases": "2026-12-31",
-  "https://github.com/helalrules7/tibyan/releases": "2026-12-31",
-  "https://github.com/omkarspace/stow/releases": "2026-12-31",
-  "https://github.com/kacigaya/itivio/releases": "2026-12-31",
-  "https://github.com/KaanKaya17/Followtrail/releases": "2026-12-31",
-  "https://github.com/BraveBanana420/avidididadi/releases": "2026-12-31",
-  "https://github.com/captentv1/musicflow/releases": "2026-12-31",
-  "https://github.com/kyra-labs/pingogram-android/releases": "2026-12-31",
-  "https://github.com/bigdevwhale/songling/releases": "2026-12-31",
-  "https://github.com/MerginMaps/mobile/releases": "2026-12-31",
-  "https://github.com/Verisonder/SonderKey/releases": "2026-12-31",
-  "https://github.com/iambhvsh/shelf/releases": "2026-12-31",
-  "https://github.com/Deliciousdiamond/deepexplorer-delicious/releases": "2026-12-31",
-  "https://github.com/SeaBathy/seabathy-android/releases": "2026-12-31",
-  "https://github.com/alpershin/tv-shelf/releases": "2026-12-31",
-  "https://github.com/super-productivity/super-productivity/releases": "2026-12-31",
-  "https://github.com/McCal-Codes/folio/releases": "2026-12-31",
-  "https://github.com/ScotyLucas/Kinora/releases": "2026-12-31",
-  "https://github.com/pocket-xr/pocket-xr/releases": "2026-12-31",
-  "https://github.com/siamform/yumeiro/releases": "2026-12-31",
-  "https://github.com/design-n-build/mac-n-droid/releases": "2026-12-31",
-  "https://github.com/DonnC/kinetiframe/releases": "2026-12-31",
-  "https://github.com/dferrandizmont/sonoglitch/releases": "2026-12-31",
-  "https://github.com/xP3ta/hermes-console/releases": "2026-12-31",
-  "https://github.com/Tnomlav/Albumiv/releases": "2026-12-31",
-  "https://github.com/aoxzh/lekis-music/releases": "2026-12-31",
-  "https://github.com/doen1el/calibre-web-companion/releases": "2026-12-31",
-  "https://github.com/MihrabHQ/Mihrab/releases": "2026-12-31",
-  "https://github.com/D3SOX/Nevumi/releases": "2026-12-31",
-  "https://github.com/greenart7c3/Amber/releases": "2026-12-31",
-  "https://github.com/andrewpozdnakov7-jpg/Dashchan_2/releases": "2026-12-31",
-  "https://github.com/travnie/Kanarek/releases": "2026-12-31",
-  "https://github.com/GeneralZyonix/morphe-download-helper/releases": "2026-12-31",
-  "https://github.com/thoser666/Vivid/releases": "2026-12-31",
-  "https://github.com/w2sv/WiFi-Widget/releases": "2026-12-31",
-  "https://github.com/ItzSkyeYT/InterTune/releases": "2026-12-31",
-  "https://github.com/wxstdo-boop/Agysha/releases": "2026-12-31",
-  "https://github.com/nituls265/Nudge/releases": "2026-12-31",
-  "https://github.com/SKOHscripts/Kairos/releases": "2026-12-31",
-  "https://github.com/plainhub/plain-app/releases": "2026-12-31",
+  "https://github.com/JiangNanGenius/floe-agent/releases": "2027-01-02",
+  "https://github.com/IrvingGuerra/litedash/releases": "2027-01-02",
+  "https://github.com/markfishurupa-dot/siteverum/releases": "2027-01-02",
+  "https://github.com/peol-13/unicum/releases": "2027-01-02",
+  "https://github.com/darriousliu/PiPixiv/releases": "2027-01-02",
+  "https://github.com/badruddin-tasnim/bridge/releases": "2027-01-02",
+  "https://github.com/Davidix07TV/Nest-Music/releases": "2027-01-02",
+  "https://github.com/tn3w/Shelf/releases": "2027-01-02",
+  "https://github.com/DarkTama/Anyleap/releases": "2027-01-02",
+  "https://github.com/nextcloud/android/releases": "2027-01-02",
+  "https://github.com/helalrules7/tibyan/releases": "2027-01-02",
+  "https://github.com/omkarspace/stow/releases": "2027-01-02",
+  "https://github.com/kacigaya/itivio/releases": "2027-01-02",
+  "https://github.com/KaanKaya17/Followtrail/releases": "2027-01-02",
+  "https://github.com/BraveBanana420/avidididadi/releases": "2027-01-02",
+  "https://github.com/captentv1/musicflow/releases": "2027-01-02",
+  "https://github.com/kyra-labs/pingogram-android/releases": "2027-01-02",
+  "https://github.com/bigdevwhale/songling/releases": "2027-01-02",
+  "https://github.com/MerginMaps/mobile/releases": "2027-01-02",
+  "https://github.com/Verisonder/SonderKey/releases": "2027-01-02",
+  "https://github.com/iambhvsh/shelf/releases": "2027-01-02",
+  "https://github.com/Deliciousdiamond/deepexplorer-delicious/releases": "2027-01-02",
+  "https://github.com/SeaBathy/seabathy-android/releases": "2027-01-02",
+  "https://github.com/alpershin/tv-shelf/releases": "2027-01-02",
+  "https://github.com/super-productivity/super-productivity/releases": "2027-01-02",
+  "https://github.com/McCal-Codes/folio/releases": "2027-01-02",
+  "https://github.com/ScotyLucas/Kinora/releases": "2027-01-02",
+  "https://github.com/pocket-xr/pocket-xr/releases": "2027-01-02",
+  "https://github.com/siamform/yumeiro/releases": "2027-01-02",
+  "https://github.com/design-n-build/mac-n-droid/releases": "2027-01-02",
+  "https://github.com/DonnC/kinetiframe/releases": "2027-01-02",
+  "https://github.com/dferrandizmont/sonoglitch/releases": "2027-01-02",
+  "https://github.com/xP3ta/hermes-console/releases": "2027-01-02",
+  "https://github.com/Tnomlav/Albumiv/releases": "2027-01-02",
+  "https://github.com/aoxzh/lekis-music/releases": "2027-01-02",
+  "https://github.com/doen1el/calibre-web-companion/releases": "2027-01-02",
+  "https://github.com/MihrabHQ/Mihrab/releases": "2027-01-02",
+  "https://github.com/D3SOX/Nevumi/releases": "2027-01-02",
+  "https://github.com/greenart7c3/Amber/releases": "2027-01-02",
+  "https://github.com/andrewpozdnakov7-jpg/Dashchan_2/releases": "2027-01-02",
+  "https://github.com/travnie/Kanarek/releases": "2027-01-02",
+  "https://github.com/GeneralZyonix/morphe-download-helper/releases": "2027-01-02",
+  "https://github.com/thoser666/Vivid/releases": "2027-01-02",
+  "https://github.com/w2sv/WiFi-Widget/releases": "2027-01-02",
+  "https://github.com/ItzSkyeYT/InterTune/releases": "2027-01-02",
+  "https://github.com/wxstdo-boop/Agysha/releases": "2027-01-02",
+  "https://github.com/nituls265/Nudge/releases": "2027-01-02",
+  "https://github.com/SKOHscripts/Kairos/releases": "2027-01-02",
+  "https://github.com/plainhub/plain-app/releases": "2027-01-02",
   "https://github.com/xom11/vibe-debug/releases": "2027-01-01",
   "https://github.com/CodeByLiad/Tidyra/releases": "2027-01-01",
   "https://github.com/brandonp2412/BlockDrop/releases": "2027-01-01",
@@ -115,8 +113,8 @@
   "https://github.com/OneKeyHQ/app-monorepo/releases": "2027-01-01",
   "https://github.com/wey-gu/ducter/releases": "2027-01-01",
   "https://github.com/NanuNic9379/RidePlan/releases": "2027-01-01",
-  "https://github.com/artcraft-android/procraft/releases": "2026-12-31",
-  "https://github.com/nuclearfessel/Shopped/releases": "2026-12-31",
+  "https://github.com/artcraft-android/procraft/releases": "2027-01-02",
+  "https://github.com/nuclearfessel/Shopped/releases": "2027-01-02",
   "https://github.com/hyya-dev/hYYa-Digital-Footprint-Check/releases": "2026-12-31",
   "https://github.com/justshivv/Opentune/releases": "2026-12-31",
   "https://github.com/Bugaga31/vless-card-vpn-app/releases": "2026-12-31",
@@ -481,22 +479,21 @@
   "https://github.com/Qwinty/plugcam/releases": "2027-01-01",
   "https://github.com/oneadzido/llama-music-player/releases": "2027-01-01",
   "https://github.com/isaayan/DeskLink/releases": "2027-01-01",
-  "https://github.com/itswill00/bitstream/releases": "2026-12-30",
-  "https://github.com/aditya8242/omniscreen-agent/releases": "2026-12-30",
-  "https://github.com/JeffioZ/CandyTick/releases": "2026-12-30",
+  "https://github.com/itswill00/bitstream/releases": "2027-01-02",
+  "https://github.com/aditya8242/omniscreen-agent/releases": "2027-01-02",
+  "https://github.com/JeffioZ/CandyTick/releases": "2027-01-02",
   "https://github.com/Soodok/Deepseek-Harness-Local-Android/releases": "2026-12-31",
   "https://github.com/LexianLix/manxia/releases": "2026-12-31",
   "https://github.com/LeoPalamidessi/Feudalesimo-Tascabile-chi-possiede-davvero-il-tuo-smartphone/releases": "2026-12-31",
   "https://github.com/merteren97/AtrisStream/releases": "2026-12-31",
   "https://github.com/TECHNOCRAFT27/obs-studio-for-phone/releases": "2027-01-01",
-  "https://github.com/kervvsacer-eng/minevex-launcher/releases": "2026-12-30",
+  "https://github.com/kervvsacer-eng/minevex-launcher/releases": "2027-01-02",
   "https://github.com/muhib-karim/Rambler-Bangla/releases": "2026-12-31",
-  "https://github.com/subhan-mammadli/murakebe/releases": "2026-12-30",
-  "https://github.com/satpurastudio-source/dhun/releases": "2026-12-30",
+  "https://github.com/subhan-mammadli/murakebe/releases": "2027-01-02",
+  "https://github.com/satpurastudio-source/dhun/releases": "2027-01-02",
   "https://github.com/yc82628/fretfree-tuner/releases": "2026-12-31",
   "https://github.com/neurotracee/pdf-privacy-masker/releases": "2027-01-01",
-  "https://github.com/CustomGPTer/qvr-watch/releases": "2026-12-30",
-  "https://github.com/teamsazen/tasbih-counter/releases": "2026-12-30",
+  "https://github.com/teamsazen/tasbih-counter/releases": "2027-01-02",
   "https://github.com/HyperHCJ/freellmapi-android-rust/releases": "2026-12-31",
   "https://github.com/Danish797035/opendial/releases": "2027-01-01",
   "https://github.com/499apps/vela-messages/releases": "2027-01-01"
@@ -508,8 +505,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 113
+   "lastTried": "2027-01-02",
+   "tries": 114
   },
   {
    "url": "https://github.com/muntasirrmahdi/minimalrouter",
@@ -517,8 +514,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 113
+   "lastTried": "2027-01-02",
+   "tries": 114
   },
   {
    "url": "https://github.com/ons96/free-llm-benchmarking",
@@ -526,8 +523,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 113
+   "lastTried": "2027-01-02",
+   "tries": 114
   },
   {
    "url": "https://github.com/angvor/tvbox-live",
@@ -535,8 +532,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/jwqsir2-lang/musebox",
@@ -544,8 +541,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/LDeom/TVBox-Config",
@@ -553,8 +550,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/neo-idea/STREAM-LIB-REPO",
@@ -562,8 +559,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/rdk31/nixos-tvbox",
@@ -571,8 +568,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/hmily91/TVBoxOSC",
@@ -580,8 +577,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/longyudev/cfnb-ip",
@@ -598,8 +595,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/royalhayga/tvbox-master-aggregator",
@@ -607,8 +604,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-24",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/TigerVpnGit/TigerVpnGuid",
@@ -643,8 +640,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/VISHWA106/Freellmapi",
@@ -652,8 +649,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/Super-X9/llm-freewatch",
@@ -661,8 +658,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/c00lpeace/free-llm-tracker",
@@ -670,8 +667,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/avantika-agarwal60/Tarot-Reading-website-with-LLM-API-and-animations",
@@ -679,8 +676,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/Kame696/kame-api-rotation-for-agent-zero",
@@ -688,8 +685,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/Patrick-mufeng/workbuddy-free",
@@ -697,8 +694,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/abtravels/free-model-tracker",
@@ -706,8 +703,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/theGoodB0rg/FreeTrialFinder",
@@ -715,8 +712,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 112
+   "lastTried": "2027-01-02",
+   "tries": 113
   },
   {
    "url": "https://github.com/dingdadao/dnsPorxy",
@@ -733,8 +730,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/Diaszano/netrack",
@@ -751,8 +748,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/Harrywang0117/IPTV",
@@ -760,8 +757,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/sykikWithNoP/Free_AI_POS",
@@ -769,8 +766,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/Freecode100Year/WarpGameBoost",
@@ -796,8 +793,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/justinguo7777/jsydiptv",
@@ -805,8 +802,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/Leingy/tvbox-config",
@@ -814,8 +811,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/tianyue111/tvboxsource",
@@ -823,8 +820,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/luolihao-aicode/tvbox-githublink",
@@ -832,8 +829,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/haha130/iptv-api",
@@ -841,8 +838,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/tao200672/API",
@@ -850,8 +847,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/TANGZHUCC/tvbox-config",
@@ -859,8 +856,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/gitbochs/tvbox_url",
@@ -868,8 +865,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://github.com/puermilk/aimimang",
@@ -877,8 +874,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 111
+   "lastTried": "2027-01-02",
+   "tries": 112
   },
   {
    "url": "https://the-dev.xyz",
@@ -913,8 +910,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/rithvikshettyy/radar",
@@ -922,8 +919,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ildus650-pixel/yosuri-agent",
@@ -931,8 +928,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/sakibwritesdailyo-byte/AI-workspace-",
@@ -940,8 +937,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/kyohong/cf-ai-support-hub",
@@ -949,8 +946,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ayanakdev/tera-clipping",
@@ -958,8 +955,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/haiggoh/free-agents",
@@ -967,8 +964,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/voidgazer009/Vic-API",
@@ -976,8 +973,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/12errh/zen-proxy",
@@ -985,8 +982,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/king-andthe-nice/dsh-plugin-opencode2api",
@@ -994,8 +991,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/shaqwest/JobMatch",
@@ -1003,8 +1000,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/cloudcover95/JuniorFetch",
@@ -1012,8 +1009,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/RemaKunG/LiveTrans-Releases",
@@ -1021,8 +1018,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/dongbeixiaohuo/writing-agent",
@@ -1030,8 +1027,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/masonchen2014/suiyi-subtitles",
@@ -1039,8 +1036,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/AbdoKnbGit/tau",
@@ -1048,8 +1045,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/mrsibe/mira",
@@ -1057,8 +1054,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jessy-phd/realtime-subtitle-translator",
@@ -1066,8 +1063,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/doge2mars/srt-ai-translator",
@@ -1075,8 +1072,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/rosw/webai2api",
@@ -1084,8 +1081,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/LpcPaul/super-search",
@@ -1093,8 +1090,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/life-yyyt/ai-video-pipeline",
@@ -1102,8 +1099,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Xc-Star/ssh-tool-free-sync",
@@ -1111,8 +1108,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jsLavender/trader-goblins",
@@ -1120,8 +1117,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/RedSamerai/free-models-daily",
@@ -1129,8 +1126,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Commodo163/tvbox-network-bootstrap",
@@ -1138,8 +1135,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jo32/tvbox-silicon",
@@ -1147,8 +1144,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Supprise0901/TVBox_live",
@@ -1156,8 +1153,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/eortizs/distribuidor-tvbox",
@@ -1165,8 +1162,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/cluntop/tvbox",
@@ -1174,8 +1171,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/binchen6/Liuguang-Cinema",
@@ -1183,8 +1180,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/xiaolong-nihao/IPTV-api",
@@ -1192,8 +1189,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/WKC0001/tvbox-independent",
@@ -1201,8 +1198,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jwqsir2-lang/anzhuo44tvbox",
@@ -1210,8 +1207,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/JinRudy/tvbox-more",
@@ -1219,8 +1216,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/power721/atv-player",
@@ -1228,8 +1225,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ly194589/quying-vod",
@@ -1237,8 +1234,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/mrlym/libretv-to-tvbox",
@@ -1246,8 +1243,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ByShiNo/tvbox-watchdog",
@@ -1255,8 +1252,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Cx4x/xdd",
@@ -1264,8 +1261,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/andyzhang1214/PIG-TV",
@@ -1273,8 +1270,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ouhaibo1980/tvbox",
@@ -1282,8 +1279,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/NoviceDai/PrivateTvbox",
@@ -1291,8 +1288,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/kimwang1978/collect-txt",
@@ -1300,8 +1297,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/xiaoxiaoyunlu/my-tvboxs",
@@ -1309,8 +1306,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/muzhi621/tvbox-Worker",
@@ -1318,8 +1315,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/lhw828/tvbox-sources",
@@ -1327,8 +1324,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/gstory0404/Cinetry",
@@ -1336,8 +1333,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/outlook84/dashbox",
@@ -1345,8 +1342,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ZxxXinI/tvbox",
@@ -1354,8 +1351,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yagami-hue/MisaTV",
@@ -1363,8 +1360,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ericvlog/tvbox",
@@ -1372,8 +1369,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Andersonkesto/tvbox-arcade-skill",
@@ -1381,8 +1378,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/azhansy/ds-tvbox",
@@ -1390,8 +1387,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jacurtwong/KimboxPC",
@@ -1399,8 +1396,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/mytv-android/mytv-android",
@@ -1408,8 +1405,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/FanchangWang/tvbox_config",
@@ -1417,8 +1414,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/SizeSStudio/SStudioTV",
@@ -1426,8 +1423,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/WDXwang/tvbox-data",
@@ -1435,8 +1432,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wsycookie0652/zhuiju-kit",
@@ -1444,8 +1441,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jiji262/tvbox-sources",
@@ -1453,8 +1450,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/zhangxiansheng070422/tvbox-config",
@@ -1462,8 +1459,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hkuc/tvbox-config",
@@ -1471,8 +1468,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/upchr/meow",
@@ -1480,8 +1477,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/deli6250/tvbox-config",
@@ -1489,8 +1486,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ouyushan/tvbox-cfg",
@@ -1498,8 +1495,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/huangbin850420760-sketch/tvbox-merge",
@@ -1507,8 +1504,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/khw934/TV",
@@ -1516,8 +1513,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/othellllo/aurora-tv",
@@ -1525,8 +1522,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Sa1koro/yingzhou",
@@ -1534,8 +1531,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hnhnhn98/tvbox-sync",
@@ -1543,8 +1540,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yangxiaoge/tvbox_cust",
@@ -1552,8 +1549,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Kmatsk/workbuddy-lunatv-config",
@@ -1561,8 +1558,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Viciy2023/Onefilm",
@@ -1570,8 +1567,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/motao123/webtv",
@@ -1579,8 +1576,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/devmfc/debian-on-amlogic",
@@ -1588,8 +1585,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/zeyark88/box-lite",
@@ -1597,8 +1594,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/zqs1qiwan/qbox",
@@ -1606,8 +1603,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hanyurn/tvbox-config",
@@ -1615,8 +1612,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tangyou254-design/ysc-tvbox-sources",
@@ -1624,8 +1621,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tvbox342078879/520pro",
@@ -1633,8 +1630,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/gemron/mobile-tv-screen",
@@ -1642,8 +1639,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/LanLanff/FlyTV",
@@ -1651,8 +1648,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/felixwang1987/tv-pocket",
@@ -1660,8 +1657,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/armbian/community",
@@ -1669,8 +1666,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tarynwyj/yingshicang-confi-self",
@@ -1678,8 +1675,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jamyu-li/Armbian-on-B860A-S812-TVBOX",
@@ -1687,8 +1684,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/XingChenApp/xingchen",
@@ -1696,8 +1693,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/launchpad2/tv",
@@ -1705,8 +1702,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/EMCHOUIT/ChouiTV-Installer",
@@ -1714,8 +1711,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wukongdaily/tvhelper-docker",
@@ -1723,8 +1720,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/XiaochangXu/AVBox",
@@ -1732,8 +1729,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/long5960170-glitch/tvbox-config",
@@ -1741,8 +1738,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/gongchuang1089/CatVodSpider-standalone",
@@ -1750,8 +1747,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/zhao22307-afk/yiqikan",
@@ -1759,8 +1756,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/P-bit-display/chiguo-tv",
@@ -1768,8 +1765,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/OpenHWLabcom/tvbox-ktv",
@@ -1777,8 +1774,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/harrylyx/QuickBo",
@@ -1786,8 +1783,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/melquesedque/launcher-tvbox-mxq",
@@ -1795,8 +1792,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/pojianhuaidao/PlayerArkTS",
@@ -1804,8 +1801,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yaolin-dev/OKVideoMac",
@@ -1813,8 +1810,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jesse0713/tvbox-relay",
@@ -1822,8 +1819,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tangyuhui2026/tang-tvbox",
@@ -1831,8 +1828,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Airmanzhou/bs-tvbox-config",
@@ -1840,8 +1837,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/muyuewang/VisiBox",
@@ -1849,8 +1846,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/niuber/niuber",
@@ -1858,8 +1855,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wkedong/tv-live-config",
@@ -1867,8 +1864,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/skymoonzyj/lxyy-yingshicang-source",
@@ -1876,8 +1873,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/muzheya/tvbox-config",
@@ -1885,8 +1882,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Yamtt/TV",
@@ -1894,8 +1891,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Harrison-Yuan/media-free",
@@ -1903,8 +1900,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ahwhzsy/yingshi-config",
@@ -1912,8 +1909,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/sddzwf/tv",
@@ -1921,8 +1918,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/freepaperaigeneration/Film-and-television-warehouse",
@@ -1930,8 +1927,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tv51818/My-TV",
@@ -1939,8 +1936,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hackyjso/TVbox",
@@ -1948,8 +1945,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jinenge/tvbox",
@@ -1957,8 +1954,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/WeredRose/Webox",
@@ -1966,8 +1963,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/SakuraAnime/yingshicang",
@@ -1975,8 +1972,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/n3rddd/TVLive",
@@ -1984,8 +1981,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/forever85/TV_for_Self",
@@ -1993,8 +1990,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/thanatos369/autotvbox",
@@ -2002,8 +1999,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/davidlifestyle/TV",
@@ -2011,8 +2008,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ml86116/TV",
@@ -2020,8 +2017,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/julian007sh/TV",
@@ -2029,8 +2026,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/lengsukq/TV",
@@ -2038,8 +2035,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/mjcaetano87/tvbox-optimizer",
@@ -2047,8 +2044,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yangclaw2026-png/tvbox-aggregator",
@@ -2056,8 +2053,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/huangxinyueus/tvbox-laqu",
@@ -2065,8 +2062,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/geuclide97/zjys9-py",
@@ -2074,8 +2071,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/bblboxtv-bot/bbl-tvbox-server-v4",
@@ -2083,8 +2080,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tyxthl/iptv-api",
@@ -2092,8 +2089,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/testtff/TV",
@@ -2101,8 +2098,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yinghuang-xie/yinghuangtv-pro",
@@ -2110,8 +2107,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/vipxb/zhibo",
@@ -2119,8 +2116,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/junchao321/JunTV",
@@ -2128,8 +2125,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/nihenhao988/iptv-api",
@@ -2137,8 +2134,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/longbin12/iptv-api",
@@ -2146,8 +2143,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/justinpek/iptv-api",
@@ -2155,8 +2152,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/zoharrpg/iptv-api",
@@ -2164,8 +2161,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ilxp/AutoIPTV",
@@ -2173,8 +2170,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/keepongoin/yinshiyuan",
@@ -2182,8 +2179,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Marilyn2022/iptv-api",
@@ -2191,8 +2188,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ch2006/iptv-api",
@@ -2200,8 +2197,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/xiaoguangliu049/TV",
@@ -2209,8 +2206,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wangfang345799/iptv-api",
@@ -2218,8 +2215,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/RichelYu1998/iptv-api",
@@ -2227,8 +2224,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Saudihuang/Saudi-iptv-api",
@@ -2236,8 +2233,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jikels-12/iptv-api",
@@ -2245,8 +2242,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/gougou1234/iptv-api",
@@ -2254,8 +2251,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/lvxanbing-art/iptv-api",
@@ -2263,8 +2260,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/alexyanghx/TV",
@@ -2272,8 +2269,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hyboyxo/iptv-api",
@@ -2281,8 +2278,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/guby2u/iptv-api",
@@ -2290,8 +2287,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/s260590588/iptv-api",
@@ -2299,8 +2296,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/owner2028/iptv-api",
@@ -2308,8 +2305,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/weirenhao/iptv-api",
@@ -2317,8 +2314,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/dtysp/iptv-api",
@@ -2326,8 +2323,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/xiaohuiu/TVAPP-PC",
@@ -2335,8 +2332,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/darkelf123/iptv-api",
@@ -2344,8 +2341,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Z-web747/iptv-api",
@@ -2353,8 +2350,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wxbtt/ap",
@@ -2362,8 +2359,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/kzy77/iptv-api",
@@ -2371,8 +2368,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/swcz56/iptv-api",
@@ -2380,8 +2377,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/ZQingGang/tvbox",
@@ -2389,8 +2386,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/rzhnrhjr6j-cloud/tvbox-source-monitor",
@@ -2398,8 +2395,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/Kinghuchao/tvbox-live",
@@ -2407,8 +2404,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/toshaobo/tvbox-xyz",
@@ -2416,8 +2413,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/ByShiNo/tvbox-mirror",
@@ -2425,8 +2422,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/flybywind-1986/tvbox-config",
@@ -2434,8 +2431,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/linhua8/tvbox-source",
@@ -2443,8 +2440,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/lcy0330/tvbox-config",
@@ -2452,8 +2449,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/li5bo5/TVBox",
@@ -2461,8 +2458,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/vanilla945/tvbox-swift-macos",
@@ -2470,8 +2467,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/canvay/tvbox_coach",
@@ -2479,8 +2476,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/muedsa/novipnoad-plugin",
@@ -2488,8 +2485,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/NanGBR/TVBox-scripts",
@@ -2497,8 +2494,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/tao200672/pyonline",
@@ -2506,8 +2503,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/hjwp2026-cmd/self-tvbox",
@@ -2515,8 +2512,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/mlzbest/upstream-sync",
@@ -2524,8 +2521,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/jiangchen516/tvbox-mac",
@@ -2533,8 +2530,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/cubacupa/myTVBox",
@@ -2542,8 +2539,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/advote/sanhaotv",
@@ -2551,8 +2548,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/yub168/myTvbox",
@@ -2560,8 +2557,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/LengxiQwQ/playlistout",
@@ -2578,8 +2575,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 110
+   "lastTried": "2027-01-02",
+   "tries": 111
   },
   {
    "url": "https://github.com/wzh15802/lxmusic",
@@ -8518,8 +8515,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/0X11Dynamic/local-ai-studio",
@@ -8527,8 +8524,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/Hemang67/PixelMitra",
@@ -8536,8 +8533,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/ilayfoxa/ai-free",
@@ -8545,8 +8542,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/y2a-git/Universal-Translation-AI-Agent",
@@ -8554,8 +8551,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/prominence-chan/provenance-core",
@@ -8563,8 +8560,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-25",
-   "lastTried": "2027-01-01",
-   "tries": 109
+   "lastTried": "2027-01-02",
+   "tries": 110
   },
   {
    "url": "https://github.com/TheProjectsX/roundhouse",
@@ -8572,8 +8569,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/dumbzombies/freepi-plugin",
@@ -8581,8 +8578,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/yexiaoyang218-ui/ai-copilot-android",
@@ -8590,8 +8587,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/Sumansd-dev/freehandweb",
@@ -8599,8 +8596,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/babvsaysa-maker/rohit-cloud-studio",
@@ -8608,8 +8605,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/iTaoPu/Chat.Ai",
@@ -8617,8 +8614,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/tanzim934/DriveMate-AI-Powered-Driver-Hiring-Scheduling-Platform",
@@ -8626,8 +8623,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/zhoratolk/webchat-agent",
@@ -8635,8 +8632,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/Gucixdev/openapi",
@@ -8644,8 +8641,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/xiaobyes/xiaobaitv",
@@ -8653,8 +8650,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/arixbit/xiaomu-desktop",
@@ -8662,8 +8659,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/282610325/tvbox-desktop-mac",
@@ -8671,8 +8668,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/byqianye/crayon-shin-chan",
@@ -8680,8 +8677,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/laowantong2077/tvbox_mac",
@@ -8689,8 +8686,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/LastSurvivalOn/ozone-hd-deb-firmware",
@@ -8698,8 +8695,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/grumpyspud/ha80-armbian-fd628-front-panel",
@@ -8707,8 +8704,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/mcp2016/TVBox",
@@ -8716,8 +8713,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 107
+   "lastTried": "2027-01-02",
+   "tries": 108
   },
   {
    "url": "https://github.com/topgun508620/tvbox-config",
@@ -8725,8 +8722,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 106
+   "lastTried": "2027-01-02",
+   "tries": 107
   },
   {
    "url": "https://github.com/islikai/tvbox-aggregator",
@@ -8734,8 +8731,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 106
+   "lastTried": "2027-01-02",
+   "tries": 107
   },
   {
    "url": "https://github.com/wymstar/ttv",
@@ -8743,8 +8740,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 105
+   "lastTried": "2027-01-02",
+   "tries": 106
   },
   {
    "url": "https://github.com/zseagate/iptv-tvbox-highend-android",
@@ -8752,8 +8749,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/power721/alist-tvbox",
@@ -8761,8 +8758,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/mosoras/TVBox-Config",
@@ -8770,8 +8767,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/anji998/TVBoxLiveSoure",
@@ -8779,8 +8776,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/IgorZaharov/TVBoxControlApp",
@@ -8788,8 +8785,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/ljz704/iptv-hub",
@@ -8797,8 +8794,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-26",
-   "lastTried": "2027-01-01",
-   "tries": 102
+   "lastTried": "2027-01-02",
+   "tries": 103
   },
   {
    "url": "https://github.com/viDDiv72/McP2P-TV",
@@ -8806,8 +8803,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-27",
-   "lastTried": "2027-01-01",
-   "tries": 100
+   "lastTried": "2027-01-02",
+   "tries": 101
   },
   {
    "url": "https://github.com/87542612654/mitv-clean-toolkit",
@@ -8815,8 +8812,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/MuMuYAaaa/tvbox-skyboxVR-bridge",
@@ -8824,8 +8821,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/ndipatri/tvBox",
@@ -8833,8 +8830,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/281049519/tvbox-live-config",
@@ -8842,8 +8839,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/qingb188/tvbox",
@@ -8851,8 +8848,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/aiyabudaniao/TVBOX",
@@ -8860,8 +8857,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/HTWMedia/HTV",
@@ -8869,8 +8866,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/WKC0001/source-monitor",
@@ -8878,8 +8875,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/4yt1k/m3u-autoupdate",
@@ -8887,8 +8884,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/chendi0207/IPTV",
@@ -8896,8 +8893,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/sxfsirg/iptv-api",
@@ -8905,8 +8902,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 91
+   "lastTried": "2027-01-02",
+   "tries": 92
   },
   {
    "url": "https://github.com/lysong1991/iptv-api",
@@ -8914,8 +8911,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/a86608032/iptv-api",
@@ -8923,8 +8920,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 90
+   "lastTried": "2027-01-02",
+   "tries": 91
   },
   {
    "url": "https://github.com/AkiMonike/iptv-api",
@@ -8932,8 +8929,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 85
+   "lastTried": "2027-01-02",
+   "tries": 86
   },
   {
    "url": "https://github.com/ahne2025/iptv-api",
@@ -8941,8 +8938,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 92
+   "lastTried": "2027-01-02",
+   "tries": 93
   },
   {
    "url": "https://github.com/Hsinhao815/iptv-api",
@@ -8950,8 +8947,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 81
+   "lastTried": "2027-01-02",
+   "tries": 82
   },
   {
    "url": "https://github.com/Qiangfriends/iptv-Q",
@@ -8959,8 +8956,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 79
+   "lastTried": "2027-01-02",
+   "tries": 80
   },
   {
    "url": "https://github.com/demon8719/iptv-api",
@@ -8968,8 +8965,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 69
+   "lastTried": "2027-01-02",
+   "tries": 70
   },
   {
    "url": "https://github.com/MannixJ/iptv-api",
@@ -8977,8 +8974,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 67
+   "lastTried": "2027-01-02",
+   "tries": 68
   },
   {
    "url": "https://github.com/xiguan99/freellmapi-fnos",
@@ -8986,8 +8983,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 90
+   "lastTried": "2027-01-02",
+   "tries": 91
   },
   {
    "url": "https://github.com/MacTian/FreeAI-Gateway",
@@ -8995,8 +8992,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-29",
-   "lastTried": "2027-01-01",
-   "tries": 90
+   "lastTried": "2027-01-02",
+   "tries": 91
   },
   {
    "url": "https://github.com/ThedoRap/free-riding-agent",
@@ -9004,8 +9001,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-11-30",
-   "lastTried": "2027-01-01",
-   "tries": 89
+   "lastTried": "2027-01-02",
+   "tries": 90
   },
   {
    "url": "https://github.com/kings84716-a11y/free-llm-api-zh",
@@ -9013,8 +9010,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-12-03",
-   "lastTried": "2027-01-01",
-   "tries": 82
+   "lastTried": "2027-01-02",
+   "tries": 83
   },
   {
    "url": "https://github.com/jahla2/nxer",
@@ -9022,8 +9019,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-12-03",
-   "lastTried": "2027-01-01",
-   "tries": 82
+   "lastTried": "2027-01-02",
+   "tries": 83
   },
   {
    "url": "https://github.com/neurona-26/createfree",
@@ -9031,8 +9028,8 @@
    "slug": "ai",
    "reason": "没找到可用的官网/外链",
    "firstSeen": "2026-12-03",
-   "lastTried": "2027-01-01",
-   "tries": 81
+   "lastTried": "2027-01-02",
+   "tries": 82
   },
   {
    "url": "https://github.com/nzsm/tvbox-server",
@@ -9040,8 +9037,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-04",
-   "lastTried": "2027-01-01",
-   "tries": 80
+   "lastTried": "2027-01-02",
+   "tries": 81
   },
   {
    "url": "https://github.com/kyomomoxia/TVBOX",
@@ -9157,8 +9154,8 @@
    "slug": "adult",
    "reason": "事实门：摘要是模板句式，且没有任何真实事实字段（额度/价格/条数/条件），先进待复核不上架",
    "firstSeen": "2026-12-09",
-   "lastTried": "2027-01-01",
-   "tries": 64
+   "lastTried": "2027-01-02",
+   "tries": 65
   },
   {
    "url": "https://github.com/czmayue2008/IPTV-channels-hebei-allinone",
@@ -9166,8 +9163,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-09",
-   "lastTried": "2027-01-01",
-   "tries": 66
+   "lastTried": "2027-01-02",
+   "tries": 67
   },
   {
    "url": "https://github.com/l64142139/yingtan4k-server",
@@ -9175,8 +9172,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-09",
-   "lastTried": "2027-01-01",
-   "tries": 66
+   "lastTried": "2027-01-02",
+   "tries": 67
   },
   {
    "url": "https://github.com/xingpo/iptv-api",
@@ -9184,8 +9181,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-09",
-   "lastTried": "2027-01-01",
-   "tries": 66
+   "lastTried": "2027-01-02",
+   "tries": 67
   },
   {
    "url": "https://github.com/Rg100152/tvbox",
@@ -9193,8 +9190,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-10",
-   "lastTried": "2027-01-01",
-   "tries": 65
+   "lastTried": "2027-01-02",
+   "tries": 66
   },
   {
    "url": "https://github.com/Ningyufeng80/iptv-api",
@@ -9202,8 +9199,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-12",
-   "lastTried": "2027-01-01",
-   "tries": 62
+   "lastTried": "2027-01-02",
+   "tries": 63
   },
   {
    "url": "https://github.com/wgsjjj/WBOX-AndroidTV",
@@ -9211,8 +9208,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-14",
-   "lastTried": "2027-01-01",
-   "tries": 56
+   "lastTried": "2027-01-02",
+   "tries": 57
   },
   {
    "url": "https://github.com/q310550690/VBox",
@@ -9220,8 +9217,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-14",
-   "lastTried": "2027-01-01",
-   "tries": 57
+   "lastTried": "2027-01-02",
+   "tries": 58
   },
   {
    "url": "https://github.com/c1a200/tvbox-domestic",
@@ -9229,8 +9226,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-15",
-   "lastTried": "2027-01-01",
-   "tries": 56
+   "lastTried": "2027-01-02",
+   "tries": 57
   },
   {
    "url": "https://github.com/fe-spark/EcoHub",
@@ -9238,8 +9235,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-16",
-   "lastTried": "2027-01-01",
-   "tries": 54
+   "lastTried": "2027-01-02",
+   "tries": 55
   },
   {
    "url": "https://github.com/OMOBruce/anymovie-releases",
@@ -9247,8 +9244,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-17",
-   "lastTried": "2027-01-01",
-   "tries": 53
+   "lastTried": "2027-01-02",
+   "tries": 54
   },
   {
    "url": "https://github.com/xT3SSY/TessyTV-Windows",
@@ -9274,8 +9271,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-18",
-   "lastTried": "2027-01-01",
-   "tries": 49
+   "lastTried": "2027-01-02",
+   "tries": 50
   },
   {
    "url": "https://github.com/ChipeadorOnline/tvbox",
@@ -9283,8 +9280,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-18",
-   "lastTried": "2027-01-01",
-   "tries": 49
+   "lastTried": "2027-01-02",
+   "tries": 50
   },
   {
    "url": "https://github.com/dlgt7/TVbox-interface",
@@ -9292,8 +9289,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-18",
-   "lastTried": "2027-01-01",
-   "tries": 47
+   "lastTried": "2027-01-02",
+   "tries": 48
   },
   {
    "url": "https://github.com/huueng/tvbox-agg",
@@ -9301,8 +9298,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-18",
-   "lastTried": "2027-01-01",
-   "tries": 40
+   "lastTried": "2027-01-02",
+   "tries": 41
   },
   {
    "url": "https://github.com/jorgejbz/Aura-TVBox-Launcher",
@@ -9310,8 +9307,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-19",
-   "lastTried": "2027-01-01",
-   "tries": 42
+   "lastTried": "2027-01-02",
+   "tries": 43
   },
   {
    "url": "https://github.com/anjarcraftman/hehe-cutefish",
@@ -9319,8 +9316,8 @@
    "slug": "adult",
    "reason": "事实门：摘要是模板句式，且没有任何真实事实字段（额度/价格/条数/条件），先进待复核不上架",
    "firstSeen": "2026-12-19",
-   "lastTried": "2027-01-01",
-   "tries": 40
+   "lastTried": "2027-01-02",
+   "tries": 41
   },
   {
    "url": "https://github.com/Mace778/dsh-every-music",
@@ -9337,8 +9334,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-19",
-   "lastTried": "2027-01-01",
-   "tries": 42
+   "lastTried": "2027-01-02",
+   "tries": 43
   },
   {
    "url": "https://github.com/Betterlol/yiove-legado-fetcher",
@@ -9355,8 +9352,8 @@
    "slug": "music",
    "reason": "事实门：摘要是模板句式，且没有任何真实事实字段（额度/价格/条数/条件），先进待复核不上架",
    "firstSeen": "2026-12-21",
-   "lastTried": "2027-01-01",
-   "tries": 34
+   "lastTried": "2027-01-02",
+   "tries": 35
   },
   {
    "url": "https://github.com/LIUJEI/ZBTV",
@@ -9391,8 +9388,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-23",
-   "lastTried": "2027-01-01",
-   "tries": 29
+   "lastTried": "2027-01-02",
+   "tries": 30
   },
   {
    "url": "https://github.com/yoursmile66/TVBox",
@@ -9400,8 +9397,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-25",
-   "lastTried": "2027-01-01",
-   "tries": 25
+   "lastTried": "2027-01-02",
+   "tries": 26
   },
   {
    "url": "https://github.com/iseeu-agent/Music-Source",
@@ -9427,8 +9424,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-27",
-   "lastTried": "2027-01-01",
-   "tries": 18
+   "lastTried": "2027-01-02",
+   "tries": 19
   },
   {
    "url": "https://github.com/cyj265/lanxing-vod",
@@ -9436,8 +9433,8 @@
    "slug": "video",
    "reason": "README 里找到的配置文件验活都不通",
    "firstSeen": "2026-12-27",
-   "lastTried": "2027-01-01",
-   "tries": 17
+   "lastTried": "2027-01-02",
+   "tries": 18
   },
   {
    "url": "https://github.com/furkaneroglu/reyvu",
@@ -9463,8 +9460,8 @@
    "slug": "video",
    "reason": "README 里没找到可用地址",
    "firstSeen": "2026-12-30",
-   "lastTried": "2027-01-01",
-   "tries": 8
+   "lastTried": "2027-01-02",
+   "tries": 9
   },
   {
    "url": "https://github.com/LENKIN233/novelfetch",
@@ -9481,8 +9478,8 @@
    "slug": "adult",
    "reason": "事实门：摘要是模板句式，且没有任何真实事实字段（额度/价格/条数/条件），先进待复核不上架",
    "firstSeen": "2027-01-01",
-   "lastTried": "2027-01-01",
-   "tries": 3
+   "lastTried": "2027-01-02",
+   "tries": 4
   },
   {
    "url": "https://github.com/ardimanfirmanda/ipa-repo/releases",
@@ -9490,8 +9487,8 @@
    "slug": "apple",
    "reason": "事实门：摘要是模板句式，且没有任何真实事实字段（额度/价格/条数/条件），先进待复核不上架",
    "firstSeen": "2027-01-01",
-   "lastTried": "2027-01-01",
-   "tries": 2
+   "lastTried": "2027-01-02",
+   "tries": 3
   },
   {
    "url": "https://github.com/SpacemanNine/MusicPlayer2-LAN-Bridge",
@@ -9504,5 +9501,5 @@
   }
  ],
  "full_refresh_done": true,
- "updatedAt": "2027-01-01T14:36:09.943Z"
+ "updatedAt": "2027-01-01T23:26:04.675Z"
 }
