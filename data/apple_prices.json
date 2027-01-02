@@ -337,7 +337,7 @@
  },
  "1127729015": {
   "first_free_seen": null,
-  "last_price": 4.99,
+  "last_price": 9.99,
   "last_seen": "2027-01-02",
   "max_price": 10.0,
   "misses": 0,
@@ -3561,7 +3561,7 @@
  },
  "6502453075": {
   "first_free_seen": null,
-  "last_price": 5.99,
+  "last_price": 9.99,
   "last_seen": "2027-01-02",
   "max_price": 9.99,
   "misses": 0,
@@ -3814,6 +3814,14 @@
   "max_price": 0.99,
   "misses": 0,
   "name": "开局五个亿-超现实模拟经营真人互动影游"
+ },
+ "6745089450": {
+  "first_free_seen": null,
+  "last_price": 0.0,
+  "last_seen": "2027-01-02",
+  "max_price": 0.0,
+  "misses": 0,
+  "name": "Bible Widgets: Verses & Prayer"
  },
  "6745274862": {
   "first_free_seen": null,
